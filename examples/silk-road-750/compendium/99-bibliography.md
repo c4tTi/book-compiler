@@ -2,7 +2,11 @@
 
 Generated from `sources.jsonl`. Reliability r1 (weak) – r5 (authoritative). Status: *read* = opened and read during compilation; *confirmed* = existence and details checked against a catalogue or the source's own page; *unverified* = not checked, verify before relying on it.
 
-## Books
+145 sources in two parts: the 143 cited in the text, then 2 further sources (found and recorded, but not cited: background, editions, catalogue records, the trail behind reading notes).
+
+## Part 1: Cited in the text (143)
+
+### Books
 
 - **[@beckwith1987]** Beckwith, Christopher I. *The Tibetan Empire in Central Asia: A History of the Struggle for Great Power among Tibetans, Turks, Arabs, and Chinese during the Early Middle Ages*. Princeton University Press. 1987. <https://www.jstor.org/stable/j.ctv131bwbb> (r5, confirmed, scholarly, cited ×6) — Narrative political history 600–866 using Tibetan, Chinese, Arabic, Turkic sources
 - **[@bloom2001]** Bloom, Jonathan M. *Paper Before Print: The History and Impact of Paper in the Islamic World*. Yale University Press. 2001. <https://openlibrary.org/works/OL1686841W> (r5, confirmed, scholarly/critical, cited ×3) — Argues Talas-papermakers story is legend; via historyofinformation.com
@@ -22,7 +26,6 @@ Generated from `sources.jsonl`. Reliability r1 (weak) – r5 (authoritative). St
 - **[@larsen1989]** Larsen, Jeanne. *Silk Road: A Novel of Eighth-Century China*. Henry Holt. 1989. <https://archive.org/details/silkroadnovelofe0000lars_c2i9> (r3, confirmed, practitioner/popular, cited ×1)
 - **[@lo2005]** Lo, Vivienne & Cullen, Christopher (eds.). *Medieval Chinese Medicine: The Dunhuang Medical Manuscripts*. Routledge. 2005. <https://www.routledge.com/Medieval-Chinese-Medicine-The-Dunhuang-Medical-Manuscripts/Cullen-Lo/p/book/9780415342957> (r5, confirmed, scholarly, cited ×2)
 - **[@lurje2010]** Lurje, Pavel B. *Personal Names in Sogdian Texts (Iranisches Personennamenbuch II/8)*. Austrian Academy of Sciences Press. 2010. <https://austriaca.at/6838-6> (r5, read, scholarly/data, Open Access (online edition), cited ×3) — Publisher page read: 1,600+ names; entries with transcription, gender, attestations, etymology; open-access eBook
-- **[@mackenzie1976]** Mackenzie, D. N. *The Buddhist Sogdian Texts of the British Library. (Acta Iranica, Textes et Mémoires, Tome III). (Ancient Near East)*. Peeters Publishers. 1976. <https://openlibrary.org/works/OL9085229W> (r5, confirmed, scholarly)
 - **[@marshak2002]** Marshak, Boris I. *Legends, Tales, and Fables in the Art of Sogdiana*. Bibliotheca Persica Press. 2002. <https://books.google.com/books/about/Legends_Tales_and_Fables_in_the_Art_of_S.html?id=Yx3aAAAAMAAJ> (r5, confirmed, scholarly/cultural, cited ×6) — 40+ Panjikent murals: Rustam cycle, Aesop, Panchatantra – what Sogdians told stories about
 - **[@millward2013]** Millward, James A. *The Silk Road: A Very Short Introduction*. Oxford University Press. 2013. (r4, *unverified*, scholarly/critical, cited ×1) — via lareview-myth
 - **[@moriyasu2016]** Moriyasu, Takao. *Shirukurōdo to Tō teikoku (The Silk Road and the Tang Empire)*. Kodansha. 2016. (r4, *unverified*, scholarly/cultural, ja, cited ×2) — Japanese synthesis stressing Sogdian and Uyghur roles; first ed. 2007; via ResearchGate citation
@@ -38,7 +41,7 @@ Generated from `sources.jsonl`. Reliability r1 (weak) – r5 (authoritative). St
 - **[@wang2004]** Wang, Helen. *Money on the Silk Road: The Evidence from Eastern Central Asia to c. AD 800*. British Museum Press. 2004. <https://books.google.com/books/about/Money_on_the_Silk_Road.html?id=ZT5mAAAAMAAJ> (r5, confirmed, scholarly, cited ×2)
 - **[@whitfield2015]** Whitfield, Susan. *Life along the Silk Road (2nd ed.)*. University of California Press. 2015. <https://www.ucpress.edu/books/life-along-the-silk-road/paper> (r4, confirmed, scholarly/popular, cited ×5) — Publisher page read (TOC): Merchant, Soldier, Horseman, Princess, Courtesan, Pilgrim, Writer, Official, Nun, Widow, Artist + Shipmaster; book itself not read
 
-## Book chapters
+### Book chapters
 
 - **[@sogdinterp2011]** *10. Sogdian interpreters in Tang China*. Benjamins Translation Library 96 (Translation and Interpreting in Chinese history). 2011. <https://doi.org/10.1075/btl.96.14ch10> (r4, confirmed, scholarly, cited ×2) — cited by 0
 - **[@azarpay1981]** Azarpay, Guitty (with Belenitskii, Marshak, Dresden). *Sogdian Painting: The Pictorial Epic in Oriental Art*. University of California Press. 1981. <https://doi.org/10.1525/9780520333727-008> (r5, confirmed, scholarly, cited ×4) — cited by 1
@@ -47,7 +50,7 @@ Generated from `sources.jsonl`. Reliability r1 (weak) – r5 (authoritative). St
 - **[@rong2018]** Rong, Xinjiang. *Sogdian Merchants and Sogdian Culture on the Silk Road*. Empires and Exchanges in Eurasian Late Antiquity. 2018. <https://doi.org/10.1017/9781316146040.008> (r5, confirmed, scholarly, cited ×2) — In Di Cosmo & Maas (eds.), Empires and Exchanges in Eurasian Late Antiquity (CUP 2018)
 - **[@skaff2017]** Skaff, J. *Barbarians at the Gates? The Tang Frontier Military and the An Lushan Rebellion*. Warfare in China to 1600. 2017. <https://doi.org/10.4324/9781315234359-20> (r5, read, scholarly, cited ×7) — cited by 0 [read: abstract only]
 
-## Papers
+### Papers
 
 - **[@spp306]** Ashurov, Barakatullo. *Religions and Religious Space in Sogdian Culture*. Sino-Platonic Papers 306. 2020. <https://sino-platonic.org/complete/spp306_sogdian_religions.pdf> (r4, read, scholarly, free PDF, cited ×7) — Read abstract+intro+grep via C pdf. Sogdian Zoroastrianism local, deity-centred, no state religion or known high priest; imported Manichaeism, Christianity, Buddhism; ossuaries, terracotta icons, household cults; čākars (retainer-soldiers)
 - **[@beckwith1991]** Beckwith, Christopher I. *The Impact of the Horse and Silk Trade on the Economies of T'ang China and the Uighur Empire*. Journal of the Economic and Social History of the Orient 34. 1991. <https://www.academia.edu/111367650/The_Impact_of_the_Horse_and_Silk_Trade_On_the_Economies_of_TAng_China_and_the_Uighur_Empire> (r4, confirmed, scholarly, cited ×1)
@@ -70,12 +73,12 @@ Generated from `sources.jsonl`. Reliability r1 (weak) – r5 (authoritative). St
 - **[@xu-shijun]** Xu, Jin. *A Journey across Many Realms: The Shi Jun Sarcophagus*. 2021. <https://arthistory.columbia.edu/sites/arthistory.columbia.edu/files/content/faculty/pdfs/xu/2021.%20Shi%20Jun%20PDF.pdf> (r4, confirmed, scholarly, cited ×4)
 - **[@yatsenko-afrasiab]** Yatsenko, Sergey A. *Costume of Foreign Embassies and Inhabitants of Samarkand on Wall Painting of the Hall of Ambassadors from Afrasiab*. Transoxiana 8. 2004. <http://www.transoxiana.org/0108/yatsenko-afrasiab_costume.html> (r4, confirmed, scholarly/cultural, cited ×2) — Costume analysis; Russian costume-history school
 
-## Theses
+### Theses
 
 - **[@berman-hufu]** Berman. *Tang Elite Women and Hufu Clothing: Persian Garments and the Artistic Rendering of Power*. <https://dc.uwm.edu/etd/2646/> (r3, confirmed, scholarly, cited ×2)
 - **[@censhen-thesis]** Macmillan, Daymon. *Traversing the Periphery: Focalization in Cen Shen's Frontier Settings*. University of Victoria. 2013. <https://dspace.library.uvic.ca/bitstream/handle/1828/4699/Macmillan_Daymon_MA_2013.pdf> (r3, confirmed, scholarly, cited ×2) — Cen Shen served at Anxi/Beiting 749–757: eyewitness frontier poetry
 
-## Primary texts
+### Primary texts
 
 - **[@tabari27]** al-Tabari; Williams, John Alden (trans.). *The History of al-Tabari, Vol. XXVII: The Abbasid Revolution, A.D. 743-750*. SUNY Press. 1985. <https://www.sunypress.edu/p-355-the-history-of-al-tabari-vol-27.aspx> (r5, confirmed, historical/cultural, cited ×9) — Abu Muslim in Khurasan; Arabic chronicle in translation. Vols XXIII–XXVI cover Qutayba and the Transoxiana wars
 - **[@hyecho]** Hyecho. *Wang ocheonchukguk jeon (Memoir of a Pilgrimage to the Five Kingdoms of India)*. 727. <https://en.wikipedia.org/wiki/Wang_ocheonchukguk_jeon> (r4, read, historical/cultural, cited ×6) — Read Wikipedia page on the text: Samarkand 'fire religion'; meets Tang envoy in Wakhan; travelogue ends 729 (arrival at Anxi/Kucha 727). Page thin on Central Asian leg: use Yang 1984 or Sen/Max Deeg translations
@@ -85,7 +88,7 @@ Generated from `sources.jsonl`. Reliability r1 (weak) – r5 (authoritative). St
 - **[@waugh-sogdlet]** Sims-Williams, Nicholas (trans.); Waugh, Daniel C. (intro.). *The Sogdian Ancient Letters (trans. N. Sims-Williams)*. 313. <https://depts.washington.edu/silkroad/texts/sogdlet.html> (r5, read, historical, cited ×9) — Read (fetch summary). Letter 1 & 3: Miwnay abandoned in Dunhuang; Letter 2: Nanai-vandak to Samarkand re sack of Luoyang 311, musk, linen; Letter 5: pepper, silver. c.313 CE
 - **[@bdk-xuanzang]** Xuanzang; Li Rongxi (trans.). *The Great Tang Dynasty Record of the Western Regions*. BDK America. 1996. <https://www.bdkamerica.org/product/the-great-tang-dynasty-record-of-the-western-regions/> (r5, confirmed, historical, free PDF from BDK, cited ×7) — Xuanzang's 629–645 route through Turfan, Kucha, Suyab, Samarkand; a century before 750 but the fullest description of the route
 
-## Websites
+### Websites
 
 - **[@chiculture-posts]** Academy of Chinese Studies (Hong Kong). *Posthouses and Postal Delivering Services in Ancient China*. <https://chiculture.org.hk/en/china-five-thousand-years/2243> (r3, confirmed, cultural/popular, cited ×2) — Tang Liudian: 1,639 posts, usually every 30 li; horse 70 li/day, foot/donkey 50, cart 30 (search snippet; page 403 on fetch)
 - **[@digitaldunhuang]** Dunhuang Research Academy. *Digital Dunhuang (Dunhuang Research Academy)*. <https://www.buddhistdoor.net/news/english-version-of-digital-dunhuang-offers-virtual-tour-of-mogao-caves> (r4, confirmed, official/data/cultural, cited ×5) — 360-degree virtual tours of 30 caves; URL is news report of the English launch (e-dunhuang.com)
@@ -122,7 +125,7 @@ Generated from `sources.jsonl`. Reliability r1 (weak) – r5 (authoritative). St
 - **[@wp-sabao]** Wikipedia contributors. *Sabao*. <https://en.wikipedia.org/wiki/Sabao> (r3, read, popular, cited ×5) — From Sogdian sartpaw 'caravan leader'
 - **[@whe-map8]** World History Encyclopedia. *Map of the Silk Road During the Late 8th Century*. <https://www.worldhistory.org/image/146/map-of-the-silk-road-during-the-late-8th-century/> (r3, confirmed, popular/data, cited ×2)
 
-## Articles
+### Articles
 
 - **[@penn-tarimfood]** *Ancient and Modern Foods from the Tarim Basin*. Expedition Magazine (Penn Museum). <https://www.penn.museum/sites/expedition/ancient-and-modern-foods-from-the-tarim-basin/> (r4, read, scholarly/popular, cited ×3) — Read. Tang-era wonton and spring roll from Astana; decorative wheat pastries; staples wheat, barley, millet, bread, yogurt, fruit; meat/cheese at feasts
 - **[@benkato-mugh]** Benkato, Adam. *Mapping the Mount Mugh Letters and early 8th-century Sogdiana*. <https://invisibleeast.web.ox.ac.uk/article/adam-blog> (r4, confirmed, scholarly/data, cited ×2)
@@ -135,7 +138,6 @@ Generated from `sources.jsonl`. Reliability r1 (weak) – r5 (authoritative). St
 - **[@iranica-mugh]** Encyclopaedia Iranica. *MUGH, MOUNT*. <https://www.iranicaonline.org/articles/mugh-mount/> (r5, confirmed, scholarly/historical, cited ×6) — 74 Sogdian documents, 1 Arabic, 1 Turkic runic, some Chinese; Dewashtich's archive, 722
 - **[@iranica-migrations]** Encyclopaedia Iranica. *CHINESE-IRANIAN RELATIONS xiii. Eastern Iranian Migrations to China*. <https://www.iranicaonline.org/articles/chinese-iranian-xiii/> (r5, confirmed, scholarly, cited ×1)
 - **[@sims-williams-sogd-lang]** Encyclopaedia Iranica. *SOGDIAN LANGUAGE i. Description*. <https://www.iranicaonline.org/articles/sogdian-language-01/> (r5, confirmed, scholarly, cited ×2) — Points to Gershevitch 1954 grammar, Gharib 1995 dictionary, Sims-Williams dictionaries
-- **[@iranica-sogdtrade]** Encyclopaedia Iranica. *SOGDIAN TRADE*. <https://www.iranicaonline.org/articles/sogdian-trade/> (r5, confirmed, scholarly) — Iranica returned 403 to fetch and web.archive.org is unreachable from this environment; not read
 - **[@lareview-myth]** Green, Nile. *Winding Between Myth and Politics: The Silk Road*. Los Angeles Review of Books. 2016. <https://lareviewofbooks.org/article/winding-myth-politics-silk-road/> (r3, read, critical/popular, cited ×4) — Read. Reviews Hansen 2012 and Millward VSI; Silk Road as 'founding myth of global capitalism'; PRC uses of Silk Road archaeology
 - **[@heng-infocus]** Heng, Chye Kiang. *Cityscape of the Ordinary in Tang period Chang'an (In Focus)*. NUS East Asian Institute. 2019. <https://research.nus.edu.sg/eai/wp-content/uploads/2019/10/2019-09-17-InFocus-HengChyeKiang.pdf> (r4, confirmed, scholarly, cited ×1)
 - **[@hns-language]** Historical Novel Society. *Language and Historical Fiction: An Exploration of Style, Idiom and Anachronism*. <https://historicalnovelsociety.org/language-historical-fiction-an-exploration-of-style-idiom-anachronism/> (r3, confirmed, practitioner/community, cited ×5)
@@ -147,50 +149,60 @@ Generated from `sources.jsonl`. Reliability r1 (weak) – r5 (authoritative). St
 - **[@chinaproject2020]** The China Project. *When China collided with the Middle East: The Battle of Talas River and the height of Tang supremacy*. 2020. <https://thechinaproject.com/2020/07/22/the-battle-of-talas-river-and-the-height-of-tang-supremacy/> (r3, confirmed, popular, cited ×1)
 - **[@archmag-whirl]** *When a Sogdian Dance Took Over China*. Archaeology Magazine (Sept/Oct 2026). 2026. <https://archaeology.org/issues/september-october-2026/collection/the-new-sogdian-sound/the-music-of-time/> (r3, confirmed, popular, cited ×1)
 
-## Official documents
+### Official documents
 
 - **[@unesco-mugh]** UNESCO. *Collection of documents from Mount Mugh (Memory of the World)*. <https://www.unesco.org/en/memory-world/collection-documents-mount-mugh> (r5, confirmed, official/historical, cited ×2)
 - **[@unesco-1442]** UNESCO World Heritage Centre. *Silk Roads: the Routes Network of Chang'an-Tianshan Corridor (World Heritage site 1442)*. 2014. <https://whc.unesco.org/en/list/1442/> (r5, confirmed, official, cited ×6) — 33 component sites (Chang'an palaces, Suyab/Ak-Beshim, Qocho, Kizil, beacon towers); whc.unesco.org returned 403 on fetch
 
-## Datasets
+### Datasets
 
 - **[@owtrad]** Ciolek, T. Matthew. *Old World Trade Routes (OWTRAD) Project*. <http://www.ciolek.com/owtrad.html> (r4, confirmed, data, CC BY-NC 2.5, cited ×2) — ciolek.com returned 503 on 2026-09-28
 - **[@chgis]** Harvard University & Fudan University. *China Historical GIS (CHGIS)*. <https://chgis.fas.harvard.edu/> (r5, confirmed, data/scholarly, free for research, cited ×2)
 - **[@otdo]** Research Institute for Languages and Cultures of Asia and Africa, Tokyo. *OTDO: Old Tibetan Documents Online*. <https://otdo.aa-ken.jp/intro> (r5, confirmed, historical/data/cultural, cited ×6) — Old Tibetan Annals and Chronicle transliterations; Tibetan documents from Miran, Mazar Tagh
 - **[@cetom]** University of Vienna. *CEToM: A Comprehensive Edition of Tocharian Manuscripts*. <https://cetom.univie.ac.at/> (r5, read, scholarly/data, cited ×7) — Tocharian B still spoken at Kucha in 8th c.; includes secular documents such as caravan passes
 
-## Archives & collections
+### Archives & collections
 
 - **[@idp]** British Library and partner institutions. *International Dunhuang Programme (IDP) database*. 1994. <https://idp.bl.uk/> (r5, confirmed, historical/data/official, free online access (images; check per-item terms), cited ×5) — ~155,000 catalogue entries, >114,000 digitised (Jan 2026); 20+ scripts
 
-## Videos
+### Videos
 
 - **[@longestday]** Cao Dun (dir.), after Ma Boyong. *The Longest Day in Chang'an (长安十二时辰)*. Youku. 2019. <https://en.wikipedia.org/wiki/The_Longest_Day_in_Chang'an> (r2, confirmed, cultural/popular/industry, zh, cited ×3) — Set in 744 Chang'an; heavily researched sets, costume, food; drama liberties
 - **[@grenet-cdf]** Grenet, Frantz (Collège de France). *Histoire et cultures de l'Asie centrale préislamique (lecture series)*. <https://www.youtube.com/playlist?list=PL5b90dlv07HQ6yw_QZ7fL3u0wvUQSPfx8> (r5, confirmed, scholarly/cultural, fr, free online, cited ×3) — Incl. 2019 course on Bactria and Sogdiana either side of the Arab conquest (7th–9th c.)
 - **[@isaw-khotan]** Institute for the Study of the Ancient World, NYU. *The History of Eighth-century Khotan as Seen from Khotanese Documents (lecture)*. 2017. <https://isaw.nyu.edu/events/archive/2017/eighth-century-khotan> (r4, confirmed, scholarly, cited ×4) — Event page; check for recording
 - **[@nhk1980]** NHK & CCTV. *The Silk Road (シルクロード) documentary series I*. 1980. <https://en.wikipedia.org/wiki/The_Silk_Road_(Japanese_TV_series)> (r3, confirmed, popular/cultural/industry, ja, cited ×2) — 12 episodes Xi'an to Pamirs; landscape footage before modern development; music by Kitaro
 
-## Podcasts
+### Podcasts
 
 - **[@srhp]** Cherry, Nathan. *The Silk Road History Podcast*. <https://thesilkroadhistorypodcast.com/> (r3, confirmed, popular, cited ×1)
 - **[@chp-silkroad]** Laszlo Montgomery. *The China History Podcast: Silk Road episodes*. <https://teacup.media/chinahistorypodcastepisodes/tag/Silk+Road> (r3, confirmed, popular, cited ×1)
 - **[@silknsteel-ep1]** Silk and Steel Podcast. *EP1: Sogdians on the Silk Road with Nadeem Ahmad Part 1*. <https://silknsteel.podbean.com/e/ep1-sogdians-on-the-silk-road-with-nadeem-ahmad-part-1/> (r2, confirmed, popular/community, cited ×1)
 
-## Courses
+### Courses
 
 - **[@cdf-2019]** Grenet, Frantz. *La Bactriane et la Sogdiane de part et d'autre de la conquête arabe (VIIe–IXe siècle): un basculement de civilisation ?* Collège de France. 2019. <https://www.college-de-france.fr/site/frantz-grenet/course-2019-02-07-15h30.htm> (r5, confirmed, scholarly/cultural, fr, cited ×3)
 
-## Tools
+### Tools
 
 - **[@ctext]** Sturgeon, Donald (ed.). *Chinese Text Project (ctext.org): Old and New Books of Tang*. <https://ctext.org/wiki.pl?if=en&res=456206> (r4, confirmed, data/historical, zh, cited ×3) — Full searchable Chinese texts of the standard histories incl. Western Regions chapters (Jiu Tangshu 198, Xin Tangshu 221)
 
-## Communitys
+### Communitys
 
 - **[@wassecurity2014]** *How was security on the Silk Road between China and the West maintained?* Stack Exchange (history). 2014. <https://history.stackexchange.com/questions/17660/how-was-security-on-the-silk-road-between-china-and-the-west-maintained> (r2, confirmed, community, cited ×2) — score 18, 2 answers
 - **[@wassilk2025]** *Was the Silk Road really a conduit of ideas?* Stack Exchange (history). 2025. <https://history.stackexchange.com/questions/79285/was-the-silk-road-really-a-conduit-of-ideas> (r2, confirmed, community, cited ×1) — score 24, 2 answers
 - **[@wouldpeople2022]** *What would people have been smoking in 700 AD Central / Eastern Asia?* Stack Exchange (history). 2022. <https://history.stackexchange.com/questions/69544/what-would-people-have-been-smoking-in-700-ad-central-eastern-asia> (r2, confirmed, community, cited ×2) — score 18, 1 answers
 - **[@didchina2025]** *When did China's monopoly on silk end?* Stack Exchange (history). 2025. <https://history.stackexchange.com/questions/77678/when-did-chinas-monopoly-on-silk-end> (r2, confirmed, community, cited ×1) — score 10, 1 answers
 
-## News
+### News
 
 - **[@cgtn-longestday]** CGTN. *'The Longest Day in Chang'an': How art design helps bring Tang-dynasty days back to life*. 2019. <https://news.cgtn.com/news/2019-07-14/How-art-design-helps-bring-Tang-dynasty-days-back-to-life-IjBxtJBnS8/index.html> (r2, confirmed, industry/popular/official, cited ×3) — State media; production-design account
+
+## Part 2: Further sources (2)
+
+### Books
+
+- **[@mackenzie1976]** Mackenzie, D. N. *The Buddhist Sogdian Texts of the British Library. (Acta Iranica, Textes et Mémoires, Tome III). (Ancient Near East)*. Peeters Publishers. 1976. <https://openlibrary.org/works/OL9085229W> (r5, confirmed, scholarly)
+
+### Articles
+
+- **[@iranica-sogdtrade]** Encyclopaedia Iranica. *SOGDIAN TRADE*. <https://www.iranicaonline.org/articles/sogdian-trade/> (r5, confirmed, scholarly) — Iranica returned 403 to fetch and web.archive.org is unreachable from this environment; not read
