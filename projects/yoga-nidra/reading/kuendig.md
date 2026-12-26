@@ -1,29 +1,6 @@
 # Yoga Nidra: Die Perle der Tiefenentspannung – In 30 Minuten völlig erfrischt — Barbara Kündig (2010)
 
-> **Basis of this summary:** Sample chapters / preview read. I read a 14-page sample of the book that the Italian retailer Macrolibrarsi offers for free: the Italian translation (BIS Edizioni), pp. 57–69, which covers the whole "practical tips" chapter and the FAQ (ten questions). Its pagination matches the German first edition. I also read the real table of contents (Deutsche Nationalbibliothek scans of the 1st and 11th German editions), the publisher's descriptions, the Macrolibrarsi product description, catalogue records and reader reviews. In addition I heard the author's own free podcast: one talk about yoga nidra and two guided practices, which I transcribed (for the revision I re-transcribed three passages of ep. 6 by machine speech recognition and checked them by ear: 0:00–1:15, 3:20–4:30, 10:00–12:00). **I did not read the German text, the printed scripts (pp. 105–119), the front chapters (pp. 7–57) or the health, spirituality and everyday-exercise chapters, and I did not hear the book's CD.** The podcast practices are her free recordings, not the CD tracks, so treat them as close relatives of the book's practice, not as the book itself. Everything about chapters outside pp. 57–69 is inferred from chapter titles and blurbs unless stated otherwise.
->
-> Read for this summary (key sources; the full list is at the end of the file under "Sources consulted"):
-> - Table of contents, 1st ed. 2010 (DNB scan): https://d-nb.info/1002580447/04 · 11th ed. 2022: https://d-nb.info/1272710564/04
-> - Free sample (Italian ed., BIS Edizioni, pp. 57–69): https://macrolibrarsi.s3.amazonaws.com/pdf/Yoga-nidra.pdf
-> - Macrolibrarsi product page for the Italian edition (retailer description, "Indice", 5 reader reviews): https://www.macrolibrarsi.it/libri/__yoga-nidra-libro.php
-> - Publisher, current edition and blurb: https://www.windpferd.de/yoga-nidra-neuauflage.html · DNB/MVB blurb: https://services.dnb.de/plus/idn/1007582170/blurb/
-> - Author's podcast, ep. 4 (talk), ep. 6 (German guided practice, her voice), ep. 189 (English guided practice): feed https://anchor.fm/s/dd85612c/podcast/rss
-> - English edition: https://openlibrary.org/works/OL24912803W
-> - Moszeik's dissertation, for Kündig's influence on the German trial: https://athene-forschung.unibw.de/doc/144964/144964.pdf (pp. 7, 36, 70)
-
-**Where to get it:**
-- **Current German edition:** Windpferd, 11th ed. 2022 (sold from Feb. 2023), ISBN 978-3-86410-384-1, €19. It comes with an MP3 download of the two guided practices.
-- **First edition:** Windpferd, Oberstdorf, 2010, ISBN 978-3-89385-637-4, with a 60-minute CD in a sleeve.
-- **Translations:**
-  - Dutch: *Yoga Nidra: de diepste ontspanningstechniek voor lichaam en geest*, Panta Rhei, Katwijk, 2013 (tr. Dick de Ruiter).
-  - Italian: *Yoga Nidra: lo yoga del rilassamento profondo*, BIS Edizioni, Cesena (tr. Silvia Nerini). The retailer and the DNB give 2015; Google Books gives 2012.
-  - Latvian: *Yoga Nidra: dziļās atslābināšanās pērle*, Zvaigzne ABC, Riga (tr. Aija Jakoviča; no year in the record).
-  - English, author-published: an ebook in 2018 ("Blissful Relaxation", ISBN 978-3-9523478-3-6) and a print edition in 2021, *Yoga Nidra: Blissful Deep Relaxation*, ISBN 978-3-96610-790-7, 91 pp.
-- **Free and legitimate:** no full text exists. There is the 14-page Italian sample above, plus the author's free podcast practices, which are not the CD tracks.
-- **Priority (my verdict): optional / ★.** Buy it only if you write for the German market or want its beginner FAQ. For the method itself, the German edition of Satyananda's *Yoga Nidra* (Ananda Verlag, five numbered practices; `11` §11.1) is the primary source. Kündig is not in `02-source-books.md`, which defers non-English books to `11`.
-
-**Tradition / lineage:** Satyananda-format. The TOC lists a short section titled "Swami Satyananda Saraswati" (p. 19, content not seen), and her English recording follows Bihar-school script wording closely. No source I saw names her teacher or a Bihar School training. She says only that she "got to know yoga nidra in India" more than 20 years ago. She is Swiss (born 1974 per the DNB authority file) and studied political science and business at HSG St. Gallen and psychology at the Open Universiteit Nederland. She is a yoga and MBSR teacher. **Downstream influence:** Kerstin Moszeik, who ran the German online yoga nidra RCT that `06` §6.0 treats as the most realistic effect estimate, thanks Barbara Kündig among her yoga teachers (dissertation p. 7) and cites "Kündig (2010)" in her theory chapter, including the timing rule for the long form (p. 70; see Core ideas).
-**Length / format:** 119–120 pp., small square hardback with many mood photos (Tina Steinauer). It has two guided practices of about 30 min each ("Yoga Nidra I" and the extended "Yoga Nidra II"), first on CD and now as MP3, with **both scripts printed at the end of the book** (TOC). A reader reports that the CD has no background music.
+> **Based on:** Sample chapters read. Details: [Sources and method](#sources-and-method).
 
 ## In one paragraph
 This is a slim, gift-format self-help manual and a long seller: at least 11 German editions between 2010 and 2022, four translations, and 181 Amazon.de ratings averaging 4.4. It sells one promise, in its subtitle and blurbs: half an hour lying down leaves you as refreshed as hours of sleep. The sample shows a book that gives the reader what is needed to do this at home, in the office or in a hotel room. Judging by the table of contents, it is built around two fixed recorded practices in the Satyananda format, a basic one and an extended one; the sample adds a rule to stay with the basic one for three months before moving on. Around them, the TOC lists short chapters on what yoga nidra is, its effects, who benefits, what "happens" (presumably the brain-wave model the FAQ uses; chapter not seen), practical logistics, an FAQ, short everyday exercises, a long section on health complaints, and a spiritual dimension. The readers are busy adults and complete beginners, not teachers. The author's background in business and psychology shows in the tone of the sample: yoga nidra as a daily energy tool for working life.
@@ -161,9 +138,26 @@ The texts of both scripts are printed at pp. 105–119, which I have not seen.
 - **Twice-daily practice in pregnancy without limits.** Keep her side-lying option, which is sound, but add when to stop and to consult a midwife, and refer to specialist sources (`07`).
 - **Avoid citing her for health effects.** Cite her as a witness to how yoga nidra was popularised in German, not as evidence.
 
-## Short quotes (optional, max 2, each under 25 words, with page if known)
+## Short quotes
 1. "Ricordatevi che lo Yoga Nidra è una tecnica di attivazione." ("Remember that yoga nidra is a technique of activation.") Kündig, Italian edition (BIS), p. 58, "practical tips" chapter.
 2. "Non usate lo Yoga Nidra per reprimere i naturali bisogni del vostro corpo e fate in modo di dormire a sufficienza di notte." ("Don't use yoga nidra to suppress your body's natural needs; make sure you sleep enough at night.") Kündig, Italian edition (BIS), p. 69, FAQ 8.
+
+## About the book
+
+**Where to get it:**
+- **Current German edition:** Windpferd, 11th ed. 2022 (sold from Feb. 2023), ISBN 978-3-86410-384-1, €19. It comes with an MP3 download of the two guided practices.
+- **First edition:** Windpferd, Oberstdorf, 2010, ISBN 978-3-89385-637-4, with a 60-minute CD in a sleeve.
+- **Translations:**
+  - Dutch: *Yoga Nidra: de diepste ontspanningstechniek voor lichaam en geest*, Panta Rhei, Katwijk, 2013 (tr. Dick de Ruiter).
+  - Italian: *Yoga Nidra: lo yoga del rilassamento profondo*, BIS Edizioni, Cesena (tr. Silvia Nerini). The retailer and the DNB give 2015; Google Books gives 2012.
+  - Latvian: *Yoga Nidra: dziļās atslābināšanās pērle*, Zvaigzne ABC, Riga (tr. Aija Jakoviča; no year in the record).
+  - English, author-published: an ebook in 2018 ("Blissful Relaxation", ISBN 978-3-9523478-3-6) and a print edition in 2021, *Yoga Nidra: Blissful Deep Relaxation*, ISBN 978-3-96610-790-7, 91 pp.
+- **Free and legitimate:** no full text exists. There is the 14-page Italian sample above, plus the author's free podcast practices, which are not the CD tracks.
+- **Priority (my verdict): optional / ★.** Buy it only if you write for the German market or want its beginner FAQ. For the method itself, the German edition of Satyananda's *Yoga Nidra* (Ananda Verlag, five numbered practices; `11` §11.1) is the primary source. Kündig is not in `02-source-books.md`, which defers non-English books to `11`.
+
+**Tradition / lineage:** Satyananda-format. The TOC lists a short section titled "Swami Satyananda Saraswati" (p. 19, content not seen), and her English recording follows Bihar-school script wording closely. No source I saw names her teacher or a Bihar School training. She says only that she "got to know yoga nidra in India" more than 20 years ago. She is Swiss (born 1974 per the DNB authority file) and studied political science and business at HSG St. Gallen and psychology at the Open Universiteit Nederland. She is a yoga and MBSR teacher. **Downstream influence:** Kerstin Moszeik, who ran the German online yoga nidra RCT that `06` §6.0 treats as the most realistic effect estimate, thanks Barbara Kündig among her yoga teachers (dissertation p. 7) and cites "Kündig (2010)" in her theory chapter, including the timing rule for the long form (p. 70; see Core ideas).
+
+**Length / format:** 119–120 pp., small square hardback with many mood photos (Tina Steinauer). It has two guided practices of about 30 min each ("Yoga Nidra I" and the extended "Yoga Nidra II"), first on CD and now as MP3, with **both scripts printed at the end of the book** (TOC). A reader reports that the CD has no background music.
 
 ## Confidence
 **Certain:**
@@ -221,3 +215,16 @@ The texts of both scripts are printed at pp. 105–119, which I have not seen.
 - Opened but blocked or empty: e-bookshelf sample of the English ebook (403), bookmate (bot check), two Dutch bookshops (503/429), yogishop.com (no book data).
 
 </details>
+
+## Sources and method
+
+> **Basis of this summary:** Sample chapters / preview read. I read a 14-page sample of the book that the Italian retailer Macrolibrarsi offers for free: the Italian translation (BIS Edizioni), pp. 57–69, which covers the whole "practical tips" chapter and the FAQ (ten questions). Its pagination matches the German first edition. I also read the real table of contents (Deutsche Nationalbibliothek scans of the 1st and 11th German editions), the publisher's descriptions, the Macrolibrarsi product description, catalogue records and reader reviews. In addition I heard the author's own free podcast: one talk about yoga nidra and two guided practices, which I transcribed (for the revision I re-transcribed three passages of ep. 6 by machine speech recognition and checked them by ear: 0:00–1:15, 3:20–4:30, 10:00–12:00). **I did not read the German text, the printed scripts (pp. 105–119), the front chapters (pp. 7–57) or the health, spirituality and everyday-exercise chapters, and I did not hear the book's CD.** The podcast practices are her free recordings, not the CD tracks, so treat them as close relatives of the book's practice, not as the book itself. Everything about chapters outside pp. 57–69 is inferred from chapter titles and blurbs unless stated otherwise.
+>
+> Read for this summary (key sources; the full list is at the end of the file under "Sources consulted"):
+> - Table of contents, 1st ed. 2010 (DNB scan): https://d-nb.info/1002580447/04 · 11th ed. 2022: https://d-nb.info/1272710564/04
+> - Free sample (Italian ed., BIS Edizioni, pp. 57–69): https://macrolibrarsi.s3.amazonaws.com/pdf/Yoga-nidra.pdf
+> - Macrolibrarsi product page for the Italian edition (retailer description, "Indice", 5 reader reviews): https://www.macrolibrarsi.it/libri/__yoga-nidra-libro.php
+> - Publisher, current edition and blurb: https://www.windpferd.de/yoga-nidra-neuauflage.html · DNB/MVB blurb: https://services.dnb.de/plus/idn/1007582170/blurb/
+> - Author's podcast, ep. 4 (talk), ep. 6 (German guided practice, her voice), ep. 189 (English guided practice): feed https://anchor.fm/s/dd85612c/podcast/rss
+> - English edition: https://openlibrary.org/works/OL24912803W
+> - Moszeik's dissertation, for Kündig's influence on the German trial: https://athene-forschung.unibw.de/doc/144964/144964.pdf (pp. 7, 36, 70)

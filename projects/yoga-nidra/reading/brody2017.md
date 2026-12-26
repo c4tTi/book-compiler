@@ -1,34 +1,6 @@
 # Daring to Rest: Reclaim Your Power with Yoga Nidra Rest Meditation — Karen Brody (2017)
 
-> **Basis of this summary:** Sample chapters / preview read. I read the publisher-authorised ebook sample (via OverDrive): the front matter, the "Dear Sister" letter, the Introduction, all of Chapter 1 and about the first half of Chapter 2. I also read one publisher excerpt (Sounds True blog; the page says only "Excerpted from Daring to Rest" and does not name the chapter; its content suggests a later chapter), and I saw the real table of contents in the ebook's navigation and the real track list of the separate audio programme in its OverDrive sample player. Everything about Chapter 3 onward (the phase chapters and the appendix scripts) comes **from secondary sources only**: the author's 2017 Sounds True interview (full transcript), a Sounds True staff member's account of doing the 40 days, one review of the audio programme, and Goodreads. Google Books has no preview; the Internet Archive scan is open only to print-disabled users, so I did not use it.
-> Read for this summary: the OverDrive ebook sample and audio sample player; the Sounds True interview transcript, excerpt and blog posts; Day 2018; Cobb 2019; Goodreads; the author's site; library catalogues (Google Books, Open Library, Internet Archive metadata, KB). Full links are in "Full source list" at the end.
-
-**Where to get it:**
-- **The book:** Sounds True, Boulder CO, published 1 November 2017.
-  - Paperback ISBN 978-1-62203-909-8 (list price $16.95 at one retailer).
-  - Ebook ISBN 978-1-62203-910-4.
-  - LCCN 2017010827.
-  - Google Books and OverDrive now list the publisher as St. Martin's Publishing Group (Macmillan), and the ebook's copyright-notice page (in the OverDrive sample) refers piracy reports to Macmillan. Sounds True's own book page now redirects to a different product.
-  - Public libraries using OverDrive/Libby lend the ebook.
-  - No free full text exists.
-- **Audio included with the book:** the author's book page says the book "includes exclusive access to three downloadable yoga nidra meditations"; the publisher blurb says each phase includes a downloadable meditation. I did not see the download instructions in the book itself.
-- **Separate audio companion:** *The Daring to Rest Yoga Nidra Meditation Program: A 40-Day Journey to Break the Cycle of Fatigue and Restore Vitality, Purpose, and Power*.
-  - Sounds True, March 2018, about 5 hours (4:59:13).
-  - Streaming/digital ISBN 978-1-68364-072-1; 6 CDs ISBN 978-1-68364-069-1.
-  - $44.07 digital / $69.95 for the CDs (Sounds True store product data). Sounds True's store metadata tags it end-of-life (Oct 2025), so get it while it is available.
-  - This programme is **sold separately**; it does not come with the book.
-- **Dutch edition:** *Durf te rusten: win je kracht terug met yoga nidra rustmeditatie*.
-  - Translated by Vera Groen; Samsara, Amsterdam, [2019].
-  - 255 pp., 23 cm, ISBN 978-94-92995-16-2 (KB record). The record I saw does not state the binding.
-  - The catalogue doesn't say whether it has Dutch audio.
-
-**Tradition / lineage:** Independent; her own "Daring to Rest" women's programme. Sounds True's contributor bio calls her the founder of Bold Tranquility.
-- The 2017 Sounds True interview introduces her as **certified in the Amrit method and trained to Level 2 in iRest**. Her first teacher is not named in the sources I read; in the interview she describes walking into a yoga nidra class at a local studio but does not name who led it.
-- In Chapter 2 she presents Satyananda as the root of most Western yoga nidra, and names Amrit Desai and Richard Miller as later developers.
-- Her explanations combine an iRest/Miller-style five-*kośa* map with an Amrit/Desai-style brainwave "staircase".
-- The project brief says she was "Satyananda-trained". Nothing I read supports that.
-
-**Length / format:** xvi + 223 pp., 23 cm (catalogue; Google counts 248). Prose chapters, with complementary practices in every chapter. Notes and Recommended Reading. Appendix 1 holds scripts for the Daring to Rest meditations and Appendix 2 is a "toolbox" (both from the table of contents; not seen). Three downloadable meditations are said to be included (author's site, publisher blurb).
+> **Based on:** Sample chapters read. Details: [Sources and method](#sources-and-method).
 
 ## In one paragraph
 *Daring to Rest* is a self-help programme book for exhausted women, especially mothers and women in leadership. Brody argues that chronic tiredness has come to seem normal and that it holds women back. She uses yoga nidra as the main tool to "take back rest" over **40 days**, in three phases:
@@ -185,9 +157,38 @@ I did not see the scripts (Appendix 1). The stage sequence below is put together
   - **The "speak to the subconscious" framing.** Be transparent about suggestion (debates `08` §10).
   - **Her branded vocabulary.** Daring to Rest® and The Rested Path® are registered marks on her site, and "soul whisper" is her signature term. Name your own devices, and think about the wider question of branding a practice from Indian tradition and how you credit its roots (debates `08` §9).
 
-## Short quotes (optional, max 2, each under 25 words, with page if known)
+## Short quotes
 - "Rest is not active. To rest is to surrender from the active, the goals, and the will to achieve something." (Brody, *Daring to Rest*, ch. 1; ebook sample, page not shown)
 - "Now, sometimes people do fall asleep and that's OK too. I guess it's not the ideal thing ..." (Brody, Sounds True *Insights at the Edge* interview, 2017, official transcript; not from the book. Used because the book's own wording on sleep was not in the sample.)
+
+## About the book
+
+**Where to get it:**
+- **The book:** Sounds True, Boulder CO, published 1 November 2017.
+  - Paperback ISBN 978-1-62203-909-8 (list price $16.95 at one retailer).
+  - Ebook ISBN 978-1-62203-910-4.
+  - LCCN 2017010827.
+  - Google Books and OverDrive now list the publisher as St. Martin's Publishing Group (Macmillan), and the ebook's copyright-notice page (in the OverDrive sample) refers piracy reports to Macmillan. Sounds True's own book page now redirects to a different product.
+  - Public libraries using OverDrive/Libby lend the ebook.
+  - No free full text exists.
+- **Audio included with the book:** the author's book page says the book "includes exclusive access to three downloadable yoga nidra meditations"; the publisher blurb says each phase includes a downloadable meditation. I did not see the download instructions in the book itself.
+- **Separate audio companion:** *The Daring to Rest Yoga Nidra Meditation Program: A 40-Day Journey to Break the Cycle of Fatigue and Restore Vitality, Purpose, and Power*.
+  - Sounds True, March 2018, about 5 hours (4:59:13).
+  - Streaming/digital ISBN 978-1-68364-072-1; 6 CDs ISBN 978-1-68364-069-1.
+  - $44.07 digital / $69.95 for the CDs (Sounds True store product data). Sounds True's store metadata tags it end-of-life (Oct 2025), so get it while it is available.
+  - This programme is **sold separately**; it does not come with the book.
+- **Dutch edition:** *Durf te rusten: win je kracht terug met yoga nidra rustmeditatie*.
+  - Translated by Vera Groen; Samsara, Amsterdam, [2019].
+  - 255 pp., 23 cm, ISBN 978-94-92995-16-2 (KB record). The record I saw does not state the binding.
+  - The catalogue doesn't say whether it has Dutch audio.
+
+**Tradition / lineage:** Independent; her own "Daring to Rest" women's programme. Sounds True's contributor bio calls her the founder of Bold Tranquility.
+- The 2017 Sounds True interview introduces her as **certified in the Amrit method and trained to Level 2 in iRest**. Her first teacher is not named in the sources I read; in the interview she describes walking into a yoga nidra class at a local studio but does not name who led it.
+- In Chapter 2 she presents Satyananda as the root of most Western yoga nidra, and names Amrit Desai and Richard Miller as later developers.
+- Her explanations combine an iRest/Miller-style five-*kośa* map with an Amrit/Desai-style brainwave "staircase".
+- The project brief says she was "Satyananda-trained". Nothing I read supports that.
+
+**Length / format:** xvi + 223 pp., 23 cm (catalogue; Google counts 248). Prose chapters, with complementary practices in every chapter. Notes and Recommended Reading. Appendix 1 holds scripts for the Daring to Rest meditations and Appendix 2 is a "toolbox" (both from the table of contents; not seen). Three downloadable meditations are said to be included (author's site, publisher blurb).
 
 ## Confidence
 - **Certain (seen directly):**
@@ -216,6 +217,11 @@ I did not see the scripts (Appendix 1). The stage sequence below is put together
   - Who her first yoga nidra teacher was (not named in the sources read).
 - **Small inconsistency:** the Chapter 2 sample says the programme runs through chapters four to twelve, but the table of contents has eleven chapters.
 - **Note on the brief and compendium:** the brief calls her "Satyananda-trained". Nothing I read supports that; the interview says Amrit and iRest. Compendium `02` calls the approach "Bold Rest"; the sources say her company was Bold Tranquility. `02` should be corrected, and should mention the Amrit/iRest training, the Rest/Release/Rise phases and the three included downloads.
+
+## Sources and method
+
+> **Basis of this summary:** Sample chapters / preview read. I read the publisher-authorised ebook sample (via OverDrive): the front matter, the "Dear Sister" letter, the Introduction, all of Chapter 1 and about the first half of Chapter 2. I also read one publisher excerpt (Sounds True blog; the page says only "Excerpted from Daring to Rest" and does not name the chapter; its content suggests a later chapter), and I saw the real table of contents in the ebook's navigation and the real track list of the separate audio programme in its OverDrive sample player. Everything about Chapter 3 onward (the phase chapters and the appendix scripts) comes **from secondary sources only**: the author's 2017 Sounds True interview (full transcript), a Sounds True staff member's account of doing the 40 days, one review of the audio programme, and Goodreads. Google Books has no preview; the Internet Archive scan is open only to print-disabled users, so I did not use it.
+> Read for this summary: the OverDrive ebook sample and audio sample player; the Sounds True interview transcript, excerpt and blog posts; Day 2018; Cobb 2019; Goodreads; the author's site; library catalogues (Google Books, Open Library, Internet Archive metadata, KB). Full links are in "Full source list" at the end.
 
 ## Full source list
 - OverDrive ebook listing: https://spl.overdrive.com/media/3369529, and the publisher's sample reader opened from it: https://samples.overdrive.com/?crid=e9b74734-66f0-4ddf-8034-4864df35cff2&.epub-sample.overdrive.com

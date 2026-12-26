@@ -2,46 +2,7 @@
 
 *English translation:* ***Yoga Nidra Meditation: The Sleep of the Sages*** (Inner Traditions, 2017) [@bonnasse2017]. This is the same work. The English copyright page states it was "originally published in 2015 in French" under the Almora title. Cite them as original and translation, not as two books.
 
-> **Basis of this summary:** Sample chapters / preview read. That means: (1) the publisher's online excerpt, which is the whole closing section of Part II, "The Ultimate Surrender", in the English edition; (2) the table of contents, read on the contents pages of the Google Books preview of the English ebook and checked against the TOC on the author's "Excerpt Light of Consciousness" page, which adds the session titles and two Part III headings; (3) short keyword snippets from Google Books "search inside" for the English edition, covering sankalpa, rotation, falling asleep, minutes/hours, Satyananda, Swami Rama, Boyes, sophrology, hypnosis, the Vijñāna Bhairava Tantra, "ancient", and the copyright and translator lines. A second round of search-inside queries (revision) covered Osuna, "radiant", countdown, "108", purify, "hold your breath", retention, "Blue Star", "five minutes", "twenty years", and sleep-equivalence and safety terms ("hours of sleep", "four hours", "hour of yoga nidra", "equivalent", "equal", contraindic-, caution, pregnant, trauma, danger). Of the French original I saw only catalogue records. I did **not** read Part I, most of Part II, or the four session scripts. I saw only fragments of the scripts, as search-inside snippets.
-> Read for this summary:
-> - https://www.almora.fr/product/show/9782351182383/yoganidra-la-pratique-du-sommeil-conscient (French publisher page)
-> - https://www.simonandschuster.net/books/Yoga-Nidra-Meditation/Pierre-Bonnasse/9781620556771 (distributor page: description, excerpt "The Ultimate Surrender", blurbs, product details)
-> - https://books.google.com/books?vid=ISBN9781620556771 (English print record)
-> - https://books.google.com/books?vid=ISBN9781620556788 → https://books.google.com/books?id=2mIoDwAAQBAJ (English ebook: preview contents pages, search-inside snippets)
-> - https://books.google.com/books?vid=ISBN9782351182383 (French print record) and https://books.google.com/books?id=s1qbDgAAQBAJ (French ebook record)
-> - https://bookshare.org/browse/book/1791587
-> - https://openlibrary.org/works/OL19722408W (and its editions list)
-> - https://books.google.com/books?id=2mIoDwAAQBAJ&jscmd=SearchWithinVolume2&q=… (the search-inside results for the queries above, read as returned snippets with page IDs)
-> - https://openlibrary.org/works/OL19722408W/editions.json (page counts per edition)
-> - https://www.nidra-yoga.com/ ; https://www.nidra-yoga.com/yoga-nidra/ ; https://www.nidra-yoga.com/yoga-nidra-meditation/ ; https://www.nidra-yoga.com/excerpt-pierre-bonnasse-light-consciousness/ (redirects to pierrebonnasse.com; carries the full English TOC) ; https://www.nidra-yoga.com/publications/livres/ ; https://www.nidra-yoga.com/biblio-livres/yoga-nidra-108-pratiques/ ; https://www.nidra-yoga.com/publications/articles-and-entretiens/ (author's site)
-> - https://www.spiralnature.com/reviews/what-is-mindfulness-five-book-reviews/ (review, Donyae Coles, 2018)
-> - http://intuitive-connections.net/2017/book-yoga-nidra.html (review, Henry Reed, 2017)
-> - https://www.rishiyogashala.com/ ; https://www.rishiyogashala.com/formation-yoga-inde/formation-yoga-nidra-inde-francais/ ; https://www.rishiyogashala.com/mediatheque/yn-fete-sommeil-article-pb/ (author's school)
-> - https://www.goodreads.com/book/show/34063860-yoga-nidra-meditation ; https://www.goodreads.com/book/show/25972596-yoga-nidra---la-pratique-du-sommeil-conscient (reception only)
-> - https://bagchee.com/books/BB117470/yoga-nidra-beyond-wakefulness-dreams-deep-sleep (ISBN of the 2016 Indian edition)
-> - https://www.esprityoga.fr/pierre-bonnasse-le-but-du-yoga-est-de-reconnaitre-cette-conscience-qui-contient-tout/ (2022 interview; about the Devī Gītā, not yoga nidra; not used)
-> - Tried but blocked (HTTP 403): innertraditions.com and simonandschuster.com book pages.
-
-**Where to get it:**
-- **French original:** Almora, Paris, 20 March 2015. Almora's page gives the series as "Spirit Pratique"; Google Books gives "Spiritualités pratiques" (ISSN 2269-7101). Paperback, ISBN 978-2-35118-238-3, €7.50. The ebook is ISBN 978-2-35118-265-9; Google Books lists it under Dervy, a sister imprint in the Trédaniel group.
-- **English translation:** *Yoga Nidra Meditation: The Sleep of the Sages*, translated by Karina Bharucha. Inner Traditions, Rochester VT, 7 Nov 2017. Paperback ISBN 978-1-62055-677-1; ebook ISBN 978-1-62055-678-8; list price US$16.95.
-- **Earlier English edition:** the author's site also lists *Yoga Nidra: Beyond Wakefulness, Dreams and Deep Sleep* (Zen Publications, Mumbai, 2016; ISBN 978-93-85902-21-5). Whether it uses the same translation is not verified.
-- **No free legitimate full text** found. Google Books has a limited preview of the English ebook. Open Library lists two English editions and no lending scan.
-- **No companion audio** found.
-
-**Tradition / lineage:** Independent French teacher. No Bihar School affiliation is stated in the sources I read; he cites the Himalayan tradition (Swami Rama, Swami Veda Bharati) and Advaita among his influences.
-- **Background:** poet and essayist; formerly a sophrology trainer and director of studies at a sophrology school. He has lived in Rishikesh since 2015 and co-founded Rishi Yoga Shala there, a French-language school that also runs courses in the Pyrenees.
-- **Sources he draws on:**
-  - Advaita Vedānta: Ramana Maharshi, Nisargadatta, Śaṅkara's *Upadeśa Sāhasrī*.
-  - Kashmir Śaiva tantra, especially the *Vijñāna Bhairava Tantra*.
-  - Sri Anirvan and the Gurdjieff Work: Henri Tracol is cited in the endnotes.
-  - Satyananda, credited with systematizing the method.
-  - The Himalayan tradition: Swami Rama and Swami Veda Bharati.
-
-**Length / format:**
-- **French:** 206 pp. (Google Books print record; Almora's page gives no page count), pocket format (176 × 111 mm, per Almora); 133 pp. in the Google Books ebook record.
-- **English:** 160 pp. (Simon & Schuster; Open Library's ebook record, ISBN 9781620556788). Open Library records "ix, 149 pages" for the print first US edition (ISBN 9781620556771).
-- **Contents:** about half philosophy, half practice manual. It has four complete written sessions and "115 Practices to Inspire and Create Your Sessions". There is no audio.
+> **Based on:** Sample chapters read. Details: [Sources and method](#sources-and-method).
 
 ## In one paragraph
 A compact, contemplative handbook. It presents yoga nidra as "conscious sleep": you let body and mind go to sleep while awareness stays alert. You do this to watch waking, dreaming and deep sleep from the inside, and finally to recognise the unchanging awareness in which all three appear (the Māṇḍūkya "fourth"). The first half gives the Indian philosophy behind this: states of consciousness, the sheaths, the elements, the energy body, a yogic psychology of the unconscious, fears, desires, and sleep as a rehearsal for death. The second half is practical:
@@ -229,9 +190,32 @@ Both are listed on the author's site.
 - Skip the general Indian-philosophy primer in the Introduction and Part I as a source for your own history or philosophy chapters. Use scholarly sources (Birch & Hargreaves, Mallinson & Singleton) instead.
 - If you want his mature method, look at the 2019 French *108 pratiques*. It is not translated, so ask whether you read French well enough to use it.
 
-## Short quotes (optional, max 2, each under 25 words, with page if known)
+## Short quotes
 - "I can relax without practicing Yoga Nidra, but I cannot practice Yoga Nidra without being relaxed, just as in meditation." — Bonnasse 2017 (tr. Bharucha), Part II, "The Ultimate Surrender" (publisher's excerpt; page not known).
 - "Yoga Nidra is simply recognizing what I have always been, even before knowing that 'I am.'" — same section (publisher's excerpt; page not known).
+
+## About the book
+
+**Where to get it:**
+- **French original:** Almora, Paris, 20 March 2015. Almora's page gives the series as "Spirit Pratique"; Google Books gives "Spiritualités pratiques" (ISSN 2269-7101). Paperback, ISBN 978-2-35118-238-3, €7.50. The ebook is ISBN 978-2-35118-265-9; Google Books lists it under Dervy, a sister imprint in the Trédaniel group.
+- **English translation:** *Yoga Nidra Meditation: The Sleep of the Sages*, translated by Karina Bharucha. Inner Traditions, Rochester VT, 7 Nov 2017. Paperback ISBN 978-1-62055-677-1; ebook ISBN 978-1-62055-678-8; list price US$16.95.
+- **Earlier English edition:** the author's site also lists *Yoga Nidra: Beyond Wakefulness, Dreams and Deep Sleep* (Zen Publications, Mumbai, 2016; ISBN 978-93-85902-21-5). Whether it uses the same translation is not verified.
+- **No free legitimate full text** found. Google Books has a limited preview of the English ebook. Open Library lists two English editions and no lending scan.
+- **No companion audio** found.
+
+**Tradition / lineage:** Independent French teacher. No Bihar School affiliation is stated in the sources I read; he cites the Himalayan tradition (Swami Rama, Swami Veda Bharati) and Advaita among his influences.
+- **Background:** poet and essayist; formerly a sophrology trainer and director of studies at a sophrology school. He has lived in Rishikesh since 2015 and co-founded Rishi Yoga Shala there, a French-language school that also runs courses in the Pyrenees.
+- **Sources he draws on:**
+  - Advaita Vedānta: Ramana Maharshi, Nisargadatta, Śaṅkara's *Upadeśa Sāhasrī*.
+  - Kashmir Śaiva tantra, especially the *Vijñāna Bhairava Tantra*.
+  - Sri Anirvan and the Gurdjieff Work: Henri Tracol is cited in the endnotes.
+  - Satyananda, credited with systematizing the method.
+  - The Himalayan tradition: Swami Rama and Swami Veda Bharati.
+
+**Length / format:**
+- **French:** 206 pp. (Google Books print record; Almora's page gives no page count), pocket format (176 × 111 mm, per Almora); 133 pp. in the Google Books ebook record.
+- **English:** 160 pp. (Simon & Schuster; Open Library's ebook record, ISBN 9781620556788). Open Library records "ix, 149 pages" for the print first US edition (ISBN 9781620556771).
+- **Contents:** about half philosophy, half practice manual. It has four complete written sessions and "115 Practices to Inspire and Create Your Sessions". There is no audio.
 
 ## Confidence
 - **Certain (seen directly):**
@@ -261,3 +245,25 @@ Both are listed on the author's site.
   - Whether the 2016 Zen Publications edition uses the same translation.
   - Whether the appendix interview is the 2015 *Journal du Yoga* interview.
 - **Registry note:** bonnasse2017 is correctly the translation of bonnasse2015fr, not a second title. The 🔎 flag on the bonnasse2017 entry in `02` can be cleared for publication details.
+
+## Sources and method
+
+> **Basis of this summary:** Sample chapters / preview read. That means: (1) the publisher's online excerpt, which is the whole closing section of Part II, "The Ultimate Surrender", in the English edition; (2) the table of contents, read on the contents pages of the Google Books preview of the English ebook and checked against the TOC on the author's "Excerpt Light of Consciousness" page, which adds the session titles and two Part III headings; (3) short keyword snippets from Google Books "search inside" for the English edition, covering sankalpa, rotation, falling asleep, minutes/hours, Satyananda, Swami Rama, Boyes, sophrology, hypnosis, the Vijñāna Bhairava Tantra, "ancient", and the copyright and translator lines. A second round of search-inside queries (revision) covered Osuna, "radiant", countdown, "108", purify, "hold your breath", retention, "Blue Star", "five minutes", "twenty years", and sleep-equivalence and safety terms ("hours of sleep", "four hours", "hour of yoga nidra", "equivalent", "equal", contraindic-, caution, pregnant, trauma, danger). Of the French original I saw only catalogue records. I did **not** read Part I, most of Part II, or the four session scripts. I saw only fragments of the scripts, as search-inside snippets.
+> Read for this summary:
+> - https://www.almora.fr/product/show/9782351182383/yoganidra-la-pratique-du-sommeil-conscient (French publisher page)
+> - https://www.simonandschuster.net/books/Yoga-Nidra-Meditation/Pierre-Bonnasse/9781620556771 (distributor page: description, excerpt "The Ultimate Surrender", blurbs, product details)
+> - https://books.google.com/books?vid=ISBN9781620556771 (English print record)
+> - https://books.google.com/books?vid=ISBN9781620556788 → https://books.google.com/books?id=2mIoDwAAQBAJ (English ebook: preview contents pages, search-inside snippets)
+> - https://books.google.com/books?vid=ISBN9782351182383 (French print record) and https://books.google.com/books?id=s1qbDgAAQBAJ (French ebook record)
+> - https://bookshare.org/browse/book/1791587
+> - https://openlibrary.org/works/OL19722408W (and its editions list)
+> - https://books.google.com/books?id=2mIoDwAAQBAJ&jscmd=SearchWithinVolume2&q=… (the search-inside results for the queries above, read as returned snippets with page IDs)
+> - https://openlibrary.org/works/OL19722408W/editions.json (page counts per edition)
+> - https://www.nidra-yoga.com/ ; https://www.nidra-yoga.com/yoga-nidra/ ; https://www.nidra-yoga.com/yoga-nidra-meditation/ ; https://www.nidra-yoga.com/excerpt-pierre-bonnasse-light-consciousness/ (redirects to pierrebonnasse.com; carries the full English TOC) ; https://www.nidra-yoga.com/publications/livres/ ; https://www.nidra-yoga.com/biblio-livres/yoga-nidra-108-pratiques/ ; https://www.nidra-yoga.com/publications/articles-and-entretiens/ (author's site)
+> - https://www.spiralnature.com/reviews/what-is-mindfulness-five-book-reviews/ (review, Donyae Coles, 2018)
+> - http://intuitive-connections.net/2017/book-yoga-nidra.html (review, Henry Reed, 2017)
+> - https://www.rishiyogashala.com/ ; https://www.rishiyogashala.com/formation-yoga-inde/formation-yoga-nidra-inde-francais/ ; https://www.rishiyogashala.com/mediatheque/yn-fete-sommeil-article-pb/ (author's school)
+> - https://www.goodreads.com/book/show/34063860-yoga-nidra-meditation ; https://www.goodreads.com/book/show/25972596-yoga-nidra---la-pratique-du-sommeil-conscient (reception only)
+> - https://bagchee.com/books/BB117470/yoga-nidra-beyond-wakefulness-dreams-deep-sleep (ISBN of the 2016 Indian edition)
+> - https://www.esprityoga.fr/pierre-bonnasse-le-but-du-yoga-est-de-reconnaitre-cette-conscience-qui-contient-tout/ (2022 interview; about the Devī Gītā, not yoga nidra; not used)
+> - Tried but blocked (HTTP 403): innertraditions.com and simonandschuster.com book pages.

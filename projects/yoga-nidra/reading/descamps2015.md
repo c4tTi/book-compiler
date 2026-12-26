@@ -2,28 +2,7 @@
 
 *English gloss of the title:* "Yoga Nidra and the Waking Dream". There is no English translation.
 
-> **Basis of this summary:** Secondary only. **I did not read the book**; Google Books has no preview, and I found no sample, table of contents or review. I used the publisher's description, the 2023 bookseller presentation, library catalogues (BnF, SUDOC), and archived pages of the author's own website: a 2005 article on yoga nidra, a 2006 text on dreams and the waking dream, and his 2016 home page. **These web texts are by the author but are not the book.** Read them as his views ten years earlier.
-> Read for this summary (key sources; the full list and the failed attempts are under **Confidence**):
-> - https://loriginel.com/produit/yoga-nidra-et-reve-eveille-de-marc-alain-descamps/ (publisher's page)
-> - https://catalogue.bnf.fr/ark:/12148/cb44374267s and https://www.sudoc.fr/188071717.xml (catalogue records)
-> - https://web.archive.org/web/20050220151057/http://www.europsy.org:80/marc-alain/yn.html (author's 2005 article "Yoga-nidra ou la visualisation en relaxation profonde")
-
-**Where to get it:**
-- **First printing:** Éditions Accarias-L'Originel, Paris, 26 June 2015. ISBN 978-2-86316-258-3, €16.50. Legal deposit July 2015; printed by CPI Firmin-Didot. One bookseller lists this ISBN as unavailable.
-- **Current printing:** reissued under a new ISBN, 978-2-86316-365-8, dated 31 July 2023, €16.50. The publisher now sells it under this ISBN. SUDOC treats both ISBNs as one edition, with a later legal deposit of 2017 and a 2023 printing date, so this is a **reprint, not a revised edition**. The bookseller's "160 pp." against the BnF's 157 pp. is probably just a difference in counting.
-- **Publisher:** Accarias-L'Originel, which now trades as "Éditions L'Originel" at loriginel.com (the old originel-accarias.com redirects there). The brief's publisher is **confirmed**. L'Originel shelves the book under "Non-Dualité". Distribution is by Dilisco.
-- **Not available:** no ebook, no Google Books preview, no free or legitimate full text, no companion audio found. The BnF holds a copy at Tolbiac (Rez-de-jardin research library, closed stacks; request it in advance). SUDOC lists two French academic library holdings.
-- **Not in the compendium yet:** the book has no entry in `compendium/02-source-books.md` (nor in `sources.jsonl`). A short entry for the French section would read: "Descamps 2015, French psychology/transpersonal; secondary-only summary; current ISBN 978-2-86316-365-8 (2023 reprint)". I was not allowed to edit `02` in this revision.
-
-**Tradition / lineage:** Independent. Western academic psychology with a transpersonal and spiritual orientation. No yoga nidra teacher of his own is named in anything I saw. The publisher's text credits **Satyananda** with systematising the practice. His 2005 article says the same, and adds that Satyananda began teaching it to Westerners around 1968, naming Swami Devatmananda, Denis Boyes and Bhaktananda as people who then spread it.
-- **The author:** Marc-Alain Descamps (Agen 1930 – Paris 2018). According to the BnF authority record, in 1988 he was *maître de conférences* (senior lecturer) in social psychology at Université Paris V (René-Descartes) and president of the Association française du Transpersonnel. His own website (2016 home page) says he taught psychology "at the Sorbonne, then at Université René Descartes (Paris V)" from 1966 to 1994. It also calls him a waking-dream psychoanalyst (*psychanalyste Rêve Eveillé*) and a yoga teacher, and says he made ten trips to India. The registry's "Sorbonne professor" overstates his rank. "Former Paris V psychology lecturer" is the safe description.
-- **His other books show three long-standing interests:**
-  - **Dreams and directed dreaming:** *La maîtrise des rêves* (1983); *La révolution transpersonnelle des rêves* (with C. Bouchet and P. Weil, 1988); *Le rêve éveillé* (a 61-page booklet, 1999); *Les rêves : les comprendre et les diriger* (2006).
-  - **Body psychotherapies:** *Corps et psyché : histoire des psychothérapies par le corps* (1992).
-  - **Yoga and meditation:** *Histoire du hatha-yoga : en France, passé et présent* (Almora, 2011); *L'éveil de la kundalini* (2005, 2014); *La méditation* (Accarias-L'Originel, 2014, the sibling of this book). His website also lists a self-published booklet *Yoga-Nidra* (2004). The 2005 web article ends "read the rest in the booklet *Yoga-Nidra*", so that booklet is probably a forerunner of this book (my inference).
-- He also edited near-death-experience publications, and he prefaced a guided-relaxation book with a CD (Joëlle Maurel, *Relaxations et méditations guidées*, Trédaniel, 2013).
-
-**Length / format:** One paperback volume of 157 pp., 21 cm (13.5 × 21 cm, 200 g), illustrated, with a 2-page bibliography and a glossary (BnF, SUDOC). The 2023 presentation says the book "proposes numerous practical exercises". **Whether it contains full read-aloud scripts is not verified.** No audio.
+> **Based on:** Not read: secondary sources only. Details: [Sources and method](#sources-and-method).
 
 ## In one paragraph
 A short book by a French psychology lecturer, transpersonal writer and waking-dream analyst. It puts two lying-down practices side by side. The first is yoga nidra, which the publisher's text says was systematised by Swami Satyananda. The second is the *rêve éveillé* ("waking dream"), the French psychotherapy of guided imagery that goes back to Robert Desoille. The publisher presents yoga nidra as "yogic sleep": deep relaxation plus a widening of awareness, learned by grazing sleep without falling asleep, which lets images from the unconscious surface. It presents the waking dream as a dream without sleep that reaches symbols and archetypes. The 2023 bookseller presentation adds that the two share the "substance of their message" but **each offers a different practice**, so the book seems to set out two parallel methods rather than translate one into the other (not verified). It promises a lot: sleep without sleeping pills, mastery of one's thinking, healing of traumas and access to "light and Love". It is aimed at French-speaking yoga and personal-growth readers, not clinicians.
@@ -122,10 +101,29 @@ Sources are marked: **[pub]** publisher's description; **[2005]** and **[2006]**
 - **Treat Jungian or transpersonal claims (archetypes, superconscious, the divine) as one interpretive frame among others**, not as an explanation of how yoga nidra works.
 - **When citing:** describe the author as a former Paris V psychology lecturer (*maître de conférences*), not "Sorbonne professor". Cite the edition you actually read (2015 first printing or 2023 reprint, same text).
 
-## Short quotes (optional, max 2, each under 25 words, with page if known)
+## Short quotes
 *Both quotes come from the publisher's online description, not from the book. Whether that text is the back cover is unconfirmed. The second sentence also appears word for word in the author's own 2005 web article.*
 - "Pour cela le Yoga-Nidra utilise la méthode la plus simple : frôler le sommeil, sans s'endormir lors d'une relaxation allongée." ("To do this, yoga nidra uses the simplest method: grazing sleep without falling asleep, in a lying relaxation.") — publisher's description, L'Originel book page.
 - "Malheureusement Yoga-Nidra, tel qu'il se diffuse actuellement en Occident est en train de se scléroser et de perdre de sa puissance." ("Unfortunately yoga nidra, as it is now spreading in the West, is ossifying and losing its power.") — same source; also Descamps, "Yoga-nidra ou la visualisation en relaxation profonde" (europsy.org, archived 2005).
+
+## About the book
+
+**Where to get it:**
+- **First printing:** Éditions Accarias-L'Originel, Paris, 26 June 2015. ISBN 978-2-86316-258-3, €16.50. Legal deposit July 2015; printed by CPI Firmin-Didot. One bookseller lists this ISBN as unavailable.
+- **Current printing:** reissued under a new ISBN, 978-2-86316-365-8, dated 31 July 2023, €16.50. The publisher now sells it under this ISBN. SUDOC treats both ISBNs as one edition, with a later legal deposit of 2017 and a 2023 printing date, so this is a **reprint, not a revised edition**. The bookseller's "160 pp." against the BnF's 157 pp. is probably just a difference in counting.
+- **Publisher:** Accarias-L'Originel, which now trades as "Éditions L'Originel" at loriginel.com (the old originel-accarias.com redirects there). The brief's publisher is **confirmed**. L'Originel shelves the book under "Non-Dualité". Distribution is by Dilisco.
+- **Not available:** no ebook, no Google Books preview, no free or legitimate full text, no companion audio found. The BnF holds a copy at Tolbiac (Rez-de-jardin research library, closed stacks; request it in advance). SUDOC lists two French academic library holdings.
+- **Not in the compendium yet:** the book has no entry in `compendium/02-source-books.md` (nor in `sources.jsonl`). A short entry for the French section would read: "Descamps 2015, French psychology/transpersonal; secondary-only summary; current ISBN 978-2-86316-365-8 (2023 reprint)". I was not allowed to edit `02` in this revision.
+
+**Tradition / lineage:** Independent. Western academic psychology with a transpersonal and spiritual orientation. No yoga nidra teacher of his own is named in anything I saw. The publisher's text credits **Satyananda** with systematising the practice. His 2005 article says the same, and adds that Satyananda began teaching it to Westerners around 1968, naming Swami Devatmananda, Denis Boyes and Bhaktananda as people who then spread it.
+- **The author:** Marc-Alain Descamps (Agen 1930 – Paris 2018). According to the BnF authority record, in 1988 he was *maître de conférences* (senior lecturer) in social psychology at Université Paris V (René-Descartes) and president of the Association française du Transpersonnel. His own website (2016 home page) says he taught psychology "at the Sorbonne, then at Université René Descartes (Paris V)" from 1966 to 1994. It also calls him a waking-dream psychoanalyst (*psychanalyste Rêve Eveillé*) and a yoga teacher, and says he made ten trips to India. The registry's "Sorbonne professor" overstates his rank. "Former Paris V psychology lecturer" is the safe description.
+- **His other books show three long-standing interests:**
+  - **Dreams and directed dreaming:** *La maîtrise des rêves* (1983); *La révolution transpersonnelle des rêves* (with C. Bouchet and P. Weil, 1988); *Le rêve éveillé* (a 61-page booklet, 1999); *Les rêves : les comprendre et les diriger* (2006).
+  - **Body psychotherapies:** *Corps et psyché : histoire des psychothérapies par le corps* (1992).
+  - **Yoga and meditation:** *Histoire du hatha-yoga : en France, passé et présent* (Almora, 2011); *L'éveil de la kundalini* (2005, 2014); *La méditation* (Accarias-L'Originel, 2014, the sibling of this book). His website also lists a self-published booklet *Yoga-Nidra* (2004). The 2005 web article ends "read the rest in the booklet *Yoga-Nidra*", so that booklet is probably a forerunner of this book (my inference).
+- He also edited near-death-experience publications, and he prefaced a guided-relaxation book with a CD (Joëlle Maurel, *Relaxations et méditations guidées*, Trédaniel, 2013).
+
+**Length / format:** One paperback volume of 157 pp., 21 cm (13.5 × 21 cm, 200 g), illustrated, with a 2-page bibliography and a glossary (BnF, SUDOC). The 2023 presentation says the book "proposes numerous practical exercises". **Whether it contains full read-aloud scripts is not verified.** No audio.
 
 ## Confidence
 - **Certain (seen directly in catalogues and on the publisher's page):**
@@ -172,6 +170,14 @@ Sources are marked: **[pub]** publisher's description; **[2005]** and **[2006]**
 - Background: https://fr.wikipedia.org/wiki/R%C3%AAve_%C3%A9veill%C3%A9_dirig%C3%A9 ; https://fr.wikipedia.org/wiki/Yoga_nidra (no mention of Descamps); https://www.revue3emillenaire.com/blog/le-sentiment-de-lumiere-par-marc-alain-descams/ (about light mysticism; not used)
 - Project files for comparisons: `reading/sesma2022.md`, `reading/mathieu2018.md`, `reading/desai2017.md`, `reading/wildcroft2026.md`, `reading/miller2015a.md`, `compendium/99-bibliography.md`, `compendium/02-source-books.md`
 - Tried without result: amazon.fr/dp/2863162586 and /2863163655 (captcha); babelio.com (connection reset / 503); decitre.fr, placedeslibraires.fr, fnac (403); mollat.com and abebooks.fr (no listing)
+
+## Sources and method
+
+> **Basis of this summary:** Secondary only. **I did not read the book**; Google Books has no preview, and I found no sample, table of contents or review. I used the publisher's description, the 2023 bookseller presentation, library catalogues (BnF, SUDOC), and archived pages of the author's own website: a 2005 article on yoga nidra, a 2006 text on dreams and the waking dream, and his 2016 home page. **These web texts are by the author but are not the book.** Read them as his views ten years earlier.
+> Read for this summary (key sources; the full list and the failed attempts are under **Confidence**):
+> - https://loriginel.com/produit/yoga-nidra-et-reve-eveille-de-marc-alain-descamps/ (publisher's page)
+> - https://catalogue.bnf.fr/ark:/12148/cb44374267s and https://www.sudoc.fr/188071717.xml (catalogue records)
+> - https://web.archive.org/web/20050220151057/http://www.europsy.org:80/marc-alain/yn.html (author's 2005 article "Yoga-nidra ou la visualisation en relaxation profonde")
 
 ## Reviewer notes
 - **No guided passage quoted.** I tried both leads. The Internet Archive copy of europsy.org gave the author's 2005 yoga nidra article and 2006 dream text, which are used above. Neither contains a guided script or a table of contents for the book. Amazon.fr "Feuilleter" (captcha) and Babelio (connection reset) could not be opened. A guided example has to wait until the book is read.

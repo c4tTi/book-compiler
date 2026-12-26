@@ -1,23 +1,6 @@
 # Rest Is Resistance: A Manifesto — Tricia Hersey (2022)
 
-> **Basis of this summary:** Sample chapters / preview read. I read the publisher's ebook sample on OverDrive in full: the whole Preface, the Introduction's opening blessing and its main text up to the start of Tenet 2. That is probably less than a tenth of the book. I also used the ebook's contents list, the US and UK publisher pages, catalogue data, reviews in *Publishers Weekly*, *BookPage* and *South Side Weekly*, The Nap Ministry's site and blog, and an NPR interview from 2020. I did **not** read Parts One to Four, and I could not search the full text for "yoga" or "nidra". The full link list and the pages that would not open are under "Sources and access notes" at the end of the file.
->
-> Read for this summary: see "Sources and access notes" at the end of the file.
-
-**Where to get it:**
-- **US:** Little, Brown Spark, New York, published 11 Oct 2022.
-  - Hardcover: ISBN 978-0-316-36521-5.
-  - Ebook: ISBN 978-0-316-36553-6.
-  - Unabridged audiobook read by the author: ISBN 978-1-6686-1108-1. *PW* also lists a CD, ISBN 978-1-6686-2541-5.
-  - It is volume 1 of a "Rest Is Resistance" series.
-- **UK:** Octopus (Hachette UK), on sale 13 Oct 2022, ISBN 978-1-78325-515-3, £18.99 (UK publisher page).
-  - A later UK edition is subtitled *Free Yourself from Grind Culture and Reclaim Your Life*. Open Library lists it as ISBN 978-1-78325-518-4 (Octopus, 2024; no page count). Google Books gave a different ISBN for a subtitled UK edition, 978-1-78325-517-7 (224 pp.), which Open Library does not have. I have not settled which is right; check the ISBN before citing that edition.
-- **Page counts differ by source:** 272 pp. is Hachette's listed figure (on its ebook page); Google Books gives 211 pp. for the hardcover; *PW* gave 224 pp. before publication.
-- **Free copies:** none legitimate. Libraries lend the ebook through OverDrive/Libby, and the publisher's free sample is on OverDrive.
-- **Related audio, not a companion to the book:** Hersey's "rest meditation" single "Rest Life" (Nov 2021) is on Apple Music, Spotify and YouTube. A full album of "Rest Meditations" is announced as "coming soon" on thenapministry.com.
-- **Follow-ups:** *The Nap Ministry's Rest Deck: 50 Practices to Resist Grind Culture* (2023; Wikipedia citing *USA Today*), and *We Will Rest! The Art of Escape* (November 2024, per the author's blog). Her blog describes the second as "meditations and poetry" with storytelling and art.
-
-**Tradition / lineage:** No yoga lineage. The book comes from The Nap Ministry, founded in 2016 by Hersey, a performance artist with an M.Div. from Candler School of Theology. She names its sources as Black liberation theology (James Cone), womanism and womanist theology, somatics, Afrofuturism (Octavia Butler), reparations theory and community organizing (blog, Jan 2021). The publisher's description gives a shorter list: Black liberation, womanism, somatics and Afrofuturism; its About-the-Author text also names cultural trauma among her research interests.  **Length / format:** 211–272 pp. depending on edition and source. A prose manifesto. Reviewers report journaling questions and meditations in the later parts (*South Side Weekly*), and the publisher promises "practical advice". The sample I read has no stage method, only one short guided-imagery passage. No audio comes with the book. The back matter includes Notes and "The Nap Ministry Library" (contents list).
+> **Based on:** Sample chapters read. Details: [Sources and method](#sources-and-method).
 
 ## In one paragraph
 *Rest Is Resistance* is the manifesto of The Nap Ministry, by the author her US publisher calls the "originator" of the movement to understand the liberatory power of rest. In lyrical, sermon-like prose, Hersey argues that **grind culture**, her name for white supremacy and capitalism working together, treats human bodies as machines. Resting, napping, daydreaming and slowing down therefore become acts of refusal, reparation and spiritual reconnection. The roots are Black American history (plantation labour, Jim Crow, the Great Migration) and her own family's "legacy of exhaustion", with her grandmother Ora as muse. It is written for the tired who still hope, explicitly for everyone, but centred on Black experience. It offers practices (per the publisher and reviewers) but, in the pages I sampled, no structured method, and it promises no health outcome. It offers a change of consciousness, which she calls "deprogramming", and an invitation to collective rest.
@@ -101,9 +84,28 @@ This is not a yoga nidra method. **In the sample I read** there are no stages, n
   - **Race and sleep.** `06` has no entry on racial sleep disparities. If you repeat the claim, cite primary sleep-epidemiology sources (for example a review of racial and ethnic sleep disparities) rather than Hersey. This is a gap in the compendium for `06`.
   - **Positionality.** If you are not writing from Black American experience, quote and credit rather than adopt her voice. The same care applies to yoga nidra's Indian sources (`08` §9).
 
-## Short quotes (optional, max 2, each under 25 words, with page if known)
+## Short quotes
 1. "Every shut eye ain't sleep. I am resting my eyes and listening for what God wants to tell me." Hersey's grandmother Ora, quoted in the Preface (ebook sample; print page not known).
 2. "So, stay here in rest, even for a few minutes each day before leaping into the comfort of intellectualizing this rest work." Introduction (ebook sample; print page not known).
+
+## About the book
+
+**Where to get it:**
+- **US:** Little, Brown Spark, New York, published 11 Oct 2022.
+  - Hardcover: ISBN 978-0-316-36521-5.
+  - Ebook: ISBN 978-0-316-36553-6.
+  - Unabridged audiobook read by the author: ISBN 978-1-6686-1108-1. *PW* also lists a CD, ISBN 978-1-6686-2541-5.
+  - It is volume 1 of a "Rest Is Resistance" series.
+- **UK:** Octopus (Hachette UK), on sale 13 Oct 2022, ISBN 978-1-78325-515-3, £18.99 (UK publisher page).
+  - A later UK edition is subtitled *Free Yourself from Grind Culture and Reclaim Your Life*. Open Library lists it as ISBN 978-1-78325-518-4 (Octopus, 2024; no page count). Google Books gave a different ISBN for a subtitled UK edition, 978-1-78325-517-7 (224 pp.), which Open Library does not have. I have not settled which is right; check the ISBN before citing that edition.
+- **Page counts differ by source:** 272 pp. is Hachette's listed figure (on its ebook page); Google Books gives 211 pp. for the hardcover; *PW* gave 224 pp. before publication.
+- **Free copies:** none legitimate. Libraries lend the ebook through OverDrive/Libby, and the publisher's free sample is on OverDrive.
+- **Related audio, not a companion to the book:** Hersey's "rest meditation" single "Rest Life" (Nov 2021) is on Apple Music, Spotify and YouTube. A full album of "Rest Meditations" is announced as "coming soon" on thenapministry.com.
+- **Follow-ups:** *The Nap Ministry's Rest Deck: 50 Practices to Resist Grind Culture* (2023; Wikipedia citing *USA Today*), and *We Will Rest! The Art of Escape* (November 2024, per the author's blog). Her blog describes the second as "meditations and poetry" with storytelling and art.
+
+**Tradition / lineage:** No yoga lineage. The book comes from The Nap Ministry, founded in 2016 by Hersey, a performance artist with an M.Div. from Candler School of Theology. She names its sources as Black liberation theology (James Cone), womanism and womanist theology, somatics, Afrofuturism (Octavia Butler), reparations theory and community organizing (blog, Jan 2021). The publisher's description gives a shorter list: Black liberation, womanism, somatics and Afrofuturism; its About-the-Author text also names cultural trauma among her research interests.
+
+**Length / format:** 211–272 pp. depending on edition and source. A prose manifesto. Reviewers report journaling questions and meditations in the later parts (*South Side Weekly*), and the publisher promises "practical advice". The sample I read has no stage method, only one short guided-imagery passage. No audio comes with the book. The back matter includes Notes and "The Nap Ministry Library" (contents list).
 
 ## Confidence
 - **Certain (read first-hand):**
@@ -127,6 +129,12 @@ This is not a yoga nidra method. **In the sample I read** there are no stages, n
   - the sources in the Notes for the historical and sleep-deprivation claims;
   - print page numbers for both quotes.
 - **For the compendium:** `02` §hersey2022 (line 154), `10` §10.8 (lines 255–258) and the `99-bibliography` annotation for [@hersey2022] (line 23) say the book shapes or frames how Stanley, Brody and others talk about rest. This needs softening: Brody (2017) predates it, and *Radiant Rest* (2021) does not cite Hersey. `08` §9 (line 96) only cites Hersey for rest as resistance to exhaustion culture, which is fine as written. Of the books checked so far, only Dinsmore-Tuli & Tuli (2020, p. 49) cite The Nap Ministry directly. `06` has nothing on racial sleep disparities.
+
+## Sources and method
+
+> **Basis of this summary:** Sample chapters / preview read. I read the publisher's ebook sample on OverDrive in full: the whole Preface, the Introduction's opening blessing and its main text up to the start of Tenet 2. That is probably less than a tenth of the book. I also used the ebook's contents list, the US and UK publisher pages, catalogue data, reviews in *Publishers Weekly*, *BookPage* and *South Side Weekly*, The Nap Ministry's site and blog, and an NPR interview from 2020. I did **not** read Parts One to Four, and I could not search the full text for "yoga" or "nidra". The full link list and the pages that would not open are under "Sources and access notes" at the end of the file.
+>
+> Read for this summary: see "Sources and access notes" at the end of the file.
 
 ## Sources and access notes
 Read for this summary:

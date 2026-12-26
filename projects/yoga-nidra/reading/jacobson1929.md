@@ -1,18 +1,6 @@
 # Progressive Relaxation — Edmund Jacobson (1929)
 
-> **Basis of this summary:** Secondary sources only; I did not read the book. No legitimate free copy or preview was found. The method is described from Paul Lehrer (2025, who cites the 1938 edition by chapter and page), the historian Ayesha Nathoo (2016), and Arnold Gessel (1989), who visited and worked with Jacobson monthly for about three years from c. 1965. Edition data come from library catalogue records.
-> Read for this summary: the full list of what I opened, and what was blocked, is under "Sources consulted" at the end.
-
-**Where to get it:** University of Chicago Press, 1929.
-- **1929 first edition:** xiii + 428 pp.; bibliography pp. 380–414; series "The University of Chicago monographs in medicine" (Open Library). The 1931 printing record adds "illus., diagrs., tables". Open Library also lists that 1931 printing.
-- **1938 second edition:** xvii + 493 pp.; bibliography pp. 432–476.
-- **1974 Midway Reprint:** 493 pp., ISBN 0-226-39059-4, the same page count as 1938. Its edition label is unconfirmed catalogue metadata: Open Library's record (bookseller-sourced) says "3rd Rev edition", and the Google Books record said "2, reprint, revised" when I first looked (I could not re-check it later because of a bot block).
-- **Free copy:** none found. Use a library or interlibrary loan: search WorldCat for holdings. HathiTrust has the 1938 edition as search-only (you can search inside it but not read it). Second-hand copies of the 1938/1974 printings are the practical route to owning it.
-- **Copyright:** the 1929 edition has been public domain in the US since 1 January 2025, but I found no digitised copy of it. Under life + 70 rules (EU, Switzerland, UK) it stays protected until the end of 2053. The 1938 and 1974 printings should be treated as in copyright.
-- **Popular companion:** *You Must Relax* (McGraw-Hill, 1934). The German *Entspannung als Therapie* (Klett-Cotta, 7th ed. 2011, 218 pp.) translates it, and Dinsmore-Tuli cites it.
-- **Audio:** none with the book. For the original method today, see Lehrer (2025) and progressiverelaxation.org (I could not confirm who runs it). That site, as I saw it, is a single page carrying Gessel's 1989 article; I found no recordings, courses or training materials offered there. Gessel mentions a small blue-covered instruction manual once sold by the Foundation for Scientific Relaxation; I did not find it in print.
-
-**Tradition / lineage:** None. This is Chicago clinical physiology and psychology: introspection, the knee-jerk reflex, and later electromyography (EMG), the electrical measurement of muscle activity. **Length / format:** a technical medical monograph, written for physicians, not a script book. Whether it mentions yoga is unchecked.
+> **Based on:** Not read: secondary sources only. Details: [Sources and method](#sources-and-method).
 
 ## In one paragraph
 Jacobson was a Chicago physician and physiologist who trained at Harvard. In this book he reports about twenty years of work (Wikipedia). His claim is that tension in the skeletal muscles is part of nervousness, anxiety and many "functional" illnesses, and that a patient can be *taught*, as a skill, to remove even residual tension. Removing it calms emotion and mental activity too. Nathoo describes it as a technical book for doctors and scientists, followed in 1934 by the popular *You Must Relax*. For a yoga nidra writer it matters for three reasons:
@@ -117,10 +105,25 @@ So Jacobson is a plausible ancestor of the *body-sequence and tension* layer of 
   - **Citing the attribution that Birch & Hargreaves compare yoga nidra with Jacobson.** They do not.
   - **The 1929 vs 1938 edition.** If you quote method details, cite the 1938 2nd edition, which modern authors use. Cite 1924/1929 for priority.
 
-## Short quotes (optional, max 2, each under 25 words, with page if known)
+## Short quotes
 No quote from the 1929 text itself could be checked; both below are secondary.
 - "It is physically impossible to be nervous [or tense] in any part of your body, if in that part you are completely relaxed." (Jacobson, *You Must Relax*, 1934, p. 43, as quoted by Nathoo 2016; the bracket appears in Nathoo's quotation, and whether it is hers is unclear.)
 - "Deliberate tension is used not to induce relaxation but as a didactic procedure for learning to recognize and control small amounts of tension." (Lehrer 2025, describing Jacobson's method)
+
+## About the book
+
+**Where to get it:** University of Chicago Press, 1929.
+- **1929 first edition:** xiii + 428 pp.; bibliography pp. 380–414; series "The University of Chicago monographs in medicine" (Open Library). The 1931 printing record adds "illus., diagrs., tables". Open Library also lists that 1931 printing.
+- **1938 second edition:** xvii + 493 pp.; bibliography pp. 432–476.
+- **1974 Midway Reprint:** 493 pp., ISBN 0-226-39059-4, the same page count as 1938. Its edition label is unconfirmed catalogue metadata: Open Library's record (bookseller-sourced) says "3rd Rev edition", and the Google Books record said "2, reprint, revised" when I first looked (I could not re-check it later because of a bot block).
+- **Free copy:** none found. Use a library or interlibrary loan: search WorldCat for holdings. HathiTrust has the 1938 edition as search-only (you can search inside it but not read it). Second-hand copies of the 1938/1974 printings are the practical route to owning it.
+- **Copyright:** the 1929 edition has been public domain in the US since 1 January 2025, but I found no digitised copy of it. Under life + 70 rules (EU, Switzerland, UK) it stays protected until the end of 2053. The 1938 and 1974 printings should be treated as in copyright.
+- **Popular companion:** *You Must Relax* (McGraw-Hill, 1934). The German *Entspannung als Therapie* (Klett-Cotta, 7th ed. 2011, 218 pp.) translates it, and Dinsmore-Tuli cites it.
+- **Audio:** none with the book. For the original method today, see Lehrer (2025) and progressiverelaxation.org (I could not confirm who runs it). That site, as I saw it, is a single page carrying Gessel's 1989 article; I found no recordings, courses or training materials offered there. Gessel mentions a small blue-covered instruction manual once sold by the Foundation for Scientific Relaxation; I did not find it in print.
+
+**Tradition / lineage:** None. This is Chicago clinical physiology and psychology: introspection, the knee-jerk reflex, and later electromyography (EMG), the electrical measurement of muscle activity.
+
+**Length / format:** a technical medical monograph, written for physicians, not a script book. Whether it mentions yoga is unchecked.
 
 ## Confidence
 - **Certain (catalogue records seen):** the 1929 and 1938 page counts, bibliography pages, series, the 1974 ISBN and page count, no Google Books preview, HathiTrust search-only for 1938, and that the German *Entspannung als Therapie* translates *You Must Relax*.
@@ -137,6 +140,11 @@ No quote from the 1929 text itself could be checked; both below are secondary.
   - the German Wikipedia claim of "30 muscle groups" in the original, which I could not source;
   - what Schultz's Ch. XII actually says about Jacobson.
 - **Not read:** the 1924 "Technic" paper, Singleton 2005 itself (paywalled; only its reference list seen), Lehrer 1982, and all the 1929–39 reviews.
+
+## Sources and method
+
+> **Basis of this summary:** Secondary sources only; I did not read the book. No legitimate free copy or preview was found. The method is described from Paul Lehrer (2025, who cites the 1938 edition by chapter and page), the historian Ayesha Nathoo (2016), and Arnold Gessel (1989), who visited and worked with Jacobson monthly for about three years from c. 1965. Edition data come from library catalogue records.
+> Read for this summary: the full list of what I opened, and what was blocked, is under "Sources consulted" at the end.
 
 ## Sources consulted
 

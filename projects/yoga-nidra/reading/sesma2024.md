@@ -6,38 +6,7 @@
 
 **Bottom line for your book:** *Take* the five-elements ladder (earth → ether) as a ready module, her facilitator cautions and set-up guidance, and the idea of changing the theme while keeping the stage structure stable (her stated principle; the scripts themselves were not seen). *Skip* the family-constellation, *Kybalion*, Sheldrake and Dispenza framing as presented, and her website's health claims. *Verify in the book* where and how she places the sankalpa and runs the rotation: the preview stops before the first script. **All of these recommendations rest on the introductory chapters, the preface to the journeys, the titles and her website, not on any script.**
 
-> **Basis of this summary:** Sample chapters / preview read, but only the front matter. **None of the thirteen session scripts was seen.** In the Google Books ebook preview I read the copyright page, the full contents ("Sumario"), the whole Introducción, and alternate pages of the four introductory chapters (odd-numbered preview pages from PT11 on are not shown). The preview ends at about PT29, inside the preface to the journeys and before journey one. I also read the introductory chapter as the author publishes it on her site, her website pages, the publisher's pages and bibliographic records, and used Google Books search-inside results (short snippets with page ids, e.g. PT21, PT23, PT27; fragments only, not previewed pages). Interviews and recordings: titles and descriptions only. In the October 2026 revision I tried again to reach script text (Google Books search-inside, the Kairós catalogue page and press sheet, BookBeat, the author's site, YouTube) and found none (details under "Reviewer notes").
-> Read for this summary:
-> - Google Books ebook preview (front matter to about PT29): https://books.google.com/books?id=6ePeEAAAQBAJ&printsec=frontcover
-> - Google Books search-inside snippets for the same ebook (e.g. &q=cakra, &q=psiconautas): https://books.google.com/books?id=6ePeEAAAQBAJ&q=cakra
-> - Kairós catalogue page and press sheet: https://www.editorialkairos.com/catalogo/p/doce-viajes · https://www.editorialkairos.com/s/DoceViajes-info.pdf
-> - Author's site, book page and introductory chapter: https://anasesmanuez.com/libro-doce-viajes-yoga-nidra/ · https://anasesmanuez.com/entre-dos-mundos/
-> - Author's site, practice pages used for posture, sankalpa and contraindications: https://anasesmanuez.com/sankalpa-el-poder-de-la-intencion/ · https://anasesmanuez.com/que-es-yoga-nidra/ · https://anasesmanuez.com/contraindicaciones-practica-yoga-nidra/
-> - Sesma & Isern (2016) article on a standard session: https://www.yogaenred.com/2016/01/13/yoga-nidra-un-viaje-de-la-piel-al-alma/
-> - BookBeat listing (checked for a sample; none): https://bookbeat.com/at/book/doce-viajes-1193864
-> - Full list under "Sources consulted" at the end.
-
-**Where to get it:**
-- **Print:** Editorial Kairós, Barcelona, collection *Sabiduría perenne* (ref. 1131). ISBN 978-84-1121-199-4; 144 pp.; 13 × 20 cm; €16 (€15.38 before VAT).
-- **Ebook:** EPUB without DRM, ISBN 978-84-1121-220-5, €6.72 on Kairós's site. The copyright page also lists a Kindle ISBN, 978-84-1121-221-2.
-- **No free full text.** Google Books shows a preview of the front matter (see Basis). The author publishes the introductory chapter "Entre dos mundos" on her site, in a slightly different wording from the printed one; the same text appeared in the magazine of the Spanish yoga association AEPY.
-- **Translations:** none found (Spanish only) in the records I consulted (Kairós, Google Books, Goodreads, Todostuslibros, the author's site).
-- **Editions:** only the first (November 2023, print and digital) found as of October 2026. A Google Books print record dated 27 Feb 2024 shows the same 144 pages (no binding type given); I could not tell whether it is a reprint.
-- **Libraries:** not checked (Google Books links to WorldCat, which I did not open).
-- **Audio:** I found no audiobook. Kairós's audiobook page lists a "Yoga-nidra Audiolibro" (presumably the 2022 guide; I saw only the title) and nothing for this book. The author's YouTube channel has free recordings, which she says may be downloaded for personal use under a Creative Commons licence:
-  - **"Yoga Nidra AUTOMATERNAJE"** (about 27 minutes per the channel listing, 31 Aug 2025). The description says it is "one of the Doce Viajes".
-  - **"Yoga-Nidra: ENTRETEJER"** (recorded for the Slow Summit 2023, duration not seen), linked from the book page.
-  - **"El viaje – extracto del libro"** (3:16), a reading from the book.
-
-  I did not hear any of them. The book itself says her sessions change wording each time she guides them (see below), so the recordings are unlikely to match the print word for word.
-
-**Tradition / lineage:** Satyananda-derived and eclectic, from Spain.
-- **Training:** a four-year (720 h) teacher training with the IYTA (International Yoga Teachers Association) in Spain, which she describes as being "of the lineage of Swami Satyananda Saraswati". Her first yoga teacher was a disciple of Swami Vishnudevananda.
-- **Yoga nidra teaching:** guided since 2013, first with Jordi Isern Salvat as the duo "Candra-Surya", with workshops in Zaragoza, Reus, Vilanova i la Geltrú and elsewhere. In the book she says the sessions were designed and guided "durante los últimos diez años" (Introducción).
-- **Other influences:** systemic family constellations (three years' training), Claudio Naranjo's SAT programme, somato-respiratory integration (ISR), TRE, grief and end-of-life accompaniment. The book's preface to the journeys names Bert Hellinger, Rupert Sheldrake and Joe Dispenza, and a breathing technique taken from ISR.
-- **Day job:** she works in aviation and airports.
-
-**Length / format:** 144 pp. Four short introductory chapters, then twelve numbered journeys plus a final one, a closing section, a list of what inspired her, and endnotes. Written to be read aloud, or read slowly as meditation. No illustrations in the pages I saw; no audio is included with the book.
+> **Based on:** Sample chapters read, but only the front matter. Details: [Sources and method](#sources-and-method).
 
 ## In one paragraph
 *Doce viajes* is a small book of thirteen written yoga nidra sessions, which the author calls "journeys". She presents it as the lyrical, practical half of a pair, with her 352-page guide (Kairós product page) as the theoretical half. On her site she calls the two a yin-yang duet: the guide supplies structure, science, mythology and philosophy; *Doce viajes* offers "meditative inspiration".
@@ -203,9 +172,33 @@ I saw the contents page ("Sumario") in the Google Books preview. It differs in t
 - **History.** Don't repeat "*nyāsa* is the ancestral origin". Say "Satyananda linked rotation to *nyāsa*" and cite Birch & Hargreaves for the history (`08` §1).
 - **Language.** If you write in English, don't try to carry over the Spanish wordplay. Borrow structures, not phrasing.
 
-## Short quotes (optional, max 2, each under 25 words, with page if known)
+## Short quotes
 - "En estos doce viajes, la fase de la rotación de la consciencia por el cuerpo […] admite una versatilidad relativa." (*In these twelve journeys, the phase of rotating awareness through the body, which she glosses as jumping with the attention from one place in the body to another, allows a relative versatility.*) — Sesma Nuez, *Doce viajes*, "Doce y uno más" (Google Books ebook preview, page PT20; printed page not shown).
 - "Lee. Cierra los ojos. Respira. Respíralo. Respírate." (*Read. Close your eyes. Breathe. Breathe it. Breathe yourself.*) — Sesma Nuez, *Doce viajes*, end of the preface to the journeys (Google Books ebook preview, page PT28).
+
+## About the book
+
+**Where to get it:**
+- **Print:** Editorial Kairós, Barcelona, collection *Sabiduría perenne* (ref. 1131). ISBN 978-84-1121-199-4; 144 pp.; 13 × 20 cm; €16 (€15.38 before VAT).
+- **Ebook:** EPUB without DRM, ISBN 978-84-1121-220-5, €6.72 on Kairós's site. The copyright page also lists a Kindle ISBN, 978-84-1121-221-2.
+- **No free full text.** Google Books shows a preview of the front matter (see Basis). The author publishes the introductory chapter "Entre dos mundos" on her site, in a slightly different wording from the printed one; the same text appeared in the magazine of the Spanish yoga association AEPY.
+- **Translations:** none found (Spanish only) in the records I consulted (Kairós, Google Books, Goodreads, Todostuslibros, the author's site).
+- **Editions:** only the first (November 2023, print and digital) found as of October 2026. A Google Books print record dated 27 Feb 2024 shows the same 144 pages (no binding type given); I could not tell whether it is a reprint.
+- **Libraries:** not checked (Google Books links to WorldCat, which I did not open).
+- **Audio:** I found no audiobook. Kairós's audiobook page lists a "Yoga-nidra Audiolibro" (presumably the 2022 guide; I saw only the title) and nothing for this book. The author's YouTube channel has free recordings, which she says may be downloaded for personal use under a Creative Commons licence:
+  - **"Yoga Nidra AUTOMATERNAJE"** (about 27 minutes per the channel listing, 31 Aug 2025). The description says it is "one of the Doce Viajes".
+  - **"Yoga-Nidra: ENTRETEJER"** (recorded for the Slow Summit 2023, duration not seen), linked from the book page.
+  - **"El viaje – extracto del libro"** (3:16), a reading from the book.
+
+  I did not hear any of them. The book itself says her sessions change wording each time she guides them (see below), so the recordings are unlikely to match the print word for word.
+
+**Tradition / lineage:** Satyananda-derived and eclectic, from Spain.
+- **Training:** a four-year (720 h) teacher training with the IYTA (International Yoga Teachers Association) in Spain, which she describes as being "of the lineage of Swami Satyananda Saraswati". Her first yoga teacher was a disciple of Swami Vishnudevananda.
+- **Yoga nidra teaching:** guided since 2013, first with Jordi Isern Salvat as the duo "Candra-Surya", with workshops in Zaragoza, Reus, Vilanova i la Geltrú and elsewhere. In the book she says the sessions were designed and guided "durante los últimos diez años" (Introducción).
+- **Other influences:** systemic family constellations (three years' training), Claudio Naranjo's SAT programme, somato-respiratory integration (ISR), TRE, grief and end-of-life accompaniment. The book's preface to the journeys names Bert Hellinger, Rupert Sheldrake and Joe Dispenza, and a breathing technique taken from ISR.
+- **Day job:** she works in aviation and airports.
+
+**Length / format:** 144 pp. Four short introductory chapters, then twelve numbered journeys plus a final one, a closing section, a list of what inspired her, and endnotes. Written to be read aloud, or read slowly as meditation. No illustrations in the pages I saw; no audio is included with the book.
 
 ## Confidence
 - **Certain (seen directly):**
@@ -238,6 +231,19 @@ I saw the contents page ("Sumario") in the Google Books preview. It differs in t
   - The **subtitle is "Yoga-Nidra"**, not "sesiones de Yoga-Nidra".
   - Not yet listed in `02-source-books.md` or `99-bibliography.md` (only sesma2022 appears, in `11` and `99`); add an entry (id `sesma2023`) next to sesma2022.
   - For sesma2022, the author's page gives that book's full table of contents, a 3rd edition (Feb 2026) and an erratum (p. 265, 1st edition); the Kairós page gives 352 pp., ISBN 978-84-9988-910-8, ref. 1052.
+
+## Sources and method
+
+> **Basis of this summary:** Sample chapters / preview read, but only the front matter. **None of the thirteen session scripts was seen.** In the Google Books ebook preview I read the copyright page, the full contents ("Sumario"), the whole Introducción, and alternate pages of the four introductory chapters (odd-numbered preview pages from PT11 on are not shown). The preview ends at about PT29, inside the preface to the journeys and before journey one. I also read the introductory chapter as the author publishes it on her site, her website pages, the publisher's pages and bibliographic records, and used Google Books search-inside results (short snippets with page ids, e.g. PT21, PT23, PT27; fragments only, not previewed pages). Interviews and recordings: titles and descriptions only. In the October 2026 revision I tried again to reach script text (Google Books search-inside, the Kairós catalogue page and press sheet, BookBeat, the author's site, YouTube) and found none (details under "Reviewer notes").
+> Read for this summary:
+> - Google Books ebook preview (front matter to about PT29): https://books.google.com/books?id=6ePeEAAAQBAJ&printsec=frontcover
+> - Google Books search-inside snippets for the same ebook (e.g. &q=cakra, &q=psiconautas): https://books.google.com/books?id=6ePeEAAAQBAJ&q=cakra
+> - Kairós catalogue page and press sheet: https://www.editorialkairos.com/catalogo/p/doce-viajes · https://www.editorialkairos.com/s/DoceViajes-info.pdf
+> - Author's site, book page and introductory chapter: https://anasesmanuez.com/libro-doce-viajes-yoga-nidra/ · https://anasesmanuez.com/entre-dos-mundos/
+> - Author's site, practice pages used for posture, sankalpa and contraindications: https://anasesmanuez.com/sankalpa-el-poder-de-la-intencion/ · https://anasesmanuez.com/que-es-yoga-nidra/ · https://anasesmanuez.com/contraindicaciones-practica-yoga-nidra/
+> - Sesma & Isern (2016) article on a standard session: https://www.yogaenred.com/2016/01/13/yoga-nidra-un-viaje-de-la-piel-al-alma/
+> - BookBeat listing (checked for a sample; none): https://bookbeat.com/at/book/doce-viajes-1193864
+> - Full list under "Sources consulted" at the end.
 
 ## Sources consulted
 - Google Books ebook record and preview, id 6ePeEAAAQBAJ: https://books.google.com/books?id=6ePeEAAAQBAJ&printsec=frontcover (pages PT2, PT5–PT10, PT12, PT14, PT16, PT18, PT20, PT22, PT24, PT26, PT28 read; odd pages from PT11 on and everything after PT29 not shown) · edition page: https://www.google.com/books/edition/_/6ePeEAAAQBAJ (16-page preview, common terms, other editions)

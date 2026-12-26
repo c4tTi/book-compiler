@@ -1,28 +1,6 @@
 # The Relaxation Response — Herbert Benson, with Miriam Z. Klipper (1975)
 
-> **Basis of this summary:** Publisher description + catalogue data + one review + secondary reproductions of the technique + one author interview (PBS *Body & Soul*; interview page © 1998, meditation page © 1998–1999) (no table of contents; book itself not read). Abstracts of the underlying papers and their critiques were used to check the claims.
->
-> I did **not** read any page of the book, and there is no legitimate free text. Google Books has the 1975 Morrow edition in snippet view only (search-inside hit a CAPTCHA); the publisher's book2look sample pages did not load; the Internet Archive's 1976 and 1992 copies are controlled lending only and its 2001 copy is print-disabled access only (metadata used, nothing borrowed).
->
-> Read for this summary (key sources):
-> - Kirkus review, 1 Sept 1975, read in full: https://www.kirkusreviews.com/book-reviews/herbert-benson/the-relaxation-response/
-> - PBS *Body & Soul* (meditation page © 1998–1999; interview page © 1998), the four components and the steps "in his book", read in full: https://www.pbs.org/bodyandsoul/218/meditation.htm ; and the Benson interview: https://www.pbs.org/bodyandsoul/218/benson.htm
-> - M. Mitchell, *Psychology Today* (2013), the steps "taken directly from" the book, read in full: https://www.psychologytoday.com/us/blog/heart-and-soul-healing/201303/dr-herbert-benson-s-relaxation-response
-> - Benson-Henry Institute history page, read in full: https://bensonhenryinstitute.org/mission-history/
-> - Retailer copy of the publisher description ("sold over six million copies"), Ex Libris, ISBN 9780380815951: https://www.exlibris.ch/de/buecher-buch/english-books/herbert-benson/the-relaxation-response/id/9780380815951/
-> - PubMed / OpenAlex abstracts: Beary & Benson 1974 (doi:10.1097/00006842-197403000-00003), Benson et al. 1975 (PMID 773864), Peters, Benson & Porter 1977 (333957), Benson et al. 1978 (368852), Holmes et al. 1983 (6348250), Lehrer et al. 1994 (7880911), Markil et al. 2012 (22866996); records without abstracts for Wallace, Benson & Wilson 1971 (5570336), Benson, Beary & Carol 1974 (4810622, *Psychiatry*) and Holmes 1984 (6142668).
->
-> Also opened (catalogue and background only)[^1].
-
-[^1]: Publisher page https://www.harpercollins.ca/9780380815951/the-relaxation-response/ (opened at drafting; returned 403 on re-check; its description, including the six-million-copies claim, is reproduced at https://www.exlibris.ch/de/buecher-buch/english-books/herbert-benson/the-relaxation-response/id/9780380815951/) ; book2look widget metadata (https://www.book2look.com/book/9780380815951) ; Open Library work OL3236792W and editions OL5193183M, OL49650248M, OL9403469M ; Internet Archive metadata for relaxationrespon00bens, relaxationrespon00bens_0, relaxationrespon0000bens_g4b7 ; Google Books records ISBN0688029558 (with frequent-terms list), 9780061966002, 0380006766, 9780380815951 ; Harvard Health blog 2010 (https://www.health.harvard.edu/blog/using-the-relaxation-response-to-reduce-stress-20101110780) ; bensonhenryinstitute.org/about-us-dr-herbert-benson/ and /first-steps/ ; Scientific American, Wallace & Benson 1972 (title and standfirst only, paywalled) ; Wikipedia, "The Relaxation Response" and "Herbert Benson" ; Goodreads (rating only). Could not open: PMC/Europe PMC PDFs of Peters et al. 1977, the APS PDF of Wallace et al. 1971, the Wayback copy of relaxationresponse.org, NYT 1989 (cited by Wikipedia for a self-help ranking), the Library of Congress record, HathiTrust.
-
-**Where to get it:**
-- **First edition:** William Morrow, New York, 1975 (Kirkus gives 29 Sept 1975); 158 pp.; ISBN 0-688-02955-8; LCCN 75014309. A mass-market paperback followed (ISBN 0-380-00676-6; Google Books dated it 1976 when seen at drafting, not re-checkable; Open Library lists it under HarperTorch/Avon).
-- **Updated and expanded edition** (2000; Open Library OL49650248M labels the 2000 HarperCollins paperback "25th Anniversary edition"; Internet Archive labels the 2001 Quill printing "Updated & expanded", relaxationrespon00bens_0): in print as a William Morrow Paperbacks / HarperCollins paperback (ISBN 978-0-380-81595-1; Open Library gives liv + 179 pp.; the publisher page as seen at drafting listed 240 pp., not re-checkable) and an ebook (ISBN 978-0-06-196600-2, 2009).
-- **Audio:** an Audio Literature cassette (1987) exists (Open Library record only; contents unchecked).
-- **Free copies:** none legitimate. The Internet Archive lends two printings (1976 Morrow reprint, 1992 Wings); the 2001 Quill copy is print-disabled access only.
-
-**Tradition / lineage:** No yoga lineage claimed; derived from studies of Transcendental Meditation (Maharishi Mahesh Yogi). Whether the book compares TM with Jacobson's progressive relaxation or Schultz's autogenic training is unchecked. Institutional home: Harvard cardiology and behavioural medicine (Thorndike Memorial Laboratory, Beth Israel Hospital).  **Length / format:** 158 pp. in 1975; the bibliography fills pp. 129–150, then an index, so the text runs to about 128 pp. Reportedly one short seated self-practice; I could not confirm whether there are scripts (book not read). No companion audio is mentioned in any catalogue record for the print book; a 1987 audio cassette exists (contents unchecked, probably an abridged reading).
+> **Based on:** Not read: publisher description, catalogue data, one review, secondary reproductions of the technique and one author interview. Details: [Sources and method](#sources-and-method).
 
 ## In one paragraph
 A Harvard cardiologist's popular book, written with Miriam Klipper and published a year before Satyananda's *Yoga Nidra* (1976). As reported by Kirkus, PBS and Wikipedia, it argues that:
@@ -93,9 +71,21 @@ The *Psychology Today* version adds a line about relaxing the tongue and a footn
   - **Broad disease claims.** NCCIH rates relaxation-technique evidence mostly low to very low (`06` §6.5).
   - **Posture as a rule.** Sitting guards against sleep; lying invites it. Use the contrast in the "is falling asleep failure?" discussion (`08` debate 3).
 
-## Short quotes (optional, max 2, each under 25 words, with page if known)
+## Short quotes
 - "Maintain a passive attitude and permit relaxation to occur at its own pace." (the technique as reproduced by PBS *Body & Soul* and *Psychology Today* 2013; page unknown)
 - "We claim no innovation but simply a scientific validation of age-old wisdom." (as quoted by Wikipedia from the 2001 edition, pp. xxxii and 129; not checked in the book)
+
+## About the book
+
+**Where to get it:**
+- **First edition:** William Morrow, New York, 1975 (Kirkus gives 29 Sept 1975); 158 pp.; ISBN 0-688-02955-8; LCCN 75014309. A mass-market paperback followed (ISBN 0-380-00676-6; Google Books dated it 1976 when seen at drafting, not re-checkable; Open Library lists it under HarperTorch/Avon).
+- **Updated and expanded edition** (2000; Open Library OL49650248M labels the 2000 HarperCollins paperback "25th Anniversary edition"; Internet Archive labels the 2001 Quill printing "Updated & expanded", relaxationrespon00bens_0): in print as a William Morrow Paperbacks / HarperCollins paperback (ISBN 978-0-380-81595-1; Open Library gives liv + 179 pp.; the publisher page as seen at drafting listed 240 pp., not re-checkable) and an ebook (ISBN 978-0-06-196600-2, 2009).
+- **Audio:** an Audio Literature cassette (1987) exists (Open Library record only; contents unchecked).
+- **Free copies:** none legitimate. The Internet Archive lends two printings (1976 Morrow reprint, 1992 Wings); the 2001 Quill copy is print-disabled access only.
+
+**Tradition / lineage:** No yoga lineage claimed; derived from studies of Transcendental Meditation (Maharishi Mahesh Yogi). Whether the book compares TM with Jacobson's progressive relaxation or Schultz's autogenic training is unchecked. Institutional home: Harvard cardiology and behavioural medicine (Thorndike Memorial Laboratory, Beth Israel Hospital).
+
+**Length / format:** 158 pp. in 1975; the bibliography fills pp. 129–150, then an index, so the text runs to about 128 pp. Reportedly one short seated self-practice; I could not confirm whether there are scripts (book not read). No companion audio is mentioned in any catalogue record for the print book; a 1987 audio cassette exists (contents unchecked, probably an abridged reading).
 
 ## Confidence
 - **Firm:**
@@ -117,6 +107,24 @@ The *Psychology Today* version adds a line about relaxing the tongue and a footn
   - whether it calls the passive attitude the most important element and warns that lying down leads to sleep;
   - what it says about yoga; where the technique chapter sits; what the 2000 preliminary pages contain;
   - the contents of the 1987 cassette.
+
+## Sources and method
+
+> **Basis of this summary:** Publisher description + catalogue data + one review + secondary reproductions of the technique + one author interview (PBS *Body & Soul*; interview page © 1998, meditation page © 1998–1999) (no table of contents; book itself not read). Abstracts of the underlying papers and their critiques were used to check the claims.
+>
+> I did **not** read any page of the book, and there is no legitimate free text. Google Books has the 1975 Morrow edition in snippet view only (search-inside hit a CAPTCHA); the publisher's book2look sample pages did not load; the Internet Archive's 1976 and 1992 copies are controlled lending only and its 2001 copy is print-disabled access only (metadata used, nothing borrowed).
+>
+> Read for this summary (key sources):
+> - Kirkus review, 1 Sept 1975, read in full: https://www.kirkusreviews.com/book-reviews/herbert-benson/the-relaxation-response/
+> - PBS *Body & Soul* (meditation page © 1998–1999; interview page © 1998), the four components and the steps "in his book", read in full: https://www.pbs.org/bodyandsoul/218/meditation.htm ; and the Benson interview: https://www.pbs.org/bodyandsoul/218/benson.htm
+> - M. Mitchell, *Psychology Today* (2013), the steps "taken directly from" the book, read in full: https://www.psychologytoday.com/us/blog/heart-and-soul-healing/201303/dr-herbert-benson-s-relaxation-response
+> - Benson-Henry Institute history page, read in full: https://bensonhenryinstitute.org/mission-history/
+> - Retailer copy of the publisher description ("sold over six million copies"), Ex Libris, ISBN 9780380815951: https://www.exlibris.ch/de/buecher-buch/english-books/herbert-benson/the-relaxation-response/id/9780380815951/
+> - PubMed / OpenAlex abstracts: Beary & Benson 1974 (doi:10.1097/00006842-197403000-00003), Benson et al. 1975 (PMID 773864), Peters, Benson & Porter 1977 (333957), Benson et al. 1978 (368852), Holmes et al. 1983 (6348250), Lehrer et al. 1994 (7880911), Markil et al. 2012 (22866996); records without abstracts for Wallace, Benson & Wilson 1971 (5570336), Benson, Beary & Carol 1974 (4810622, *Psychiatry*) and Holmes 1984 (6142668).
+>
+> Also opened (catalogue and background only)[^1].
+
+[^1]: Publisher page https://www.harpercollins.ca/9780380815951/the-relaxation-response/ (opened at drafting; returned 403 on re-check; its description, including the six-million-copies claim, is reproduced at https://www.exlibris.ch/de/buecher-buch/english-books/herbert-benson/the-relaxation-response/id/9780380815951/) ; book2look widget metadata (https://www.book2look.com/book/9780380815951) ; Open Library work OL3236792W and editions OL5193183M, OL49650248M, OL9403469M ; Internet Archive metadata for relaxationrespon00bens, relaxationrespon00bens_0, relaxationrespon0000bens_g4b7 ; Google Books records ISBN0688029558 (with frequent-terms list), 9780061966002, 0380006766, 9780380815951 ; Harvard Health blog 2010 (https://www.health.harvard.edu/blog/using-the-relaxation-response-to-reduce-stress-20101110780) ; bensonhenryinstitute.org/about-us-dr-herbert-benson/ and /first-steps/ ; Scientific American, Wallace & Benson 1972 (title and standfirst only, paywalled) ; Wikipedia, "The Relaxation Response" and "Herbert Benson" ; Goodreads (rating only). Could not open: PMC/Europe PMC PDFs of Peters et al. 1977, the APS PDF of Wallace et al. 1971, the Wayback copy of relaxationresponse.org, NYT 1989 (cited by Wikipedia for a self-help ranking), the Library of Congress record, HathiTrust.
 
 ## Reviewer notes
 - Length: about 2,250 words in total, of which about 400 are the source block and footnote; the body is about 1,850 words, slightly above the 1,500–1,800 target. The full source list is kept in a footnote rather than the bibliography because this revision may not edit files outside `reading/`.

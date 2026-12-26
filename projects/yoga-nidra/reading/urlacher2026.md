@@ -1,30 +1,6 @@
 # The Heart of Yoga Nidra: Teaching Yoga Nidra Through Sequencing, Language, and Guided Meditation for Deep Relaxation and Sacred Rest — Sagel Urlacher (2026)
 
-> **Basis of this summary:** Publisher's promotional contents image + publisher description + reader reviews and endorsements + the author's own blog and training pages (no interviews or independent reviews exist; book itself not read). Three caveats:
-> - **The table of contents is a promotional image, not a scan.** The publisher put it on Amazon as a 600-pixel picture of an open book. I could read most of it, but some words are blurred. Another image from the same promotional set shows a "sample page" that is plainly computer-generated: its text is garbled, and it is numbered p. 81 under a heading that does not appear in the contents. So treat the contents below as **indicative**, not as a checked copy of the printed contents.
-> - **I did not read the book's text.** Google Books has a record but no preview. Amazon offers a Kindle "Read sample", but I could not read it from here.
-> - **There are no interviews or independent reviews.** I found no interviews, podcasts, talks or independent reviews of the book. In their place I used the author's own blog posts (most from February–August 2026, a few from 2025), her teacher-training pages, the listing of a "look inside" video on her YouTube channel (details unverified on recheck), and reader reviews.
->
-> Read for this summary: the full list of pages opened is in **Sources** at the end. A note on file keys: `urlacher2022` is the project's file key for her *Book of Yoga Nidra Meditation Scripts*, which was actually published in 2023.
-
-**Where to get it:** It is self-published under the author's imprint **Sacred Nature Press**, and sold mainly through Amazon (the author's site links only to Amazon; the Google Books record also shows generic Barnes & Noble, Books-A-Million and IndieBound links, which I did not check).
-- **Paperback:** ISBN 979-8-9856266-3-6, ASIN B0GN8YZPM9. On 2 Oct 2026 it sold for $19.38 on amazon.com, against a list price of $20.79.
-- **Kindle:** ASIN B0GPM5Z2R3, 6.6 MB, $12.99. The Kindle page lists ISBN 979-8-9856266-4-3, but **this ISBN is uncertain**: Amazon also shows the same ISBN on the hardcover of her 2023 script book (ASIN B0CP9S19JT). One ISBN on two products means at least one listing is wrong, and nothing I saw shows which.
-
-I saw no hardcover or audiobook edition, and there is no audio companion. The author's free recordings (YouTube, SoundCloud) and her paid 35-hour and 40-hour trainings include recorded practices, but none is sold with the book. There is no free legitimate copy.
-
-**Tradition / lineage:** Eclectic modern American, in the **Satyananda line**:
-- The book has an eight-stage skeleton.
-- Both of her trainings require Satyananda's *Yoga Nidra* as reading, alongside her two books.
-- She says she wrote the book to sit next to Satyananda's *Yoga Nidra* and Stanley's *Radiant Rest*.
-
-Her other influences are Yin Yoga (she names Bernie Clark as a teacher), Thich Nhat Hanh's mindfulness, Taoist and seasonal theming, the kośa model, chakras, and a trauma-informed vocabulary close to iRest and Total Yoga Nidra. She lists a yoga nidra certification without naming the school. Her about page names her teachers (Jacqui Bonwell, Amy Stevens, Aiyana and Krishna Perry of ShivaShakti School of Yoga, Josh Summers, Bernie Clark) but does not say what each taught her; none of the sources I opened says whether any of them taught her yoga nidra.
-
-**Length / format:**
-- **Paperback:** 290 pp. (Amazon, Goodreads and Google Books agree), 7.5 × 9.25 in. (a large trim size), 1.11 lb.
-- **Kindle:** Amazon gives a print length of 207 pp.
-- **First edition:** paperback 18 February 2026, Kindle 21 February 2026. The 2026 date and c. 290 pp. given in the project's source list are therefore confirmed.
-- **Contents:** 6 scripts, each with a shortened ("time-sensitive") version, plus body scans, breath practices, chakra material, class planners, reflective prompts and a symbol library. There is no audio. **Script titles, themes and durations are unknown**: neither the author's posts nor the reviews I read name them.
+> **Based on:** Not read: publisher's contents image and description, reader reviews, and the author's own blog and training pages. Details: [Sources and method](#sources-and-method).
 
 ## In one paragraph
 *The Heart of Yoga Nidra* is a **teacher's craft manual**. It is the theory-and-method companion to Urlacher's earlier *Book of Yoga Nidra Meditation Scripts* (2023; file key `urlacher2022`), and promises to move teachers from reading a script aloud to guiding with understanding: why each stage exists, how to sequence a session, how to word cues, and how to adapt or write scripts in their own voice. The publisher says it combines yoga philosophy (the kośas; the contents image adds the four *puruṣārthas*), "The Science of Deep Rest" (it promises to ground teaching in "the neuroscience of Yoga Nidra": nervous-system settling, "somatic resilience", healing), trauma-informed principles and a toolkit of scripts and planners, with reflective work on the teacher's own practice. It is written for yoga teachers, trainers and wellness professionals, and secondarily for dedicated practitioners; it is a set text in her own 35- and 40-hour trainings, and Sage Rountree (*The Art of Yoga Sequencing*) says she is adopting it in her advanced teacher training. In the project set, it is the book that most directly occupies the "how to teach and write yoga nidra" space.
@@ -223,9 +199,30 @@ On the other hand, several titles echo the author's 2025–26 blog vocabulary. T
   - **Avoid "heart" in your title.** *The Heart of Yoga Nidra* (2026), Miller's *The Meditative Heart of Yoga* (2005) and another candidate titled *The Art of Mindful Relaxation: The Heart of Yoga Nidra* already crowd that phrase.
   - **Do not model your chapter titles or stage names on hers** ("Entering the Gate" and similar). Write your own.
 
-## Short quotes (optional, max 2, each under 25 words, with page if known)
+## Short quotes
 - "Feel the earth beneath you, supporting your weight. Invite yourself to be 10% more comfortable." (Sample grounding cue, Urlacher, "Yoga Nidra Guiding Language: 9 Pillars for the Language of Ease", blog, 19 May 2026, https://www.yinandmeditation.com/blog/yoga-nidra-guiding-language-9-pillars-for-the-language-of-ease; not seen in the book itself)
 - "A comprehensive—even definitive—guide, both wonderfully practical and deeply profound." (Sage Rountree, short cover/Amazon blurb; yinandmeditation.com book page. Her longer endorsement is worded differently.)
+
+## About the book
+
+**Where to get it:** It is self-published under the author's imprint **Sacred Nature Press**, and sold mainly through Amazon (the author's site links only to Amazon; the Google Books record also shows generic Barnes & Noble, Books-A-Million and IndieBound links, which I did not check).
+- **Paperback:** ISBN 979-8-9856266-3-6, ASIN B0GN8YZPM9. On 2 Oct 2026 it sold for $19.38 on amazon.com, against a list price of $20.79.
+- **Kindle:** ASIN B0GPM5Z2R3, 6.6 MB, $12.99. The Kindle page lists ISBN 979-8-9856266-4-3, but **this ISBN is uncertain**: Amazon also shows the same ISBN on the hardcover of her 2023 script book (ASIN B0CP9S19JT). One ISBN on two products means at least one listing is wrong, and nothing I saw shows which.
+
+I saw no hardcover or audiobook edition, and there is no audio companion. The author's free recordings (YouTube, SoundCloud) and her paid 35-hour and 40-hour trainings include recorded practices, but none is sold with the book. There is no free legitimate copy.
+
+**Tradition / lineage:** Eclectic modern American, in the **Satyananda line**:
+- The book has an eight-stage skeleton.
+- Both of her trainings require Satyananda's *Yoga Nidra* as reading, alongside her two books.
+- She says she wrote the book to sit next to Satyananda's *Yoga Nidra* and Stanley's *Radiant Rest*.
+
+Her other influences are Yin Yoga (she names Bernie Clark as a teacher), Thich Nhat Hanh's mindfulness, Taoist and seasonal theming, the kośa model, chakras, and a trauma-informed vocabulary close to iRest and Total Yoga Nidra. She lists a yoga nidra certification without naming the school. Her about page names her teachers (Jacqui Bonwell, Amy Stevens, Aiyana and Krishna Perry of ShivaShakti School of Yoga, Josh Summers, Bernie Clark) but does not say what each taught her; none of the sources I opened says whether any of them taught her yoga nidra.
+
+**Length / format:**
+- **Paperback:** 290 pp. (Amazon, Goodreads and Google Books agree), 7.5 × 9.25 in. (a large trim size), 1.11 lb.
+- **Kindle:** Amazon gives a print length of 207 pp.
+- **First edition:** paperback 18 February 2026, Kindle 21 February 2026. The 2026 date and c. 290 pp. given in the project's source list are therefore confirmed.
+- **Contents:** 6 scripts, each with a shortened ("time-sensitive") version, plus body scans, breath practices, chakra material, class planners, reflective prompts and a symbol library. There is no audio. **Script titles, themes and durations are unknown**: neither the author's posts nor the reviews I read name them.
 
 ## Confidence
 - **Certain** (several sources agree):
@@ -259,6 +256,15 @@ On the other hand, several titles echo the author's 2025–26 blog vocabulary. T
   - the sankalpa etymology
   - whether contraindications and scope of practice are covered
 - **Compendium gap:** this book is not yet in `02-source-books.md` (nor anywhere else in the compendium). Suggested entry: teacher's craft manual, ★★ (read selectively for its stage-card and language-taxonomy structure).
+
+## Sources and method
+
+> **Basis of this summary:** Publisher's promotional contents image + publisher description + reader reviews and endorsements + the author's own blog and training pages (no interviews or independent reviews exist; book itself not read). Three caveats:
+> - **The table of contents is a promotional image, not a scan.** The publisher put it on Amazon as a 600-pixel picture of an open book. I could read most of it, but some words are blurred. Another image from the same promotional set shows a "sample page" that is plainly computer-generated: its text is garbled, and it is numbered p. 81 under a heading that does not appear in the contents. So treat the contents below as **indicative**, not as a checked copy of the printed contents.
+> - **I did not read the book's text.** Google Books has a record but no preview. Amazon offers a Kindle "Read sample", but I could not read it from here.
+> - **There are no interviews or independent reviews.** I found no interviews, podcasts, talks or independent reviews of the book. In their place I used the author's own blog posts (most from February–August 2026, a few from 2025), her teacher-training pages, the listing of a "look inside" video on her YouTube channel (details unverified on recheck), and reader reviews.
+>
+> Read for this summary: the full list of pages opened is in **Sources** at the end. A note on file keys: `urlacher2022` is the project's file key for her *Book of Yoga Nidra Meditation Scripts*, which was actually published in 2023.
 
 ## Sources
 Read for this summary (all opened for this summary or its revision):

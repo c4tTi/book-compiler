@@ -1,46 +1,6 @@
 # Yoga Nidra Made Easy: Deep Relaxation Practices to Improve Sleep, Relieve Stress and Boost Energy and Creativity — Uma Dinsmore-Tuli & Nirlipta Tuli (2022)
 
-> **Basis of this summary:** Sample chapters / preview read. I read the Google Books preview of the Hay House Inc. record (rtdgEAAAQBAJ): the copyright page, the full contents, the list of audio tracks, the whole Introduction (pp. 3–31, which includes the complete nine-minute practice) and Chapter 1 up to p. 47 (most of the history section). I also saw the opening page of Chapters 2, 4, 5, 8, 10 and 11, plus p. 74 of Chapter 3. For everything else (Ch 1 pp. 48–50, Chapters 2–14, the About the Authors pages, the index and the endnotes) I relied on Google Books "search inside" snippets: short passages with page numbers. On revision (3 Oct 2026) I re-ran search-inside on every page-cited claim the reviewers queried. I also read the authors' free excerpt in *Psychologies* (July 2022), the publisher pages and the companion-audio page. I did not listen to the audio. I measured track lengths from the file headers. I did not read the full text.
-> Read for this summary:
-> - https://books.google.com/books?id=rtdgEAAAQBAJ (Hay House Inc. record, ISBN 978-1-4019-6711-6, with the e-book preview; preview pages and search-inside snippets)
-> - https://books.google.com/books?vid=ISBN9781788177405 (UK edition record)
-> - https://books.google.com/books?id=GpQzEAAAQBAJ · https://books.google.com/books?id=U4OPEAAAQBAJ · https://books.google.com/books?id=Mj-3zgEACAAJ (other edition records; publisher, ISBN and page count re-checked 3 Oct 2026)
-> - https://openlibrary.org/works/OL25474263W (and its two edition records, OL34793123M and OL34163937M)
-> - https://www.hayhouse.co.uk/yoga-nidra-made-easy-ebook (UK prices)
-> - https://www.hayhouse.com/yoga-nidra-made-easy-paperback (US prices, print length)
-> - https://www.penguinrandomhouse.co.za/product/yoga-nidra-made-easy-8707333/
-> - https://www.yoganidranetwork.org/yoga-nidra-made-easy/
-> - https://www.yoganidranetwork.org/yoga-nidra-made-easy-audio-files-page/ (track list; MP3 headers of all 22 female-voice tracks and of track 1.0 male, read for durations only)
-> - https://www.yoganidranetwork.org/wp-content/uploads/2022/08/Psychologies-July22.pdf (the authors' excerpt in *Psychologies*, July 2022; used for the word counts in the practice outline)
-> - https://www.yoganidranetwork.org/press-articles/ (the Network's "In the Media" page)
-> - https://www.yoganidranetwork.org/wp-content/uploads/2022/07/YTT_Spring2019_Dinsmore-Tuli.pdf (Uma Dinsmore-Tuli, "On Post-Lineage Yoga", *Yoga Therapy Today*, Spring 2019)
-> - https://www.yoganidranetwork.org/teachers/uma/ · https://www.yoganidranetwork.org/teachers/nirlipta/
-> - https://burrenyoga.secure.retreat.guru/teacher/uma-dinsmore-tuli (retreat-centre teacher bio of Uma)
-> - https://yogachicago.com/?p=12653 (*Yoga Chicago* article, "Uma Dinsmore-Tuli Brings 'Womb Yoga' to Chicago")
-> - https://audible.es/pd/Yoga-Nidra-Made-Easy-Audiolibro/B0B23JTM3B (audiobook listing: narrator, length)
-> - https://thunder.api.overdrive.com/v2/libraries/nypl/media?query=yoga%20nidra%20made%20easy (OverDrive/Libby catalogue of the New York Public Library)
-> - https://www.goodreads.com/book/show/61355177
-> - Sibling summaries in this set: `reading/dinsmoretuli2022.md` (*Nidrā Shakti*), `reading/stanley2021.md`, `reading/moore2019.md`, `reading/miller2015a.md`, `reading/wildcroft2026.md`; compendium files `01`, `02`, `03`, `04`, `06`, `08`
-
-**Where to get it:** Hay House: UK, London; US, Carlsbad; Australia; India. Part of Hay House's "Made Easy" series. The copyright page reads "Text © 2022". Hay House gives the publication date as 28 June 2022 (e-book and US paperback). PRH South Africa gives "July 2022" for the UK paperback. ISBNs: UK paperback 978-1-78817-740-5; US trade paperback 978-1-4019-6711-6; e-book 978-1-78817-742-9; audiobook 978-1-78817-741-2; also 978-1-4019-6954-7 (a Hay House, Incorporated record on Google Books, 272 pp.; I could not tell which format it is). **The year is 2022, not 2020.** I found no 2020 edition. Open Library has had pre-publication records since September–October 2021.
-- **Prices (publisher sites, 3 Oct 2026):** UK paperback £12.99, e-book £8.49, audio £24.00. US paperback list price $16.99, e-book $9.99, audio $30.00. The 2022 *Psychologies* excerpt gave the UK paperback as £10.99.
-- **Audiobook:** Audible (Spain) lists it as unabridged, 22 h 25 min, published by Hay House UK on 28 June 2022, "narrado por" Nirlipta Tuli. That running time is far longer than a 256-page book would take to read aloud, so it probably includes the practices at full length. I did not check this.
-- **Libraries:** the New York Public Library's OverDrive/Libby catalogue owns one e-book copy (checked 3 Oct 2026). Open Library has no borrowable copy. I did not check WorldCat.
-
-The subtitle is the same in every English record I opened: both Hay House sites, Google Books for both ISBNs, Open Library, Goodreads and the copyright page. I found no English edition with a different subtitle. The translations listed in the brief carry their own titles: French *Le yoga nidra pour tous* (Médicis, 2022) and Italian *Yoga nidra facile: I segreti del sonno yogico* (Il Punto d'Incontro, 2022). I could not verify either.
-
-**No free full text exists.** The free, legitimate extras are:
-- the *Psychologies* excerpt, which contains the whole nine-minute practice;
-- the companion audio, which streams free from the Yoga Nidrā Network site: https://www.yoganidranetwork.org/yoga-nidra-made-easy-audio-files-page/
-
-**Tradition / lineage:** Total Yoga Nidra / Yoga Nidrā Network (founded 2010; About the Authors, p. 255). The book's author page calls the Network a "postlineage initiative" independent of other yoga institutes (p. 255). Uma describes herself as "proudly post-lineage" (*Yoga Therapy Today*, Spring 2019), a term she credits to Theodora Wildcroft's PhD research (see `reading/wildcroft2026.md`). The history positions Total Yoga Nidra as drawing on "the best of all the four main modern schools" (p. 44).
-- **Uma Dinsmore-Tuli:** born in London in 1965; PhD in communications; two diplomas in yoga therapy (Yoga Biomedical Trust, and Mukunda Stiles); author of *Yoni Shakti* (2014) (pp. 255–256; Network teacher page). A retreat-centre bio says her "initial yoga studies were with Iyengar and Satyananda yoga teachers". *Yoga Chicago* says she first met yoga nidra at the Satyananda Yoga Centre in London in 1995. The book itself says only that she met the practice formally in London as an adult (p. 7) and does not name the centre. In 2020 she set up the Yoni Shakti campaign against the abuse of women in yoga (teacher page).
-- **Nirlipta Tuli:** teaching yoga since 1989; MA in Indian religions (SOAS), a diploma in clinical hypnotherapy and a degree in art history (p. 255; teacher page). He illustrated *Yoni Shakti*. He died on 18 July 2026, according to the Network's teacher page.
-- **Satyananda training and the break:** compendium `01` says both authors trained in the Satyananda tradition and broke with it, partly over the abuse revelations. What I opened confirms only Satyananda *contact* for Uma (the two bios above). In *Yoga Therapy Today* she says she spent a long time "signed up with a particular lineage" without naming it, and blames top-down structures for the abuses. The book does not mention a break. Nothing I opened covers Nirlipta's lineage training. Treat `01`'s account as unconfirmed.
-
-**Length / format:** About 256 numbered pages. Page counts in catalogues differ: Hay House US gives "Print Length: 272" and PRH SA "Page Extent: 272"; Google Books gives 272 pp. for the UK and US print records (including Mj-3zgEACAAJ) and 257 for the e-book record GpQzEAAAQBAJ; Open Library has 257 for the US edition. It has line illustrations, including a labyrinth diagram, and an index.
-- **Scripts:** yes. There is one complete read-aloud practice (pp. 25–31) and many short "recipes" written as numbered prompts or verse.
-- **Audio:** yes, and free. There are 22 practices, each recorded in a female voice (Uma) and a male voice (Nirlipta): 44 files. Female tracks run about 9–28 minutes, roughly 6½ hours in all.
+> **Based on:** Sample chapters read. Details: [Sources and method](#sources-and-method).
 
 ## In one paragraph
 This is a practical beginner's manual. Its aim is that you can do yoga nidra **without a teacher, a trademarked method or, in the end, a recording**. The authors compress their Total Yoga Nidra training into a "nine-ingredient" cyclical process. They draw it as a labyrinth and teach it as a recipe that is "cooked" the same way each time but tastes different. Part I gives one chapter to each of the nine ingredients; Ch 1 combines a short history with ingredient 1 (preparing). Part II opens with a staged plan for practising solo (Ch 10), then applies the ingredients to sleep, stress and pain, and vitality and creativity (Chs 11–13), and closes with next steps (Ch 14). The voice is warm, invitational and anti-guru. Practices are written as first-person, rhyming verse and as questions ("ask, don't tell"). The audience is the general reader who is tired, stressed or curious, but the authors also address teachers who want a less prescriptive way to guide. The promise is that yoga nidra is a natural state you have already been in, and that the book only reminds you how to return to it.
@@ -267,9 +227,31 @@ So the brief's "explicit permission to fall asleep" needs qualifying: the permis
   - **Marketing claims.** If you cite it, cite the book's careful text, not the publisher's blurb ("overcome trauma").
   - **"Post-lineage".** If you use the term, credit Wildcroft's research, not this book.
 
-## Short quotes (optional, max 2, each under 25 words, with page if known)
+## Short quotes
 - "20 minutes of yoga nidrā can feel like two hours of sleep (it's not, by the way…)" (Ch 1, pp. 39–40; from Google Books search-inside snippets)
 - "it is not necessary to affirm a resolve to experience yoga nidrā." (Ch 3, p. 75; from a Google Books search-inside snippet)
+
+## About the book
+
+**Where to get it:** Hay House: UK, London; US, Carlsbad; Australia; India. Part of Hay House's "Made Easy" series. The copyright page reads "Text © 2022". Hay House gives the publication date as 28 June 2022 (e-book and US paperback). PRH South Africa gives "July 2022" for the UK paperback. ISBNs: UK paperback 978-1-78817-740-5; US trade paperback 978-1-4019-6711-6; e-book 978-1-78817-742-9; audiobook 978-1-78817-741-2; also 978-1-4019-6954-7 (a Hay House, Incorporated record on Google Books, 272 pp.; I could not tell which format it is). **The year is 2022, not 2020.** I found no 2020 edition. Open Library has had pre-publication records since September–October 2021.
+- **Prices (publisher sites, 3 Oct 2026):** UK paperback £12.99, e-book £8.49, audio £24.00. US paperback list price $16.99, e-book $9.99, audio $30.00. The 2022 *Psychologies* excerpt gave the UK paperback as £10.99.
+- **Audiobook:** Audible (Spain) lists it as unabridged, 22 h 25 min, published by Hay House UK on 28 June 2022, "narrado por" Nirlipta Tuli. That running time is far longer than a 256-page book would take to read aloud, so it probably includes the practices at full length. I did not check this.
+- **Libraries:** the New York Public Library's OverDrive/Libby catalogue owns one e-book copy (checked 3 Oct 2026). Open Library has no borrowable copy. I did not check WorldCat.
+
+The subtitle is the same in every English record I opened: both Hay House sites, Google Books for both ISBNs, Open Library, Goodreads and the copyright page. I found no English edition with a different subtitle. The translations listed in the brief carry their own titles: French *Le yoga nidra pour tous* (Médicis, 2022) and Italian *Yoga nidra facile: I segreti del sonno yogico* (Il Punto d'Incontro, 2022). I could not verify either.
+
+**No free full text exists.** The free, legitimate extras are:
+- the *Psychologies* excerpt, which contains the whole nine-minute practice;
+- the companion audio, which streams free from the Yoga Nidrā Network site: https://www.yoganidranetwork.org/yoga-nidra-made-easy-audio-files-page/
+
+**Tradition / lineage:** Total Yoga Nidra / Yoga Nidrā Network (founded 2010; About the Authors, p. 255). The book's author page calls the Network a "postlineage initiative" independent of other yoga institutes (p. 255). Uma describes herself as "proudly post-lineage" (*Yoga Therapy Today*, Spring 2019), a term she credits to Theodora Wildcroft's PhD research (see `reading/wildcroft2026.md`). The history positions Total Yoga Nidra as drawing on "the best of all the four main modern schools" (p. 44).
+- **Uma Dinsmore-Tuli:** born in London in 1965; PhD in communications; two diplomas in yoga therapy (Yoga Biomedical Trust, and Mukunda Stiles); author of *Yoni Shakti* (2014) (pp. 255–256; Network teacher page). A retreat-centre bio says her "initial yoga studies were with Iyengar and Satyananda yoga teachers". *Yoga Chicago* says she first met yoga nidra at the Satyananda Yoga Centre in London in 1995. The book itself says only that she met the practice formally in London as an adult (p. 7) and does not name the centre. In 2020 she set up the Yoni Shakti campaign against the abuse of women in yoga (teacher page).
+- **Nirlipta Tuli:** teaching yoga since 1989; MA in Indian religions (SOAS), a diploma in clinical hypnotherapy and a degree in art history (p. 255; teacher page). He illustrated *Yoni Shakti*. He died on 18 July 2026, according to the Network's teacher page.
+- **Satyananda training and the break:** compendium `01` says both authors trained in the Satyananda tradition and broke with it, partly over the abuse revelations. What I opened confirms only Satyananda *contact* for Uma (the two bios above). In *Yoga Therapy Today* she says she spent a long time "signed up with a particular lineage" without naming it, and blames top-down structures for the abuses. The book does not mention a break. Nothing I opened covers Nirlipta's lineage training. Treat `01`'s account as unconfirmed.
+
+**Length / format:** About 256 numbered pages. Page counts in catalogues differ: Hay House US gives "Print Length: 272" and PRH SA "Page Extent: 272"; Google Books gives 272 pp. for the UK and US print records (including Mj-3zgEACAAJ) and 257 for the e-book record GpQzEAAAQBAJ; Open Library has 257 for the US edition. It has line illustrations, including a labyrinth diagram, and an index.
+- **Scripts:** yes. There is one complete read-aloud practice (pp. 25–31) and many short "recipes" written as numbered prompts or verse.
+- **Audio:** yes, and free. There are 22 practices, each recorded in a female voice (Uma) and a male voice (Nirlipta): 44 files. Female tracks run about 9–28 minutes, roughly 6½ hours in all.
 
 ## Confidence
 - **Certain (seen directly):**
@@ -313,6 +295,30 @@ So the brief's "explicit permission to fall asleep" needs qualifying: the permis
   - `04` §4.4: "menu, not a sequence" should read "fixed nine-part sequence, variable content" for this book.
   - `08` debate 10: add [@dinsmoretuli2020] under "close cousin", citing pp. 133–135.
   - `08` debate 6: the book claims misconduct in "all four main schools" (p. 47); only two are documented in `08`.
+
+## Sources and method
+
+> **Basis of this summary:** Sample chapters / preview read. I read the Google Books preview of the Hay House Inc. record (rtdgEAAAQBAJ): the copyright page, the full contents, the list of audio tracks, the whole Introduction (pp. 3–31, which includes the complete nine-minute practice) and Chapter 1 up to p. 47 (most of the history section). I also saw the opening page of Chapters 2, 4, 5, 8, 10 and 11, plus p. 74 of Chapter 3. For everything else (Ch 1 pp. 48–50, Chapters 2–14, the About the Authors pages, the index and the endnotes) I relied on Google Books "search inside" snippets: short passages with page numbers. On revision (3 Oct 2026) I re-ran search-inside on every page-cited claim the reviewers queried. I also read the authors' free excerpt in *Psychologies* (July 2022), the publisher pages and the companion-audio page. I did not listen to the audio. I measured track lengths from the file headers. I did not read the full text.
+> Read for this summary:
+> - https://books.google.com/books?id=rtdgEAAAQBAJ (Hay House Inc. record, ISBN 978-1-4019-6711-6, with the e-book preview; preview pages and search-inside snippets)
+> - https://books.google.com/books?vid=ISBN9781788177405 (UK edition record)
+> - https://books.google.com/books?id=GpQzEAAAQBAJ · https://books.google.com/books?id=U4OPEAAAQBAJ · https://books.google.com/books?id=Mj-3zgEACAAJ (other edition records; publisher, ISBN and page count re-checked 3 Oct 2026)
+> - https://openlibrary.org/works/OL25474263W (and its two edition records, OL34793123M and OL34163937M)
+> - https://www.hayhouse.co.uk/yoga-nidra-made-easy-ebook (UK prices)
+> - https://www.hayhouse.com/yoga-nidra-made-easy-paperback (US prices, print length)
+> - https://www.penguinrandomhouse.co.za/product/yoga-nidra-made-easy-8707333/
+> - https://www.yoganidranetwork.org/yoga-nidra-made-easy/
+> - https://www.yoganidranetwork.org/yoga-nidra-made-easy-audio-files-page/ (track list; MP3 headers of all 22 female-voice tracks and of track 1.0 male, read for durations only)
+> - https://www.yoganidranetwork.org/wp-content/uploads/2022/08/Psychologies-July22.pdf (the authors' excerpt in *Psychologies*, July 2022; used for the word counts in the practice outline)
+> - https://www.yoganidranetwork.org/press-articles/ (the Network's "In the Media" page)
+> - https://www.yoganidranetwork.org/wp-content/uploads/2022/07/YTT_Spring2019_Dinsmore-Tuli.pdf (Uma Dinsmore-Tuli, "On Post-Lineage Yoga", *Yoga Therapy Today*, Spring 2019)
+> - https://www.yoganidranetwork.org/teachers/uma/ · https://www.yoganidranetwork.org/teachers/nirlipta/
+> - https://burrenyoga.secure.retreat.guru/teacher/uma-dinsmore-tuli (retreat-centre teacher bio of Uma)
+> - https://yogachicago.com/?p=12653 (*Yoga Chicago* article, "Uma Dinsmore-Tuli Brings 'Womb Yoga' to Chicago")
+> - https://audible.es/pd/Yoga-Nidra-Made-Easy-Audiolibro/B0B23JTM3B (audiobook listing: narrator, length)
+> - https://thunder.api.overdrive.com/v2/libraries/nypl/media?query=yoga%20nidra%20made%20easy (OverDrive/Libby catalogue of the New York Public Library)
+> - https://www.goodreads.com/book/show/61355177
+> - Sibling summaries in this set: `reading/dinsmoretuli2022.md` (*Nidrā Shakti*), `reading/stanley2021.md`, `reading/moore2019.md`, `reading/miller2015a.md`, `reading/wildcroft2026.md`; compendium files `01`, `02`, `03`, `04`, `06`, `08`
 
 ## Reviewer notes
 - **Satyananda training and break (`01`).** I could confirm only that Uma's early yoga studies included Satyananda teachers and that she first met yoga nidra at the Satyananda Yoga Centre in London (outside bios). I found no source for the break "partly over the abuse revelations", or for Nirlipta's lineage training. Left flagged as unconfirmed.

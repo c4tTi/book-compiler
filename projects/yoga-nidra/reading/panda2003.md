@@ -1,23 +1,6 @@
 # Yoga-Nidrā: Yogic Trance. Theory, Practice and Applications — N.C. Panda (2003)
 
-> **Basis of this summary:** Sample chapters / preview read. 50 scattered sample pages from a retailer's look-inside (including the whole index, pp. 307–324, and pp. 186–187 of the 12-page practice), plus the printed table of contents, title page, prologue, jacket and publisher texts, and catalogue records. The book was **not** read in full; stages not seen are reconstructed from contents and index and are marked as such.
-> Read for this summary: see "Sources consulted" at the end.
-
-**Where to get it:** D.K. Printworld, New Delhi; recent printings appear under its "Decent Books" imprint. First published 2003. The publisher lists a **3rd edition (2018)**, xxviii + 324 pp., 23 cm. The retailer gives "Edition: 2022", which is probably a reprint, and "352 pages", which is the same extent as xxviii + 324. Open Library gives the author as "Nrsimha Carana Panda"; it dates the paperback 2003 (324 pp.) and the hardback 2004 (352 pp.).
-- **Hardback:** ISBN 978-81-246-0242-3 (81-246-0242-5); list price ₹1,100.
-- **Paperback:** ISBN 978-81-246-0243-0 (81-246-0243-3); list price ₹700. OCLC 224036376, according to Open Library.
-- Google Books and Open Library each hold both ISBNs as separate records. One slip: the publisher's paperback page shows the hardback ISBN in its "Details" box, although its SKU is the paperback number.
-- ⚠️ **A third ISBN is a mis-record.** Open Library has a separate work, "Yoga Nidra" (OL10226319W), under ISBN 81-246-0211-5 / 978-81-246-0211-9. The publisher's own back-cover advert gives that ISBN to Panda's ***Meditation: Science and Practice*** (2003, hardback, xvi + 336 pp.), and the publisher's site uses the same number for *Meditation*. Don't cite it for this book.
-- **Availability:** no ebook, no Google Books preview, and no Open Library or Internet Archive loan copy. I found no legitimate free full text. Indian retailers stock it. There is no companion audio.
-
-**Tradition / lineage:** None claimed. The author writes as an independent scholar.
-- **Who the author is.** The byline is "N.C. Panda". The publisher gives his name as **Nrusingh Charan Panda**. The Library of Congress authorised form is **Paṇḍā, Nr̥siṃhacaraṇa, 1929–**, born 20 April 1929. Its listed variants include Nrusingha and Nursingha Charan Panda. He is also catalogued as Nrsimhacarana Panda.
-- **His career.** He retired as Professor and Dean of the Veterinary Faculty at the Orissa University of Agriculture and Technology, Bhubaneswar. His M.Sc. and Ph.D. in nutritional biochemistry are from the University of Missouri. The publisher's list of his 58 research papers (1964–1994) is almost entirely animal nutrition (poultry and goats) and veterinary science.
-- **His other writing.** He is an award-winning Odia novelist: an Orissa Sahitya Akademi award in 1984 for *Saptasindhu*, and the Sarala Puraskar in 1993 for *Kharavela*. He also writes on Vedic "science": *Māyā in Physics*, *The Vibrating Universe*, *Cyclic Universe*, *Mind and Supermind*, *Japa Yoga*.
-- **The jacket's description.** It bills him as a philosopher, psychologist, yogi and tantrist. I found no evidence of training in psychology or medicine. A fair short description is "retired veterinary nutrition scientist and Odia novelist, no lineage", not "Sanskrit / philosophy academic".
-- **What the practice draws on.** The material is visibly Bihar School, alongside tantric nyāsa and Sāṅkhya–Yoga–Vedānta theory. The two bibliography pages I saw list at least eight Bihar School publications: Satyananda's *Yoga Nidra* (6th ed., 1998), *Asana Pranayama Mudra Bandha*, *Meditations from the Tantras*, *Kundalini Tantra* and *Yogic Management of Asthma and Diabetes*; Karmananda's *Haṭha Yoga Pradīpikā*; Niranjanananda's *Prana Pranayama Prana Vidya*; and Shankardevananda's *The Effects of Yoga on Hypertension*.
-
-**Length / format:** xxviii + 324 pp. The retailer counts 116 b/w figures: line drawings of deities, chakras, poses and anatomy. There are a glossary of Indic terms (pp. 281–300), a bibliography (pp. 301–306) and an index (pp. 307–324). The practice is written as a manual, not as a read-aloud class transcript (pp. 178–189). There is a long tantric nyāsa text in Sanskrit with English glosses (pp. 271–280). No audio.
+> **Based on:** Sample read: 50 scattered pages from a retailer's look-inside, plus contents, prologue and catalogue records. Details: [Sources and method](#sources-and-method).
 
 ## In one paragraph
 The book offers yoga nidra as a self-administered therapy. The jacket and prologue present it as a scientific discipline. You induce a half-waking, half-sleeping state, plant a resolve (*sankalpa*) in the subconscious and unconscious mind, and that resolve then works on the body through the brain, the nerves and the pituitary–endocrine system. The book claims this can correct physiological and biochemical disorders, strengthen immunity, prevent and treat psychosomatic and organic disease (cancer included), break habits and addictions, and finally lead to liberation. It is written for scholars of Indian medicine and psychology, for medical practitioners, and for general readers. It has four parts:
@@ -153,9 +136,27 @@ Details behind the table:
   - **Making bandhas, khecarī and a 75-page preparatory regime prerequisites.** That goes against the accessibility your readers will expect.
   - **The book as a source for the basic practice.** Satyananda 1976 is the primary source for this format; Panda's version is derivative except for the chakra stage.
 
-## Short quotes (optional, max 2, each under 25 words, with page if known)
+## Short quotes
 - "My cancer cells, regress and die, regress and die, regress and die." (Panda, p. 239, part of a prescribed sankalpa; checked against the retailer's look-inside scan `ide080w.jpg`)
 - "Visualize scenes and scenarios in your mind. Rapidly shift your awareness from one scene to the other in succession." (Panda, p. 186, opening of the visualization stage; scan `ide080p.jpg`)
+
+## About the book
+
+**Where to get it:** D.K. Printworld, New Delhi; recent printings appear under its "Decent Books" imprint. First published 2003. The publisher lists a **3rd edition (2018)**, xxviii + 324 pp., 23 cm. The retailer gives "Edition: 2022", which is probably a reprint, and "352 pages", which is the same extent as xxviii + 324. Open Library gives the author as "Nrsimha Carana Panda"; it dates the paperback 2003 (324 pp.) and the hardback 2004 (352 pp.).
+- **Hardback:** ISBN 978-81-246-0242-3 (81-246-0242-5); list price ₹1,100.
+- **Paperback:** ISBN 978-81-246-0243-0 (81-246-0243-3); list price ₹700. OCLC 224036376, according to Open Library.
+- Google Books and Open Library each hold both ISBNs as separate records. One slip: the publisher's paperback page shows the hardback ISBN in its "Details" box, although its SKU is the paperback number.
+- ⚠️ **A third ISBN is a mis-record.** Open Library has a separate work, "Yoga Nidra" (OL10226319W), under ISBN 81-246-0211-5 / 978-81-246-0211-9. The publisher's own back-cover advert gives that ISBN to Panda's ***Meditation: Science and Practice*** (2003, hardback, xvi + 336 pp.), and the publisher's site uses the same number for *Meditation*. Don't cite it for this book.
+- **Availability:** no ebook, no Google Books preview, and no Open Library or Internet Archive loan copy. I found no legitimate free full text. Indian retailers stock it. There is no companion audio.
+
+**Tradition / lineage:** None claimed. The author writes as an independent scholar.
+- **Who the author is.** The byline is "N.C. Panda". The publisher gives his name as **Nrusingh Charan Panda**. The Library of Congress authorised form is **Paṇḍā, Nr̥siṃhacaraṇa, 1929–**, born 20 April 1929. Its listed variants include Nrusingha and Nursingha Charan Panda. He is also catalogued as Nrsimhacarana Panda.
+- **His career.** He retired as Professor and Dean of the Veterinary Faculty at the Orissa University of Agriculture and Technology, Bhubaneswar. His M.Sc. and Ph.D. in nutritional biochemistry are from the University of Missouri. The publisher's list of his 58 research papers (1964–1994) is almost entirely animal nutrition (poultry and goats) and veterinary science.
+- **His other writing.** He is an award-winning Odia novelist: an Orissa Sahitya Akademi award in 1984 for *Saptasindhu*, and the Sarala Puraskar in 1993 for *Kharavela*. He also writes on Vedic "science": *Māyā in Physics*, *The Vibrating Universe*, *Cyclic Universe*, *Mind and Supermind*, *Japa Yoga*.
+- **The jacket's description.** It bills him as a philosopher, psychologist, yogi and tantrist. I found no evidence of training in psychology or medicine. A fair short description is "retired veterinary nutrition scientist and Odia novelist, no lineage", not "Sanskrit / philosophy academic".
+- **What the practice draws on.** The material is visibly Bihar School, alongside tantric nyāsa and Sāṅkhya–Yoga–Vedānta theory. The two bibliography pages I saw list at least eight Bihar School publications: Satyananda's *Yoga Nidra* (6th ed., 1998), *Asana Pranayama Mudra Bandha*, *Meditations from the Tantras*, *Kundalini Tantra* and *Yogic Management of Asthma and Diabetes*; Karmananda's *Haṭha Yoga Pradīpikā*; Niranjanananda's *Prana Pranayama Prana Vidya*; and Shankardevananda's *The Effects of Yoga on Hypertension*.
+
+**Length / format:** xxviii + 324 pp. The retailer counts 116 b/w figures: line drawings of deities, chakras, poses and anatomy. There are a glossary of Indic terms (pp. 281–300), a bibliography (pp. 301–306) and an index (pp. 307–324). The practice is written as a manual, not as a read-aloud class transcript (pp. 178–189). There is a long tantric nyāsa text in Sanskrit with English glosses (pp. 271–280). No audio.
 
 ## Confidence
 - **Certain** (seen directly):
@@ -187,6 +188,11 @@ Details behind the table:
   - The acknowledgements (pp. xi–xx): do they name a teacher or a lineage?
   - Whether the 2018 3rd edition changes anything. The page count is unchanged, which suggests a reprint.
   - Whether it is frequently cited in Indian theses. Try a Shodhganga search by hand.
+
+## Sources and method
+
+> **Basis of this summary:** Sample chapters / preview read. 50 scattered sample pages from a retailer's look-inside (including the whole index, pp. 307–324, and pp. 186–187 of the 12-page practice), plus the printed table of contents, title page, prologue, jacket and publisher texts, and catalogue records. The book was **not** read in full; stages not seen are reconstructed from contents and index and are marked as such.
+> Read for this summary: see "Sources consulted" at the end.
 
 ## Sources consulted
 Retailer (look-inside scans and transcriptions):

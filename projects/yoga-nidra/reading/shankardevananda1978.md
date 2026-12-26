@@ -1,41 +1,6 @@
 # The Effects of Yoga on Hypertension — Swami Shankardevananda Saraswati (1978)
 
-> **Basis of this summary:** Sample chapters / preview read, plus the author's own magazine articles from the period. What I read of the book itself:
-> - the printed table of contents with page numbers, the full Foreword as far as two retailers transcribe it (Exotic India and Vedams each give part, with some overlap), the Preface, the Introduction and the author note, all from the current edition;
-> - 8 look-inside pages: pp. 3, 4 (the opening of "Circulatory System"), 106, 107 (in "Relaxation and Awareness", on biofeedback and Chandra Patel's trials), 164, 165 (pawanmuktasana exercises 7–9) and 200, 201 (appendix "Suggestions for Diet").
->
-> **I did not see a single page of the Yoga Nidra chapter (pp. 185–194) or the shavasana pages of "Relaxation and Awareness" (pp. 101–105).** What follows on the practice is reconstructed from the author's *YOGA* magazine articles of 1977–80 and from the research reports he compiled for that magazine. Those reports are the material the book drew on (see "Confidence"). I saw nothing from the 1978 first edition itself, only its catalogue record.
->
-> Read for this summary:
-> - Exotic India listing (contents, Foreword, Preface, Introduction, author note; edition given as 2014): https://www.exoticindia.com/book/details/effects-of-yoga-on-hypertension-ide893 (same page also at https://cdn.exoticindia.com/book/details/effects-of-yoga-on-hypertension-ide893/)
-> - Exotic India look-inside images: https://cdn.exoticindia.com/images/products/original/books-2017/ide893a.jpg through ide893h.jpg (a = p. 3, b = p. 4, c = p. 106, d = p. 107, e = p. 164, f = p. 165, g = p. 200, h = p. 201; ide893i–l returned 404)
-> - Vedams Books listing (1998 reprint; contents with chapter numbers; a further part of the Foreword): https://vedamsbooks.com/books/the_effects_of_yoga_on_hypertension
-> - Other retailer pages (descriptions only): https://www.vedicbooks.net/effects-yoga-hypertension-p-920.html ; https://www.bagchee.com/books/BB14904/the-effects-of-yoga-on-hypertension ; https://yogavic.org.au/display/45-the-effects-of-yoga-on-hypertension
-> - Open Library: https://openlibrary.org/search.json?q=effects+of+yoga+on+hypertension ; https://openlibrary.org/works/OL9090504W/editions.json ; https://openlibrary.org/works/OL10498239W/editions.json
-> - Blog review: https://www.anuradhasridharan.com/2022/06/book-review-yoga-on-hypertension.html
-> - *YOGA* magazine (Bihar School of Yoga, official archive), year indexes http://www.yogamag.net/archmen/a75inx.html and a76–a83 (same pattern), and these articles:
->   - Shankardevananda, "Insomnia", Sept 1977: http://www.yogamag.net/archives/1970s/1977/7709/7709insm.html
->   - Dr Shreeniwas, "Hypertension Research", Sept 1977: http://www.yogamag.net/archives/1970s/1977/7709/7709htr.html
->   - Satyananda, "Yogic Research in Monghyr" (speech of 24 Jan 1977), Sept 1977: http://www.yogamag.net/archives/1970s/1977/7709/7709yrm.html ; editorial of the same issue: http://www.yogamag.net/archives/1970s/1977/7709/7709ed.html (searched only for relevant terms)
->   - "Hypertension Research", Jan 1978, in the section "Yoga Research & Therapy, research reports correlated by Dr Swami Shankardevananda Saraswati": http://www.yogamag.net/archives/1970s/1978/7801/7801hyre.html
->   - "Yoga and the Heart" (from *Medical Times*), Jan 1978: http://www.yogamag.net/archives/1970s/1978/7801/7801yght.html ; "Yoga Nidra and Sankalpa", Jan 1978 (only its opening line checked): http://www.yogamag.net/archives/1970s/1978/7801/7801sank.html
->   - "Yoga Nidra", Aug 1978 (searched only for relevant terms): http://www.yogamag.net/archives/1970s/1978/7808/7808yn.html ; "Scientific Research", Sept 1978 (opening only): http://www.yogamag.net/archives/1970s/1978/7809/7809sr.html
->   - Karmananda, "Stress Related Diseases", Jan 1979: http://www.yogamag.net/archives/1970s/1979/7901/7901stds.html ; "Research 1979", Jan 1979 (searched for relevant terms): http://www.yogamag.net/archives/1970s/1979/7901/7901res.html
->   - "Bandhas and Blood Pressure", Apr 1979: http://www.yogamag.net/archives/1970s/1979/7904/7904bnbp.html
->   - Shankardevananda, "Decreasing Blood Pressure", Oct 1980: http://www.yogamag.net/archives/1980s/1980/8010/8010debp.html ; "Heart Disease", Sept 1980 (opening only): http://www.yogamag.net/archives/1980s/1980/8009/8009hart.html
-> - Ahuja et al. 2024, "Yoga Nidra for hypertension: a systematic review and meta-analysis" (full text, PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC10950755/
-> - Web searches (Oct 2026) on the title, on the author with "yogamag.net" and "hypertension", and on "biharyoga.net" with the title. Google Books' API refused the query (quota error), so no Google Books record or preview was checked.
-> - Project files used for comparison: `compendium/06-research.md`, `reading/satyananda1974.md`, `reading/satyananda1976.md`, `reading/panda2003.md`, `reading/kumar2013.md`, `reading/gurumaa2021.md`, `reading/benson1975.md`, `reading/lusk2021.md`
-
-**Where to get it:**
-- **Editions, as catalogued.** 1st edition Bihar School of Yoga, 1978 (Open Library edition record, no page count). "2nd ed. rev.", Bihar School of Yoga, 1984, with the note "Previous ed.: 1978" (Open Library; another 1984 record gives 237 pp.). Reprint 1998: xviii + 218 pp., illustrated, ISBN 81-85787-27-1 / 978-81-85787-27-5 (Vedams; Open Library, OCLC 244182172). Current printing from Yoga Publications Trust, Munger: Exotic India gives "Edition: 2014", 241 pp., 45 b/w figures. Its ISBN field reads "9878185787275", an obvious typo for 978-81-85787-27-5.
-- **The contents list includes a "Preface to the Second edition" (p. xiv),** so the text sold today is the revised 1984 version, not the 1978 original. I could not see how much the revision changed.
-- **Prices seen (Oct 2026):** Exotic India US$29; Vedic Books US$14.24 (list $18.99); Yoga Association of Victoria A$25 (out of stock).
-- **Free and legitimate:** none found. The Bihar School's sign-in library Satyam Yoga Prasad might carry it; not checked.
-- **Audio:** none.
-
-**Tradition / lineage:** Bihar School of Yoga / Satyananda. The author was born in Sydney in 1952 and graduated in medicine in 1977 (MB, BS Sydney, as his magazine byline gives it). He met Satyananda in 1974. In 1977 he came to Munger as Chief Coordinator of the research centre of the International Yoga Fellowship Movement. He later took an MSc at the University of NSW (1990) and ran a yoga therapy research centre in Sydney from 1990 to 2001 (author note on Exotic India). He is the "Swami Shankardev" whose own yoga nidra script appears in Lusk's 2021 collection (`lusk2021.md`). The book says it was written under Satyananda's guidance. The Preface (as transcribed) thanks Dr Swami Vivekananda for critical editing and Dr Shreenivas, Director of the Yoga Research Institute in Patna, for guidance and experimental work.
-**Length / format:** About 220 pages: xviii + 218 in the 1998 reprint; 241 pp. listed for the 2014 printing. Line drawings marked "BSY ©". Three parts (Cause, Cure, Practices), then appendices, a glossary and references. **Yoga nidra has one practice chapter of roughly ten pages (pp. 185–194)**, plus whatever "Relaxation and Awareness" (pp. 101–109) says about shavasana. The book is a self-help manual for patients, written in the second person ("you"), not a clinical research report.
+> **Based on:** Sample chapters read, plus the author's own magazine articles from the period. Details: [Sources and method](#sources-and-method).
 
 ## In one paragraph
 A young Western-trained doctor living as a sannyasin at the Bihar School wrote a patient's manual on high blood pressure. It explains cardiovascular physiology, sets the medical view of hypertension beside a yogic one (mind, prana, personality, lifestyle), and then prescribes a complete yogic programme: mind management, asana, pranayama, a yogic lifestyle, relaxation, meditation and yoga nidra, laid out in a weekly training plan. It promises more than relief. The Preface (as transcribed) presents hypertension as a psychosomatic disease that yoga combined with ordinary medicine can treat, and says the book will show that there is a cure for it. The Foreword says the Patna Yoga Research Institute has "proved" that yoga lowers blood pressure better than rest or a tranquilliser. For a yoga nidra author, the book matters less for its practice chapter, which I could not see, than as **the Bihar School's first sustained attempt to make yoga nidra a medical treatment and to back it with research**. It was produced by the same small team that ran the School's research reports in *YOGA* magazine in 1977–79.
@@ -108,9 +73,22 @@ Table of contents as printed in the current YPT edition (Exotic India transcript
   - The sleep-equivalence ratio and the homunculus "rewiring" explanation (`06` §6.3).
   - The idea that worry is the main cause of hypertension. Modern epidemiology puts salt, weight, alcohol, inactivity and age well ahead of it. Stress is one factor among several.
 
-## Short quotes (optional, max 2, each under 25 words, with page if known)
+## Short quotes
 - "Yoga is a scientific system of self-discovery, self-maintenance and self-cure." (p. 3, ch. 1 "Circulatory System"; current YPT edition)
 - "...the lowering of blood pressure is easier and more spectacular with yoga than with simple rest and tranquilizers (e.g. Diazepam)." (Foreword, page not known; as transcribed by Vedams Books from the 1998 reprint)
+
+## About the book
+
+**Where to get it:**
+- **Editions, as catalogued.** 1st edition Bihar School of Yoga, 1978 (Open Library edition record, no page count). "2nd ed. rev.", Bihar School of Yoga, 1984, with the note "Previous ed.: 1978" (Open Library; another 1984 record gives 237 pp.). Reprint 1998: xviii + 218 pp., illustrated, ISBN 81-85787-27-1 / 978-81-85787-27-5 (Vedams; Open Library, OCLC 244182172). Current printing from Yoga Publications Trust, Munger: Exotic India gives "Edition: 2014", 241 pp., 45 b/w figures. Its ISBN field reads "9878185787275", an obvious typo for 978-81-85787-27-5.
+- **The contents list includes a "Preface to the Second edition" (p. xiv),** so the text sold today is the revised 1984 version, not the 1978 original. I could not see how much the revision changed.
+- **Prices seen (Oct 2026):** Exotic India US$29; Vedic Books US$14.24 (list $18.99); Yoga Association of Victoria A$25 (out of stock).
+- **Free and legitimate:** none found. The Bihar School's sign-in library Satyam Yoga Prasad might carry it; not checked.
+- **Audio:** none.
+
+**Tradition / lineage:** Bihar School of Yoga / Satyananda. The author was born in Sydney in 1952 and graduated in medicine in 1977 (MB, BS Sydney, as his magazine byline gives it). He met Satyananda in 1974. In 1977 he came to Munger as Chief Coordinator of the research centre of the International Yoga Fellowship Movement. He later took an MSc at the University of NSW (1990) and ran a yoga therapy research centre in Sydney from 1990 to 2001 (author note on Exotic India). He is the "Swami Shankardev" whose own yoga nidra script appears in Lusk's 2021 collection (`lusk2021.md`). The book says it was written under Satyananda's guidance. The Preface (as transcribed) thanks Dr Swami Vivekananda for critical editing and Dr Shreenivas, Director of the Yoga Research Institute in Patna, for guidance and experimental work.
+
+**Length / format:** About 220 pages: xviii + 218 in the 1998 reprint; 241 pp. listed for the 2014 printing. Line drawings marked "BSY ©". Three parts (Cause, Cure, Practices), then appendices, a glossary and references. **Yoga nidra has one practice chapter of roughly ten pages (pp. 185–194)**, plus whatever "Relaxation and Awareness" (pp. 101–109) says about shavasana. The book is a self-help manual for patients, written in the second person ("you"), not a clinical research report.
 
 ## Confidence
 - **Certain** (seen directly):
@@ -134,3 +112,32 @@ Table of contents as printed in the current YPT edition (Exotic India transcript
   - The References (p. 215): whether Patel 1973/1975, Datey 1969, Benson 1973/1974 and the Patna work are cited, and how.
   - The 1978 first edition: how much it differs from the 1984 revision, and whether it was published under the title *Yogic Management of High Blood Pressure* (the Preface says the manual "grew from the smaller" book of that name; I found no catalogue record for it).
   - Whether the Satyam Yoga Prasad library carries the book free of charge.
+
+## Sources and method
+
+> **Basis of this summary:** Sample chapters / preview read, plus the author's own magazine articles from the period. What I read of the book itself:
+> - the printed table of contents with page numbers, the full Foreword as far as two retailers transcribe it (Exotic India and Vedams each give part, with some overlap), the Preface, the Introduction and the author note, all from the current edition;
+> - 8 look-inside pages: pp. 3, 4 (the opening of "Circulatory System"), 106, 107 (in "Relaxation and Awareness", on biofeedback and Chandra Patel's trials), 164, 165 (pawanmuktasana exercises 7–9) and 200, 201 (appendix "Suggestions for Diet").
+>
+> **I did not see a single page of the Yoga Nidra chapter (pp. 185–194) or the shavasana pages of "Relaxation and Awareness" (pp. 101–105).** What follows on the practice is reconstructed from the author's *YOGA* magazine articles of 1977–80 and from the research reports he compiled for that magazine. Those reports are the material the book drew on (see "Confidence"). I saw nothing from the 1978 first edition itself, only its catalogue record.
+>
+> Read for this summary:
+> - Exotic India listing (contents, Foreword, Preface, Introduction, author note; edition given as 2014): https://www.exoticindia.com/book/details/effects-of-yoga-on-hypertension-ide893 (same page also at https://cdn.exoticindia.com/book/details/effects-of-yoga-on-hypertension-ide893/)
+> - Exotic India look-inside images: https://cdn.exoticindia.com/images/products/original/books-2017/ide893a.jpg through ide893h.jpg (a = p. 3, b = p. 4, c = p. 106, d = p. 107, e = p. 164, f = p. 165, g = p. 200, h = p. 201; ide893i–l returned 404)
+> - Vedams Books listing (1998 reprint; contents with chapter numbers; a further part of the Foreword): https://vedamsbooks.com/books/the_effects_of_yoga_on_hypertension
+> - Other retailer pages (descriptions only): https://www.vedicbooks.net/effects-yoga-hypertension-p-920.html ; https://www.bagchee.com/books/BB14904/the-effects-of-yoga-on-hypertension ; https://yogavic.org.au/display/45-the-effects-of-yoga-on-hypertension
+> - Open Library: https://openlibrary.org/search.json?q=effects+of+yoga+on+hypertension ; https://openlibrary.org/works/OL9090504W/editions.json ; https://openlibrary.org/works/OL10498239W/editions.json
+> - Blog review: https://www.anuradhasridharan.com/2022/06/book-review-yoga-on-hypertension.html
+> - *YOGA* magazine (Bihar School of Yoga, official archive), year indexes http://www.yogamag.net/archmen/a75inx.html and a76–a83 (same pattern), and these articles:
+>   - Shankardevananda, "Insomnia", Sept 1977: http://www.yogamag.net/archives/1970s/1977/7709/7709insm.html
+>   - Dr Shreeniwas, "Hypertension Research", Sept 1977: http://www.yogamag.net/archives/1970s/1977/7709/7709htr.html
+>   - Satyananda, "Yogic Research in Monghyr" (speech of 24 Jan 1977), Sept 1977: http://www.yogamag.net/archives/1970s/1977/7709/7709yrm.html ; editorial of the same issue: http://www.yogamag.net/archives/1970s/1977/7709/7709ed.html (searched only for relevant terms)
+>   - "Hypertension Research", Jan 1978, in the section "Yoga Research & Therapy, research reports correlated by Dr Swami Shankardevananda Saraswati": http://www.yogamag.net/archives/1970s/1978/7801/7801hyre.html
+>   - "Yoga and the Heart" (from *Medical Times*), Jan 1978: http://www.yogamag.net/archives/1970s/1978/7801/7801yght.html ; "Yoga Nidra and Sankalpa", Jan 1978 (only its opening line checked): http://www.yogamag.net/archives/1970s/1978/7801/7801sank.html
+>   - "Yoga Nidra", Aug 1978 (searched only for relevant terms): http://www.yogamag.net/archives/1970s/1978/7808/7808yn.html ; "Scientific Research", Sept 1978 (opening only): http://www.yogamag.net/archives/1970s/1978/7809/7809sr.html
+>   - Karmananda, "Stress Related Diseases", Jan 1979: http://www.yogamag.net/archives/1970s/1979/7901/7901stds.html ; "Research 1979", Jan 1979 (searched for relevant terms): http://www.yogamag.net/archives/1970s/1979/7901/7901res.html
+>   - "Bandhas and Blood Pressure", Apr 1979: http://www.yogamag.net/archives/1970s/1979/7904/7904bnbp.html
+>   - Shankardevananda, "Decreasing Blood Pressure", Oct 1980: http://www.yogamag.net/archives/1980s/1980/8010/8010debp.html ; "Heart Disease", Sept 1980 (opening only): http://www.yogamag.net/archives/1980s/1980/8009/8009hart.html
+> - Ahuja et al. 2024, "Yoga Nidra for hypertension: a systematic review and meta-analysis" (full text, PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC10950755/
+> - Web searches (Oct 2026) on the title, on the author with "yogamag.net" and "hypertension", and on "biharyoga.net" with the title. Google Books' API refused the query (quota error), so no Google Books record or preview was checked.
+> - Project files used for comparison: `compendium/06-research.md`, `reading/satyananda1974.md`, `reading/satyananda1976.md`, `reading/panda2003.md`, `reading/kumar2013.md`, `reading/gurumaa2021.md`, `reading/benson1975.md`, `reading/lusk2021.md`

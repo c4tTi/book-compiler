@@ -1,24 +1,6 @@
 # Yoga Nidra – der Schlaf der Yogis: Ein Weg zum Gleichgewicht von Körper, Seele und Geist — Ingrid Ramm-Bonwitt (1984)
 
-> **Basis of this summary:** Table of contents + publisher description + reviews + one newspaper profile of the author (book itself not read). In detail: I read the **real tables of contents** of three editions (1984, 1987, 2010) from library scans, the publisher blurbs, the author's own website, a 2006 newspaper profile quoting the author, all 9 Amazon.de customer reviews, and the full catalogue records of every edition and recording. No free full text exists, Google Books has no preview or snippets for any edition, and the DNB's digitised cassette and CD can only be played in its reading rooms. To show how she writes a guided practice, I also read the publisher's free sample of a **different** book of hers, *Tantrische Yoga-Meditationen* (2011). Whatever comes from that sample is labelled as such.
-> Read for this summary: DNB and hbz catalogue records and table-of-contents scans (1984, 1987, 2010); DNB publisher blurbs; Schirner catalogue and 2011 reading sample; the author's website and the 2006 *Taunus Zeitung* profile on it; Amazon.de and Goodreads pages; BnF records (Shri Mahesh; French Satyananda 1980); DNB checks for earlier German yoga nidra titles and for Janakananda in German. **Full list of links at the end, under "Confidence → Sources opened".**
-
-**Where to get it:** **Buy the 1984 (or 1987) edition second-hand** (ZVAB, booklooker, Amazon Marketplace); it is short, cheap and the original text. As far as I can tell all editions are second-hand only.
-- **1984:** Hermann Bauer, Freiburg im Breisgau, series *esotera-Taschenbücherei*, 1st ed., 143 pp., 12 illustrations, 19 cm, DM 9.80, ISBN 3-7626-0615-3.
-- **1987:** "2. Aufl.", same ISBN, same 143 pp.; table of contents identical to 1984, so an unrevised reprint.
-- **1986 cassette:** *Yoga Nidra – der Schlaf der Yogis*, "besprochen von" (spoken by) Ingrid Ramm-Bonwitt, Bauer, order no. 8510, stereo. Content not described anywhere I could see.
-- **2006 stand-alone CD:** *Yoga-Nidra: geführte Entspannungsübungen zur Stärkung von Konzentration, Gedächtnis und Selbstwahrnehmung* ("guided relaxation exercises to strengthen concentration, memory and self-perception"), Schirner, series *Themenkreis Meditation*, ISBN 978-3-89767-340-3; text, voice and production by the author; two meditations.
-- **2007 Schirner edition + CD:** *Yoga-Nidra: Der Schlaf der Yogis. Körper, Geist und Seele entspannen durch Visualisierung*, Darmstadt, "Vollst. überarb. Neuausg., 1. Aufl." (completely revised new edition), 379 pp., 23 cm, audio CD (dated 2006) in a cover pocket, ISBN 978-3-89767-300-7, €22.90.
-- **2010 Schirner paperback:** "1., vollst. überarb. Aufl.", 379 pp., 22 cm, no CD in the title, ISBN 978-3-89767-882-8, €16.95.
-- **Availability (Oct 2026):** not in Schirner's catalogue (only *Tantrische Yoga-Meditationen* is left, remaindered). Her website says some copies are available from her on request. The DNB holds every edition and digitised the cassette (2020) and CD (2019, 2020), playable only in its Leipzig and Frankfurt reading rooms. No free legitimate copy, no Google Books preview, no Internet Archive loan copy. Libraries: interlibrary loan (Fernleihe) of a DNB/hbz-network copy (e.g. UB Koblenz holds the 1984 edition).
-
-**Tradition / lineage:** Independent, with **French** training.
-- The publisher's bio: teaching diploma from the **Fédération Française de Hatha Yoga (FFHY)**; teaching yoga in Paris since 1981.
-- The 2006 newspaper profile names her teacher-trainer as **Sri Mahesh**, "regarded as the pioneer of Hatha Yoga in France". The BnF identifies him as Shri Mahesh (Mahalingappa Ghatradyal, 1924–2007), yoga teacher and director of the Centre de relations culturelles franco-indien in Paris.
-- The technique vocabulary **resembles Bihar School vocabulary**: a section on nyāsa and mantra (1984, p. 16; 2010, pp. 131–136), the koshas, sankalpa "rules", "Chidaksha-Dharana" (chidākāśa dhāraṇā), chakra visualisation, and *antar mauna* in her later tantric book.
-- "Satyananda-influenced, via Paris" is a fair label, as an inference (see "Confidence").
-
-**Length / format:** 1984/1987: 143 pp. pocket paperback, about 45 pp. of practice. 2007/2010: 379 pp., about 60 pp. of practice. Two written yoga nidra sessions in each edition plus visualisation practices; companion audio (1986 cassette; 2006 CD, two guided sessions).
+> **Based on:** Not read: table of contents, publisher description, reviews and one newspaper profile of the author. Details: [Sources and method](#sources-and-method).
 
 ## In one paragraph
 In the DNB catalogue this is the earliest German-language book with "yoga nidra" in its title. It appeared in an esoteric paperback series in 1984, eight years after Satyananda's *Yoga Nidra* and eight years before Satyananda's book was translated into German (1992). Its author is a German yoga teacher who studied German and English in Frankfurt am Main, has lived in Paris since 1978 and was trained by the French Hatha Yoga federation. She is also a prolific historian and collector of puppet theatre. The 1984 book is a compact study more than a script collection. About 80 pages of theory place yoga nidra within tantra (nyāsa, mantra, mudrā, chakras) and Patañjali's eight limbs. It then explains how the practice works (sheaths, stages of relaxation, sankalpa), compares it with Jungian depth psychology, free association and hypnosis, and adds a short physiology of relaxation and sleep. About 45 pages of practice follow: sun salutation, concentration and relaxation exercises, two yoga nidra sessions and a set of visualisations. It promises balance of body, soul and mind and, according to the later blurb, access to the deeper, unconscious layers of the mind. In 2007 Schirner published a completely rewritten edition two and a half times as long, with a CD and a new subtitle stressing visualisation. Judging from the 2010 printing's contents (probably the same as 2007), it added a long survey of Western psychotherapy (psychoanalysis, Jung, humanistic psychology, Gestalt, bioenergetics, behaviour therapy), while the practice part stayed small. It is best read as a document of how yoga nidra entered German-speaking yoga: through France, framed by depth psychology, and published as esoteric self-help.
@@ -138,9 +120,28 @@ These are drawn from the tables of contents, the blurbs and the author's website
   - **Negatively phrased cues** ("don't move", "don't sleep"). Prefer positive instructions, for the practical reason the reviewer gives, not the brain-cannot-process-"not" myth.
   - **Eclectic imagery** (Shambhala beside Hindu chakras). If you borrow, name each tradition you draw on, so you don't present a personal blend as one tradition.
 
-## Short quotes (optional, max 2, each under 25 words, with page if known)
+## Short quotes
 - Yoga nidra is "schon seit Jahrhunderten ein einfacher, aber wirkungsvoller Weg, Zugang zu den tieferen, unbewussten Schichten des Geistes zu bekommen" ("for centuries a simple but effective way to reach the deeper, unconscious layers of the mind"). Publisher's blurb for the 2010 edition (DNB), repeated on the author's website. It is blurb text, not from the book's pages.
 - "Leider ist die Praxis des Yoga Nidra nur auf ca. 30 Seiten aufgeführt." ("Unfortunately the practice of yoga nidra takes up only about 30 pages.") Klaus Jürgen Becker, Amazon.de review of the Schirner edition, 31 March 2016.
+
+## About the book
+
+**Where to get it:** **Buy the 1984 (or 1987) edition second-hand** (ZVAB, booklooker, Amazon Marketplace); it is short, cheap and the original text. As far as I can tell all editions are second-hand only.
+- **1984:** Hermann Bauer, Freiburg im Breisgau, series *esotera-Taschenbücherei*, 1st ed., 143 pp., 12 illustrations, 19 cm, DM 9.80, ISBN 3-7626-0615-3.
+- **1987:** "2. Aufl.", same ISBN, same 143 pp.; table of contents identical to 1984, so an unrevised reprint.
+- **1986 cassette:** *Yoga Nidra – der Schlaf der Yogis*, "besprochen von" (spoken by) Ingrid Ramm-Bonwitt, Bauer, order no. 8510, stereo. Content not described anywhere I could see.
+- **2006 stand-alone CD:** *Yoga-Nidra: geführte Entspannungsübungen zur Stärkung von Konzentration, Gedächtnis und Selbstwahrnehmung* ("guided relaxation exercises to strengthen concentration, memory and self-perception"), Schirner, series *Themenkreis Meditation*, ISBN 978-3-89767-340-3; text, voice and production by the author; two meditations.
+- **2007 Schirner edition + CD:** *Yoga-Nidra: Der Schlaf der Yogis. Körper, Geist und Seele entspannen durch Visualisierung*, Darmstadt, "Vollst. überarb. Neuausg., 1. Aufl." (completely revised new edition), 379 pp., 23 cm, audio CD (dated 2006) in a cover pocket, ISBN 978-3-89767-300-7, €22.90.
+- **2010 Schirner paperback:** "1., vollst. überarb. Aufl.", 379 pp., 22 cm, no CD in the title, ISBN 978-3-89767-882-8, €16.95.
+- **Availability (Oct 2026):** not in Schirner's catalogue (only *Tantrische Yoga-Meditationen* is left, remaindered). Her website says some copies are available from her on request. The DNB holds every edition and digitised the cassette (2020) and CD (2019, 2020), playable only in its Leipzig and Frankfurt reading rooms. No free legitimate copy, no Google Books preview, no Internet Archive loan copy. Libraries: interlibrary loan (Fernleihe) of a DNB/hbz-network copy (e.g. UB Koblenz holds the 1984 edition).
+
+**Tradition / lineage:** Independent, with **French** training.
+- The publisher's bio: teaching diploma from the **Fédération Française de Hatha Yoga (FFHY)**; teaching yoga in Paris since 1981.
+- The 2006 newspaper profile names her teacher-trainer as **Sri Mahesh**, "regarded as the pioneer of Hatha Yoga in France". The BnF identifies him as Shri Mahesh (Mahalingappa Ghatradyal, 1924–2007), yoga teacher and director of the Centre de relations culturelles franco-indien in Paris.
+- The technique vocabulary **resembles Bihar School vocabulary**: a section on nyāsa and mantra (1984, p. 16; 2010, pp. 131–136), the koshas, sankalpa "rules", "Chidaksha-Dharana" (chidākāśa dhāraṇā), chakra visualisation, and *antar mauna* in her later tantric book.
+- "Satyananda-influenced, via Paris" is a fair label, as an inference (see "Confidence").
+
+**Length / format:** 1984/1987: 143 pp. pocket paperback, about 45 pp. of practice. 2007/2010: 379 pp., about 60 pp. of practice. Two written yoga nidra sessions in each edition plus visualisation practices; companion audio (1986 cassette; 2006 CD, two guided sessions).
 
 ## Confidence
 - **Certain (seen at source):**
@@ -200,6 +201,11 @@ These are drawn from the tables of contents, the blurbs and the author's website
   - BnF catalogue: Shri Mahesh authority record <https://catalogue.bnf.fr/ark:/12148/cb121201965> and his works; Satyananda, *Yoga nidra: apprenez à dormir* (Paris, 1980) <https://catalogue.bnf.fr/ark:/12148/cb34851417d>; Ramm-Bonwitt holdings (2 records) — all via <https://catalogue.bnf.fr/api/SRU>
   - Apple/iTunes and MusicBrainz searches for the CD (no results): <https://itunes.apple.com/search?term=Ramm-Bonwitt>, <https://musicbrainz.org/ws/2/release/?query=artist:%22Ramm-Bonwitt%22&fmt=json>
   - Tried without success: <https://www.ffhy.fr/> (503 / connection reset), French Wikipedia on the FFHY (404, then rate-limited).
+
+## Sources and method
+
+> **Basis of this summary:** Table of contents + publisher description + reviews + one newspaper profile of the author (book itself not read). In detail: I read the **real tables of contents** of three editions (1984, 1987, 2010) from library scans, the publisher blurbs, the author's own website, a 2006 newspaper profile quoting the author, all 9 Amazon.de customer reviews, and the full catalogue records of every edition and recording. No free full text exists, Google Books has no preview or snippets for any edition, and the DNB's digitised cassette and CD can only be played in its reading rooms. To show how she writes a guided practice, I also read the publisher's free sample of a **different** book of hers, *Tantrische Yoga-Meditationen* (2011). Whatever comes from that sample is labelled as such.
+> Read for this summary: DNB and hbz catalogue records and table-of-contents scans (1984, 1987, 2010); DNB publisher blurbs; Schirner catalogue and 2011 reading sample; the author's website and the 2006 *Taunus Zeitung* profile on it; Amazon.de and Goodreads pages; BnF records (Shri Mahesh; French Satyananda 1980); DNB checks for earlier German yoga nidra titles and for Janakananda in German. **Full list of links at the end, under "Confidence → Sources opened".**
 
 ## Reviewer notes
 - **Compendium entry not added.** The reviewer asked for an entry in `compendium/02-source-books.md` and a reception sentence in `compendium/11-reception-cultures-institutions-markets.md` §11.1. I may only edit files in `reading/` and `.work/`, so this is left for the compiler. Suggested 02 entry: "Ingrid Ramm-Bonwitt, *Yoga Nidra – der Schlaf der Yogis* (Bauer, 1984; 2nd ed. 1987; completely revised Schirner ed. with CD, 2007; paperback 2010). Earliest German-language title containing 'nidra' in the DNB. Independent, FFHY-trained in Paris; Satyananda-influenced via Paris (inference). Jungian frame. See `reading/rammbonwitt1984.md`." The suggested §11.1 sentence is under "For your own book → Take".

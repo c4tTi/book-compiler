@@ -1,28 +1,6 @@
 # Waking, Dreaming, Being: Self and Consciousness in Neuroscience, Meditation, and Philosophy — Evan Thompson (2014; imprint dated 2015)
 
-> **Basis of this summary:** Table of contents + publisher description + reviews + author interviews/talks (book itself not read).
-> - Read in full: Thompson's open-access Open MIND article (2015), the article version of ch. 8; his *Philosophy East and West* précis and reply to critics (2016); Albahari's *NDPR* review (2015).
-> - Seen from the book itself: the table of contents with chapter page ranges (publisher and DOI records), plus one- or two-line search fragments from the Internet Archive scan, including the index entry for yoga nidrā.
-> - Page-cited second-hand glimpses of chs. 4 and 8: Mascarello's review in *Universa* (2016, read in full) summarises both chapters and quotes pp. 122, 248, 260 and 268. Thompson's own Columbia UP blog post (2014) describes the falling-asleep habit behind the book.
-> - **Not read:** any page of chs. 4 or 8. In October 2026 I looked for a legitimate way in and found none: Google Books shows "No preview available" for the hardcover, paperback and e-book ISBNs; the De Gruyter chapter pages returned a bot challenge; the Internet Archive scan is for print-disabled readers only; the publisher offers no excerpt (its blog has only the foreword, interviews and Thompson's post). So the book's own treatment of yoga nidra is still not shown here. What is said about those pages comes from the article versions, the reviews or fragments.
->
-> Read for this summary (main sources; the full log of URLs and search terms is in the collapsed section at the end):
-> - https://open-mind.net/papers/dreamless-sleep-the-embodied-mind-and-consciousness-the-relevance-of-a-classical-indian-debate-to-cognitive-science (PDF read in full)
-> - https://osf.io/download/3gz57/ (Précis and Response to Commentators, *PEW* 66:3, 2016)
-> - https://ndpr.nd.edu/reviews/waking-dreaming-being-self-and-consciousness-in-neuroscience-meditation-and-philosophy/ (Albahari, *NDPR*, 15 July 2015)
-> - https://universa.padovauniversitypress.it/system/files/papers/05-2-31.pdf (Chiara Mascarello, review, *Universa. Recensioni di filosofia* 5:2, 2016, pp. 160–165; read in full)
-> - https://cupblog.org/2014/11/13/waking-dreaming-being/ (Thompson's post on the Columbia UP blog, crossposted from HuffPost, 13 Nov. 2014)
-> - https://cup.columbia.edu/book/waking-dreaming-being/9780231137096 and the chapter DOI records at api.crossref.org (10.7312/thom13709-…)
-> - Internet Archive full-text search of `wakingdreamingbe0000thom` (fragments only; the scan itself is for print-disabled readers and was not opened)
-
-**Where to get it:**
-- Columbia University Press. Foreword by Stephen Batchelor. Hardcover Nov. 2014, ISBN 978-0-231-13709-6; e-book ISBN 978-0-231-53831-2. Title page and LC record say 2015.
-- **Paperback 2017** (ISBN 978-0-231-13695-2): publisher lists it at 496 pp. like the hardcover, with no new preface or corrections mentioned; same pagination likely but unchecked. **Audiobook:** none found (publisher page, one web search, October 2026; Audible unchecked).
-- Institutional access: De Gruyter/JSTOR (DOI 10.7312/thom13709). **No legitimate free full text.** Free substitute for ch. 8: the Open MIND article (doi:10.15502/9783958570351).
-
-**Tradition / lineage:** None; academic philosophy of mind (UBC). Co-author of *The Embodied Mind* (1991). Albahari describes him as a meditator and lucid dreamer who has for years taken part in dialogues with Francisco Varela, the Dalai Lama and Richard Davidson (*NDPR*). Indian sources: Advaita, Yoga with Vyāsa, Nyāya, Buddhism. No yoga nidra school.
-
-**Length / format:** xl + 453 pp. per Open Library (publisher: 496 pp.). Notes, bibliography, index. No practices, no scripts, no audio.
+> **Based on:** Not read: table of contents, publisher description, reviews and interviews, plus the open-access article version of chapter 8. Details: [Sources and method](#sources-and-method).
 
 **How much is about yoga nidra:** about 10 indexed pages (≈2%).
 
@@ -104,9 +82,20 @@ The book teaches no practice: no stages, script, sankalpa or posture. What it co
   - **Don't use his one-line history as the full story**; add the Western relaxation strand (`01` §1.2, `08` §1).
   - **Don't read the whole book.** Read ch. 8 (42 pp.) and the start of ch. 4, or just the free Open MIND article.
 
-## Short quotes (optional, max 2, each under 25 words, with page if known)
+## Short quotes
 1. Thompson on yoga nidra: "the modern practice of yoga nidrā or 'yogic sleep,' which seems to have emerged in the twentieth-century neo-Vedanta movement" (*Waking, Dreaming, Being*, ch. 8, page not confirmed, likely within pp. 248–271. Seen as a search fragment; the OCR reads "nidrd", and the macron is mine.)
 2. Thompson, in the Open MIND article version of ch. 8: "we need to view sleep as a mode of being that is trainable through meditation." (Thompson 2015, *Open MIND* 37(T), p. 15)
+
+## About the book
+
+**Where to get it:**
+- Columbia University Press. Foreword by Stephen Batchelor. Hardcover Nov. 2014, ISBN 978-0-231-13709-6; e-book ISBN 978-0-231-53831-2. Title page and LC record say 2015.
+- **Paperback 2017** (ISBN 978-0-231-13695-2): publisher lists it at 496 pp. like the hardcover, with no new preface or corrections mentioned; same pagination likely but unchecked. **Audiobook:** none found (publisher page, one web search, October 2026; Audible unchecked).
+- Institutional access: De Gruyter/JSTOR (DOI 10.7312/thom13709). **No legitimate free full text.** Free substitute for ch. 8: the Open MIND article (doi:10.15502/9783958570351).
+
+**Tradition / lineage:** None; academic philosophy of mind (UBC). Co-author of *The Embodied Mind* (1991). Albahari describes him as a meditator and lucid dreamer who has for years taken part in dialogues with Francisco Varela, the Dalai Lama and Richard Davidson (*NDPR*). Indian sources: Advaita, Yoga with Vyāsa, Nyāya, Buddhism. No yoga nidra school.
+
+**Length / format:** xl + 453 pp. per Open Library (publisher: 496 pp.). Notes, bibliography, index. No practices, no scripts, no audio.
 
 ## Confidence
 - **Certain:**
@@ -124,6 +113,23 @@ The book teaches no practice: no stages, script, sankalpa or posture. What it co
   2. The page of quote 1.
   3. What p. 107 in ch. 4 actually says about yoga nidrā, and whether the p. 248 "witness" passage is part of the yoga nidra discussion.
   4. Whether he discusses Satyananda's method or only cites it; whether he mentions Swami Rama or Kjaer; whether Tibetan sleep yoga is treated alongside.
+
+## Sources and method
+
+> **Basis of this summary:** Table of contents + publisher description + reviews + author interviews/talks (book itself not read).
+> - Read in full: Thompson's open-access Open MIND article (2015), the article version of ch. 8; his *Philosophy East and West* précis and reply to critics (2016); Albahari's *NDPR* review (2015).
+> - Seen from the book itself: the table of contents with chapter page ranges (publisher and DOI records), plus one- or two-line search fragments from the Internet Archive scan, including the index entry for yoga nidrā.
+> - Page-cited second-hand glimpses of chs. 4 and 8: Mascarello's review in *Universa* (2016, read in full) summarises both chapters and quotes pp. 122, 248, 260 and 268. Thompson's own Columbia UP blog post (2014) describes the falling-asleep habit behind the book.
+> - **Not read:** any page of chs. 4 or 8. In October 2026 I looked for a legitimate way in and found none: Google Books shows "No preview available" for the hardcover, paperback and e-book ISBNs; the De Gruyter chapter pages returned a bot challenge; the Internet Archive scan is for print-disabled readers only; the publisher offers no excerpt (its blog has only the foreword, interviews and Thompson's post). So the book's own treatment of yoga nidra is still not shown here. What is said about those pages comes from the article versions, the reviews or fragments.
+>
+> Read for this summary (main sources; the full log of URLs and search terms is in the collapsed section at the end):
+> - https://open-mind.net/papers/dreamless-sleep-the-embodied-mind-and-consciousness-the-relevance-of-a-classical-indian-debate-to-cognitive-science (PDF read in full)
+> - https://osf.io/download/3gz57/ (Précis and Response to Commentators, *PEW* 66:3, 2016)
+> - https://ndpr.nd.edu/reviews/waking-dreaming-being-self-and-consciousness-in-neuroscience-meditation-and-philosophy/ (Albahari, *NDPR*, 15 July 2015)
+> - https://universa.padovauniversitypress.it/system/files/papers/05-2-31.pdf (Chiara Mascarello, review, *Universa. Recensioni di filosofia* 5:2, 2016, pp. 160–165; read in full)
+> - https://cupblog.org/2014/11/13/waking-dreaming-being/ (Thompson's post on the Columbia UP blog, crossposted from HuffPost, 13 Nov. 2014)
+> - https://cup.columbia.edu/book/waking-dreaming-being/9780231137096 and the chapter DOI records at api.crossref.org (10.7312/thom13709-…)
+> - Internet Archive full-text search of `wakingdreamingbe0000thom` (fragments only; the scan itself is for print-disabled readers and was not opened)
 
 ## Reviewer notes
 - **Not fixable here: chs. 4 and 8 remain unread.** No legitimate free access exists (Google Books: no preview for any ISBN; De Gruyter: bot challenge; Internet Archive: print-disabled only; no publisher excerpt). This revision adds the closest legitimate substitutes (Mascarello's page-cited review; Thompson's blog post) and marks clearly what is second-hand. To close the gap, read pp. 107 and 231–272 in a library copy or via institutional De Gruyter/JSTOR access.

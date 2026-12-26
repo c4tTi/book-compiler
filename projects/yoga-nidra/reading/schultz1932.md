@@ -1,31 +1,6 @@
 # Das autogene Training: konzentrative Selbstentspannung. Versuch einer klinisch-praktischen Darstellung — Johannes Heinrich Schultz (1932)
 
-> **Basis of this summary:** Table of contents, short preview snippets and secondary sources. **I did not read the book itself.** I read three things at source: the complete scanned table of contents of the **1932 first edition** (German National Library, DNB), the scanned contents of the **20th edition** (2002), and the contents of Schultz's companion **exercise booklet** (*Übungsheft*, 1935). I also read short search snippets from Google Books: the 1932 edition (no preview, snippets only), the 20th edition (2003 printing), the 2004 *Übungsheft*, two 1932 reviews of the book, and a few secondary books that quote Schultz's formulas. I could not read whole pages. Everything else comes from catalogues, a PubMed abstract, Wikipedia, the abstract of a scholarly biography and one other summary in this project (`boyes1973.md`).
-> Read for this summary:
-> - DNB scanned table of contents, 1932 first edition: <https://d-nb.info/1289689741/04>
-> - DNB record, 1932 first edition (Leipzig: Thieme; XVI, 305 pp.): <https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&query=idn%3D1289689741&recordSchema=oai_dc>
-> - DNB scanned table of contents, 20th edition (2002), re-checked for the posture, "Euthanasie", "Volksstamm" and "doctor's hands" entries: <https://d-nb.info/966320271/04>
-> - DNB record, 20th edition: <https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&query=idn%3D966320271&recordSchema=oai_dc>
-> - DNB scanned table of contents, *Übungsheft für das autogene Training* (1935): <https://d-nb.info/1289691711/04>
-> - DNB catalogue search, all editions and translations: <https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&query=tit%3D%22autogene%20Training%22%20and%20per%3DSchultz%2C%20Johannes%20Heinrich&recordSchema=MARC21-xml&maximumRecords=60>
-> - Google Books feed search snippets, queried through <https://www.google.com/books/feeds/volumes?q=...>:
->   - 1932 edition, volume `9-crAQAAMAAJ` (posture snippet, "Droschkenkutscherhaltung"; dosage snippet, p. 101)
->   - 20th ed., volume `-YR_5qmPE1MC`: <https://www.google.com/books/feeds/volumes/-YR_5qmPE1MC> (formulas, Kuvalayananda passage, taking-back formula, "dreimal täglich")
->   - 2004 *Übungsheft*, volume `bpV-xMxnVMkC` (cab-driver vs. armchair posture)
->   - 1932 review in *Zeitschrift für Psychologie*, volume `hgGLBEzo4t8C` (postures, session length)
->   - 1932 review in *Psychiatrisch-neurologische Wochenschrift*: <https://www.google.com/books/feeds/volumes/S9UOO8AqD_QC>
->   - secondary books quoting formulas or dosage: Raile 2024 (`1p7uEAAAQBAJ`), Pasierbsky & Singendonk 1992 (`CwPbAAAAMAAJ`), Schuhmann & Graf-Baumann (`YXGcBgAAQBAJ`), Bitter 1948 (`oaEtAAAAMAAJ`), Egle & Heim 2024 (`1LANEQAAQBAJ`), Khan, *Meditation* (`aTtPEQAAQBAJ`)
->   - Neubauer, *Yoga und autogenes Training* (1972): <https://www.google.com/books/feeds/volumes/gtbEXwAACAAJ>
-> - Open Library: <https://openlibrary.org/works/OL7073534W.json>; English edition record <https://openlibrary.org/works/OL7073533W/editions.json>; Luthe 1965 record <https://openlibrary.org/works/OL20938562W/editions.json>; searches <https://openlibrary.org/search.json?q=autogenic+training+luthe> and <https://openlibrary.org/search.json?author=Schultz&title=autogenic>
-> - Internet Archive metadata for the 2001 PUF French translation (catalogue record only): <https://archive.org/metadata/letrainingautogn0000joha>
-> - German Wikipedia, "Johannes Heinrich Schultz" (wikitext, re-checked): <https://de.wikipedia.org/wiki/Johannes_Heinrich_Schultz>
-> - English Wikipedia, "Autogenic training" (wikitext): <https://en.wikipedia.org/wiki/Autogenic_training>
-> - Husmann 2017, article page with abstract (full text behind a personal-use click-through, not downloaded): <https://www.bjoern-husmann.de/download/file/41-husmann-b-2017-die-entwicklung-des-autogenen-trainings-im-rahmen-von-zeitgeschichte-und-beruflicher-karriere-von-prof-dr-johannes-heinrich-schultz-1902-32>
-> - Stetter & Kupper 2002, AT meta-analysis, PubMed abstract: <https://pubmed.ncbi.nlm.nih.gov/12001885/>
-> - Project file (not a primary source): `reading/boyes1973.md`, for every statement about Boyes
-
-**Where to get it:** First edition: Leipzig, Georg Thieme, 1932, XVI + 305 pp. Many later Thieme editions (11th, 1964: 413 pp.; 14th–20th, 1973–2002: 410 pp.). The 20th is 2002 (ISBN 978-3-13-401419-8 per DNB); Google Books previews a 2003 printing (ISBN 978-3-13-401420-4). Expect to buy it second-hand. **No free legitimate copy found;** in copyright in Germany until the end of 2040 (Schultz died 1970). **The practical version** is the short *Übungsheft für das autogene Training* (first 1935, 28 pp.), still in print as *Autogenes Training: das Original-Übungsheft* (TRIAS, 27th ed. 2020, 96 pp., ISBN 978-3-432-11035-6). **Translations:** French, *Le training autogène* (PUF, from 1958; 2013 ed. 479 pp.; buy from PUF or second-hand); Spanish (1954); Portuguese; Romanian (2011). **In English, get Schultz & Luthe, *Autogenic Training: A Psychophysiologic Approach in Psychotherapy*** (New York: Grune & Stratton, 1959; xii + 289 pp.; Open Library record "by Johannes H. Schultz and Wolfgang Luthe", no ebook listed). A joint English work, not a translation of the 1932 book; not to be confused with Luthe's separate *Autogenic Training: Correlationes Psychosomaticae* (1965). The six-volume *Autogenic Therapy* (Luthe & Schultz, 1969) is the full English reference. No companion audio (the 20th ed. only discusses records, p. 100).
-**Tradition / lineage:** None in the yogic sense. Weimar-era German psychiatry and psychotherapy, grown out of Oskar Vogt's hypnosis research (Vogt was Schultz's teacher). **Length / format:** a clinical monograph (1932: 305 pp.) for doctors, with formulas, practice protocols (*Protokolle*) and case reports, not a script to read aloud. No audio.
+> **Based on:** Table of contents, short preview snippets and secondary sources. Details: [Sources and method](#sources-and-method).
 
 ## In one paragraph
 This is the founding text of **autogenic training (AT)**, a method of "concentrative self-relaxation" that the Berlin psychiatrist J. H. Schultz (1884–1970) developed from observing hypnotised patients. People in hypnosis reported heaviness and warmth. Schultz reasoned that if patients learned to produce those sensations on purpose, by quietly repeating short formulas, they could switch themselves into the hypnotic resting state without a hypnotist (the key idea is *Umschaltung*, "switching over"). Written for physicians, it gives a lower stage (*Unterstufe*) of six exercises, a visual upper stage (*Oberstufe*), clinical results, side effects and theory, then places AT among "related methods", including **yoga**. **How much concerns yoga nidra: none directly.** The term does not appear in the table of contents, and I could not search the full text for it. Yoga gets one chapter (Ch. XI, pp. 257–267, about 4% of the 1932 book). The book matters for your project as the **Western parallel and ancestor** of yoga nidra's sensation stage and of the sankalpa, and as a record of how a German clinician read yoga in 1932.
@@ -124,9 +99,17 @@ Wording from Google Books snippets of the 20th edition and the 2004 *Übungsheft
   - If you credit Schultz, add one honest line on his Nazi-era record (`08` §6).
   - Don't lift the heart formula into a general-audience script.
 
-## Short quotes (optional, max 2, each under 25 words, with page if known)
+## Short quotes
 - „Der Yoga medizinisch-psychologisch betrachtet ausgangs eine ‚kosmische Hypochondrie'" ("Yoga, viewed medically and psychologically, ending in a 'cosmic hypochondria'"). Schultz 1932, table-of-contents entry for p. 265.
 - „Ich bin ganz ruhig" ("I am completely calm"). The calm-note formula, in the wording of the 20th edition and the *Übungsheft* (Google Books snippets); 1932 wording not seen.
+
+## About the book
+
+**Where to get it:** First edition: Leipzig, Georg Thieme, 1932, XVI + 305 pp. Many later Thieme editions (11th, 1964: 413 pp.; 14th–20th, 1973–2002: 410 pp.). The 20th is 2002 (ISBN 978-3-13-401419-8 per DNB); Google Books previews a 2003 printing (ISBN 978-3-13-401420-4). Expect to buy it second-hand. **No free legitimate copy found;** in copyright in Germany until the end of 2040 (Schultz died 1970). **The practical version** is the short *Übungsheft für das autogene Training* (first 1935, 28 pp.), still in print as *Autogenes Training: das Original-Übungsheft* (TRIAS, 27th ed. 2020, 96 pp., ISBN 978-3-432-11035-6). **Translations:** French, *Le training autogène* (PUF, from 1958; 2013 ed. 479 pp.; buy from PUF or second-hand); Spanish (1954); Portuguese; Romanian (2011). **In English, get Schultz & Luthe, *Autogenic Training: A Psychophysiologic Approach in Psychotherapy*** (New York: Grune & Stratton, 1959; xii + 289 pp.; Open Library record "by Johannes H. Schultz and Wolfgang Luthe", no ebook listed). A joint English work, not a translation of the 1932 book; not to be confused with Luthe's separate *Autogenic Training: Correlationes Psychosomaticae* (1965). The six-volume *Autogenic Therapy* (Luthe & Schultz, 1969) is the full English reference. No companion audio (the 20th ed. only discusses records, p. 100).
+
+**Tradition / lineage:** None in the yogic sense. Weimar-era German psychiatry and psychotherapy, grown out of Oskar Vogt's hypnosis research (Vogt was Schultz's teacher).
+
+**Length / format:** a clinical monograph (1932: 305 pp.) for doctors, with formulas, practice protocols (*Protokolle*) and case reports, not a script to read aloud. No audio.
 
 ## Confidence
 - **Certain (seen at source):**
@@ -143,6 +126,32 @@ Wording from Google Books snippets of the 20th edition and the 2004 *Übungsheft
   - The heart-formula caution (palpitations snippet, unverified).
   - The context of "Euthanasie" (1932 p. 125, under organic nervous diseases; 2002 p. 163). In 1932 medical German it could mean easing the dying; don't read it as the 1940 position without the page.
   - The pages on "westisch/ostisch" posture and "Volksstamm" (1932 p. 295; 2002 p. 390).
+
+## Sources and method
+
+> **Basis of this summary:** Table of contents, short preview snippets and secondary sources. **I did not read the book itself.** I read three things at source: the complete scanned table of contents of the **1932 first edition** (German National Library, DNB), the scanned contents of the **20th edition** (2002), and the contents of Schultz's companion **exercise booklet** (*Übungsheft*, 1935). I also read short search snippets from Google Books: the 1932 edition (no preview, snippets only), the 20th edition (2003 printing), the 2004 *Übungsheft*, two 1932 reviews of the book, and a few secondary books that quote Schultz's formulas. I could not read whole pages. Everything else comes from catalogues, a PubMed abstract, Wikipedia, the abstract of a scholarly biography and one other summary in this project (`boyes1973.md`).
+> Read for this summary:
+> - DNB scanned table of contents, 1932 first edition: <https://d-nb.info/1289689741/04>
+> - DNB record, 1932 first edition (Leipzig: Thieme; XVI, 305 pp.): <https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&query=idn%3D1289689741&recordSchema=oai_dc>
+> - DNB scanned table of contents, 20th edition (2002), re-checked for the posture, "Euthanasie", "Volksstamm" and "doctor's hands" entries: <https://d-nb.info/966320271/04>
+> - DNB record, 20th edition: <https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&query=idn%3D966320271&recordSchema=oai_dc>
+> - DNB scanned table of contents, *Übungsheft für das autogene Training* (1935): <https://d-nb.info/1289691711/04>
+> - DNB catalogue search, all editions and translations: <https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&query=tit%3D%22autogene%20Training%22%20and%20per%3DSchultz%2C%20Johannes%20Heinrich&recordSchema=MARC21-xml&maximumRecords=60>
+> - Google Books feed search snippets, queried through <https://www.google.com/books/feeds/volumes?q=...>:
+>   - 1932 edition, volume `9-crAQAAMAAJ` (posture snippet, "Droschkenkutscherhaltung"; dosage snippet, p. 101)
+>   - 20th ed., volume `-YR_5qmPE1MC`: <https://www.google.com/books/feeds/volumes/-YR_5qmPE1MC> (formulas, Kuvalayananda passage, taking-back formula, "dreimal täglich")
+>   - 2004 *Übungsheft*, volume `bpV-xMxnVMkC` (cab-driver vs. armchair posture)
+>   - 1932 review in *Zeitschrift für Psychologie*, volume `hgGLBEzo4t8C` (postures, session length)
+>   - 1932 review in *Psychiatrisch-neurologische Wochenschrift*: <https://www.google.com/books/feeds/volumes/S9UOO8AqD_QC>
+>   - secondary books quoting formulas or dosage: Raile 2024 (`1p7uEAAAQBAJ`), Pasierbsky & Singendonk 1992 (`CwPbAAAAMAAJ`), Schuhmann & Graf-Baumann (`YXGcBgAAQBAJ`), Bitter 1948 (`oaEtAAAAMAAJ`), Egle & Heim 2024 (`1LANEQAAQBAJ`), Khan, *Meditation* (`aTtPEQAAQBAJ`)
+>   - Neubauer, *Yoga und autogenes Training* (1972): <https://www.google.com/books/feeds/volumes/gtbEXwAACAAJ>
+> - Open Library: <https://openlibrary.org/works/OL7073534W.json>; English edition record <https://openlibrary.org/works/OL7073533W/editions.json>; Luthe 1965 record <https://openlibrary.org/works/OL20938562W/editions.json>; searches <https://openlibrary.org/search.json?q=autogenic+training+luthe> and <https://openlibrary.org/search.json?author=Schultz&title=autogenic>
+> - Internet Archive metadata for the 2001 PUF French translation (catalogue record only): <https://archive.org/metadata/letrainingautogn0000joha>
+> - German Wikipedia, "Johannes Heinrich Schultz" (wikitext, re-checked): <https://de.wikipedia.org/wiki/Johannes_Heinrich_Schultz>
+> - English Wikipedia, "Autogenic training" (wikitext): <https://en.wikipedia.org/wiki/Autogenic_training>
+> - Husmann 2017, article page with abstract (full text behind a personal-use click-through, not downloaded): <https://www.bjoern-husmann.de/download/file/41-husmann-b-2017-die-entwicklung-des-autogenen-trainings-im-rahmen-von-zeitgeschichte-und-beruflicher-karriere-von-prof-dr-johannes-heinrich-schultz-1902-32>
+> - Stetter & Kupper 2002, AT meta-analysis, PubMed abstract: <https://pubmed.ncbi.nlm.nih.gov/12001885/>
+> - Project file (not a primary source): `reading/boyes1973.md`, for every statement about Boyes
 
 ## Reviewer notes
 - The reviewer reported that German Wikipedia does not contain the 2002 DGPT statement. I re-checked the current wikitext: the section "Posthume Auseinandersetzung" says the DGPT members' assembly distanced itself from Schultz in 2002 over his support for the "euthanasia" killings (citing Husmann). I kept the sentence, made it more precise and named the section.

@@ -1,26 +1,6 @@
 # Fundamentals of Yoga: A Handbook of Theory, Practice, and Application — Rammurti S. Mishra (Shri Brahmananda Sarasvati) (1959)
 
-> **Basis of this summary:** Sample chapters / preview read, at snippet level only. About 70 keyword searches in Google Books' snippet view (no page images) of the **Lancer Books paperback reprint** (Google labels it "Julian Press, 1959") gave the contents pages (pp. 11–12), copyright and acknowledgement pages, and short passages from the yoganidra chapters (pp. 41–46, 63, 72, 76–85, 96–99, 101–108). Plus the catalogue and secondary sources listed below. I did **not** read the book in full; no legitimate free full text exists, and the archive.org lending scan could not be searched. An October 2026 re-check of the quotes was blocked by a captcha.
-> Read for this summary:
-> - Google Books record and snippet view of the Lancer reprint (labelled Julian Press 1959, 255 pp.), with its search-inside used for all keyword searches: <https://books.google.com/books?id=in0wAAAAYAAJ>, e.g. <https://books.google.com/books?id=in0wAAAAYAAJ&dq=yoganidra&focus=searchwithinvolume&q=yoganidra>. Google record of the 1987 edition (no preview): <https://books.google.com/books?vid=ISBN051756422X>
-> - Lamb, IAYT bibliography "Yoga-Nidrâ" (2006), Mishra entry on p. 6: <https://cdn.ymaws.com/iayt.site-ym.com/resource/resmgr/bibliographies-members/yoganidra.pdf>
-> - Internet Archive lending records and metadata: 1959 Julian Press hardback <https://archive.org/details/fundamentalsofyo0000brah> (<https://archive.org/metadata/fundamentalsofyo0000brah>); 1987 Julian Press/Crown <https://archive.org/metadata/fundamentalsofyo00brah>
-> - Open Library work and editions: <https://openlibrary.org/works/OL5268427W/editions.json>
-> - Ananda Ashram (the author's ashram), home and founder pages: <https://www.anandaashram.org/>, <https://www.anandaashram.org/founder>
-> - Paul Brunton Philosophic Foundation, "Introduction to Fundamentals of Yoga" (Brunton's introduction text): <https://www.paulbrunton.org/publications/miscellaneous-pb-writings/introduction-to-fundamentals-yoga/>
-> - Walusinski & Bogousslavsky, "Charcot, Janet, and French Models of Psychopathology", *Eur Neurol* 2020;83:333–340 (author's copy), p. 3, for Charcot's three phases: <https://www.baillement.com/recherche/Charcot_Janet_EN.pdf>
-> - Minor or failed: Wikipedia "Lancer Books" (founding date, <https://en.wikipedia.org/wiki/Lancer_Books>); Birch & Hargreaves, "Yoganidrā" (2015, no mention of Mishra); Open Library search-inside (down); archive.org search-inside (item not available); Stanford renewal database and HathiTrust (did not load); Google Books re-check in Oct 2026 (captcha); biblio.co.uk (403).
-> - Project cross-references, not new sources: `reading/satyananda1974.md`, `reading/satyananda1976.md`, `reading/boyes1973.md`, `reading/schultz1932.md`; compendium `06`, `07`, `08`.
-
-**Where to get it:** Out of print; second-hand in several editions. Internet Archive **controlled-lending** scans (free account): the 1959 Julian Press hardback (<https://archive.org/details/fundamentalsofyo0000brah>) and the 1987 Julian Press/Crown edition (<https://archive.org/details/fundamentalsofyo00brah>). Google Books shows snippets of the Lancer reprint. An unofficial archive.org upload is deliberately not opened or linked (copyright status unconfirmed). No audio.
-**Tradition / lineage:** Independent. Dr Rammurti S. Mishra (d. 1993), later Shri Brahmananda Sarasvati, was an Indian physician and surgeon (professor of medicine at Podar Medical College, Bombay, per Brunton's introduction, p. 15) who taught in the USA. He dedicates the book to his teacher "Bhagawan Bodhisatwa" (p. 4). His ashram's site says he founded the Yoga Society of New York (1958), Ananda Ashram (1964) and the Yoga Society of San Francisco (1972). It was the official text for his New York and Ohio classes (publisher's note, p. 9). I found no link to Sivananda or the Bihar School. Later transmission is unchecked: the ashram's current home and founder pages do not mention yoga nidra; the rest of the site and his students' teaching were not searched. **Length / format:**
-- 1st ed.: New York, Julian Press, 1959. 255 pp., 22 cm, drawings by Oscar Weinland (LC 59-10065).
-- **Lancer Books paperback reprint**: undated, made "by arrangement with the Julian Press" and carrying the 1959 copyright. Dating: see Confidence.
-- London: Lyrebird Press, 1972, 255 pp.
-- Anchor/Doubleday, 1974, xxviii + 210 pp.
-- Julian Press/Crown, 1987 (also catalogued as Harmony 1986 and Three Rivers 1987), xxiii + 198 pp. The Google record credits the introduction to Paul Brunton.
-
-A course in 31 chapters with exercises and first-person suggestion formulas; no scripts in the modern sense apart from one teacher-led group session (ch. 13).
+> **Based on:** Sample chapters read, at snippet level only. Details: [Sources and method](#sources-and-method).
 
 ## In one paragraph
 *Fundamentals of Yoga* is a general yoga course written by a medical doctor for American students in 1959. For yoga nidra history it matters for one reason. It is the earliest English yoga book this project has found that treats **"yoganidra" as a state you deliberately induce with a technique**, with four chapters on it (chs. 3, 9, 10, 15). That is 17 years before Satyananda's *Yoga Nidra* (1976), five years before his 1964 "I discovered yoga nidra" talk, and 14 years before Boyes (1973) (dates from the project's `satyananda1974`, `satyananda1976` and `boyes1973` summaries). Mishra's yoganidra is not the later guided body-rotation practice. It is a **sleep of the body with the mind awake, produced by "samyamah"** (fixation, suggestion and sensation; see Core ideas). He describes it in the vocabulary of hypnotism and "magnetism", and promises that it can be deepened to the point of surgical anaesthesia. **How much is about yoga nidra:** the four yoganidra chapters fill about 18 of 255 pages (about 7%). They sit inside a run on suggestion, relaxation, gazing and "magnetism" (chs. 2–15, about 30% of the book).
@@ -76,9 +56,24 @@ Pieced together from snippets. The order and wording of whole sessions are not c
   - Don't model your voice on the command style or the visitor "performance"; both clash with invitational, trauma-sensitive teaching (`07` §7.4).
   - Don't cite "Lancer Books, 1959" (see Confidence), don't call Mishra the first to use the word (*yoganidrā* is medieval), and don't imply Satyananda drew on him (no link found).
 
-## Short quotes (optional, max 2, each under 25 words, with page if known)
+## Short quotes
 - "Yoga means concentration; nidra means sleep; that is, sleep resulting from complete concentration." Mishra 1959, p. 44 (Lancer reprint pagination).
 - "In yoganidra the body is sleeping soundly and the mind is awakening steadily." Mishra 1959, p. 45.
+
+## About the book
+
+**Where to get it:** Out of print; second-hand in several editions. Internet Archive **controlled-lending** scans (free account): the 1959 Julian Press hardback (<https://archive.org/details/fundamentalsofyo0000brah>) and the 1987 Julian Press/Crown edition (<https://archive.org/details/fundamentalsofyo00brah>). Google Books shows snippets of the Lancer reprint. An unofficial archive.org upload is deliberately not opened or linked (copyright status unconfirmed). No audio.
+
+**Tradition / lineage:** Independent. Dr Rammurti S. Mishra (d. 1993), later Shri Brahmananda Sarasvati, was an Indian physician and surgeon (professor of medicine at Podar Medical College, Bombay, per Brunton's introduction, p. 15) who taught in the USA. He dedicates the book to his teacher "Bhagawan Bodhisatwa" (p. 4). His ashram's site says he founded the Yoga Society of New York (1958), Ananda Ashram (1964) and the Yoga Society of San Francisco (1972). It was the official text for his New York and Ohio classes (publisher's note, p. 9). I found no link to Sivananda or the Bihar School. Later transmission is unchecked: the ashram's current home and founder pages do not mention yoga nidra; the rest of the site and his students' teaching were not searched.
+
+**Length / format:**
+- 1st ed.: New York, Julian Press, 1959. 255 pp., 22 cm, drawings by Oscar Weinland (LC 59-10065).
+- **Lancer Books paperback reprint**: undated, made "by arrangement with the Julian Press" and carrying the 1959 copyright. Dating: see Confidence.
+- London: Lyrebird Press, 1972, 255 pp.
+- Anchor/Doubleday, 1974, xxviii + 210 pp.
+- Julian Press/Crown, 1987 (also catalogued as Harmony 1986 and Three Rivers 1987), xxiii + 198 pp. The Google record credits the introduction to Paul Brunton.
+
+A course in 31 chapters with exercises and first-person suggestion formulas; no scripts in the modern sense apart from one teacher-led group session (ch. 13).
 
 ## Confidence
 - **Certain (seen in snippets or catalogues):**
@@ -91,6 +86,20 @@ Pieced together from snippets. The order and wording of whole sessions are not c
 - **From secondary sources:** biography from the Ananda Ashram site; Charcot's three 1882 phases from Walusinski & Bogousslavsky (2020), the comparison mine; Satyananda and Boyes dates from the project's other summaries.
 - **To verify in the book** (borrow the 1959 scan on archive.org): the two quotes; pp. 44–46, 77–88 and 96–99 in full, to see whole sessions in order and any session length; whether p. 46 continues into an arm-lifting "challenge"; pp. 106–108 in full; whether any page names a source for the term; whether the hardback's pagination matches the Lancer reprint.
 - **To verify elsewhere:** search for contemporary reviews (1959–60) and later mentions by historians of modern yoga; whether Mishra's students, Ananda Ashram or the Yoga Society of New York later taught a "yoga nidra" practice; the 1987 front matter (a John White foreword is mentioned only in a search-engine summary I could not trace to a source).
+
+## Sources and method
+
+> **Basis of this summary:** Sample chapters / preview read, at snippet level only. About 70 keyword searches in Google Books' snippet view (no page images) of the **Lancer Books paperback reprint** (Google labels it "Julian Press, 1959") gave the contents pages (pp. 11–12), copyright and acknowledgement pages, and short passages from the yoganidra chapters (pp. 41–46, 63, 72, 76–85, 96–99, 101–108). Plus the catalogue and secondary sources listed below. I did **not** read the book in full; no legitimate free full text exists, and the archive.org lending scan could not be searched. An October 2026 re-check of the quotes was blocked by a captcha.
+> Read for this summary:
+> - Google Books record and snippet view of the Lancer reprint (labelled Julian Press 1959, 255 pp.), with its search-inside used for all keyword searches: <https://books.google.com/books?id=in0wAAAAYAAJ>, e.g. <https://books.google.com/books?id=in0wAAAAYAAJ&dq=yoganidra&focus=searchwithinvolume&q=yoganidra>. Google record of the 1987 edition (no preview): <https://books.google.com/books?vid=ISBN051756422X>
+> - Lamb, IAYT bibliography "Yoga-Nidrâ" (2006), Mishra entry on p. 6: <https://cdn.ymaws.com/iayt.site-ym.com/resource/resmgr/bibliographies-members/yoganidra.pdf>
+> - Internet Archive lending records and metadata: 1959 Julian Press hardback <https://archive.org/details/fundamentalsofyo0000brah> (<https://archive.org/metadata/fundamentalsofyo0000brah>); 1987 Julian Press/Crown <https://archive.org/metadata/fundamentalsofyo00brah>
+> - Open Library work and editions: <https://openlibrary.org/works/OL5268427W/editions.json>
+> - Ananda Ashram (the author's ashram), home and founder pages: <https://www.anandaashram.org/>, <https://www.anandaashram.org/founder>
+> - Paul Brunton Philosophic Foundation, "Introduction to Fundamentals of Yoga" (Brunton's introduction text): <https://www.paulbrunton.org/publications/miscellaneous-pb-writings/introduction-to-fundamentals-yoga/>
+> - Walusinski & Bogousslavsky, "Charcot, Janet, and French Models of Psychopathology", *Eur Neurol* 2020;83:333–340 (author's copy), p. 3, for Charcot's three phases: <https://www.baillement.com/recherche/Charcot_Janet_EN.pdf>
+> - Minor or failed: Wikipedia "Lancer Books" (founding date, <https://en.wikipedia.org/wiki/Lancer_Books>); Birch & Hargreaves, "Yoganidrā" (2015, no mention of Mishra); Open Library search-inside (down); archive.org search-inside (item not available); Stanford renewal database and HathiTrust (did not load); Google Books re-check in Oct 2026 (captcha); biblio.co.uk (403).
+> - Project cross-references, not new sources: `reading/satyananda1974.md`, `reading/satyananda1976.md`, `reading/boyes1973.md`, `reading/schultz1932.md`; compendium `06`, `07`, `08`.
 
 ## Reviewer notes
 - The two short quotes could not be re-checked against the book in this revision (Google Books captcha; archive.org scan not searchable). They are kept as originally read from snippets.

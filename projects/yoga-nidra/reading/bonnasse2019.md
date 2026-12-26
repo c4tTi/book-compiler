@@ -2,32 +2,7 @@
 
 *Title spellings vary: "Yoga-nidrā" (BnF), "YOGA-NIDRĀ" (cover), "Yoga-Nidrâ" (Google Books print record), "Yoga-Nidra" (publisher, Sudoc). It is the same book. The subtitle translates as "108 practices to combine in order to awaken to the infinite". It has not been translated; no translation is listed on the author's site.*
 
-> **Basis of this summary:** Secondary only. **The book itself and its table of contents were not seen.** Sources: the publisher's description, library catalogues (BnF, Sudoc), a passage of about 600 words by Bonnasse posted on a friend's blog, the programme of the training built on the book, the author's site, and one reader review.
-> Read for this summary: full list of URLs opened, and of sites that blocked access, under **Confidence** at the end.
-
-**Where to get it:**
-- **Print:** Les Deux Océans, Paris, May 2019, series "Yoga intérieur" (which Bonnasse directs). ISBN 978-2-86681-224-9, €18. **Out of stock** at the publisher; look second-hand or in libraries (BnF and Sudoc libraries hold it). Cite **542 pp.** (BnF, Sudoc); the publisher says 544.
-- **Ebook:** ISBN 978-2-86681-302-4, €10.99 (Apple Books France). The publisher links to Kindle (ASIN B07RM1K2DW), Fnac, Numilog and Mollat.
-- **Free full text:** none legitimate; no Google Books preview.
-- **Audio:** no companion audio, and no recorded yoga nidra sessions by Bonnasse found (see Tradition / lineage).
-- **Translations:** none.
-
-**Tradition / lineage:** Independent, French-language, and non-dual. It is not Bihar-affiliated. The publisher says the 108 practices come from "yoga, vedanta, tantra et bouddhisme". The author's wider work and school point to these sources:
-- **Advaita Vedānta.** His series publishes Siddharameshwar, Nisargadatta and Ganapatrao Maharaj, and he names Ramana Maharshi.
-- **Śākta / Kashmir tantra:** the *Vijñāna Bhairava Tantra* and the *Devī Gītā*.
-- **The Himalayan tradition.** His series published Swami Rama's autobiography in French in 2021.
-- **Sri Anirvan:** his *Antara Yoga* is one of the three favourite books Bonnasse names in *Esprit Yoga* 2019.
-
-**About the author** (his own site's bio; no independent check): essayist, poet and translator from English and Sanskrit; zazen from adolescence via martial arts; studied Lettres and taught poetry at the Sorbonne; then several years as trainer and director of studies at a **sophrology school**; studied with "various masters and teachers" (none named in the bio), visiting India yearly and settling there in 2015. He co-founded Rishi Yoga Shala (Rishikesh, with Karina Bharucha, 2015; also teaching April–September in the Pyrenees). The school says its yoga nidra training is validated by the Fédération Française des Écoles de Yoga. He directs the Les Deux Océans series and advises the Trédaniel group on India titles. No formal teaching credentials beyond these are stated.
-
-**Hearing his voice:** I found **no guided yoga nidra recordings** by Bonnasse on his site (pierrebonnasse.com), on Rishi Yoga Shala's *médiathèque* page, or in a YouTube search for his name with "yoga nidra" (October 2026). The *médiathèque* offers only (a) *Śrī Yoganidrā Stotram* (2020), a devotional album of Sanskrit hymns he compiled, sung by Amit Dhiman and on the usual streaming platforms, and (b) an embedded video report ("Reportage"), "La mystique du 108", hosted on another person's YouTube channel, in which he discusses the number 108 (not watched). Neither is a sample of how he guides a session.
-
-**Length / format:**
-- 542 pp. paperback, 19 cm (124 × 188 mm per the publisher); ebook 399 e-pages, so use print pagination.
-- The BnF records "ill." (illustrations); Sudoc records only a colour-illustrated cover.
-- Bibliography at pp. 521–534 (BnF), or pp. [521]–529 (Sudoc), plus a glossary.
-- 108 practices "in the form of guided meditations", plus contextual and theoretical chapters.
-- No audio.
+> **Based on:** Not read: secondary sources only. Details: [Sources and method](#sources-and-method).
 
 ## In one paragraph
 The publisher calls this "the most complete work to date" on yoga nidra; treat that as a marketing line. It is a 542-page French manual that combines a treatise with a practice library.
@@ -212,9 +187,35 @@ Compare Miller's "awareness is present anyway" position (`08` §3). It is closer
 - **Practicalities.** If you quote it, cite the 542-page print edition (BnF) and check the page numbers yourself. Borrow nothing verbatim: it is in copyright, untranslated, and any English rendering would be your own translation.
 - **Is it worth buying?** If you read French and are designing modular scripts, yes: it is the closest model of what you may be building. If not, the 2015/2017 book gives you the protocol, and this summary gives you the architecture.
 
-## Short quotes (optional, max 2, each under 25 words, with page if known)
+## Short quotes
 - « Yoga-Nidrā n'invite qu'à reconnaître ce qui est déjà là et naturellement parfait en chacun de nous. » ("Yoga nidra only invites us to recognise what is already there and naturally perfect in each of us.") — Bonnasse, passage posted by J. Le Roy, 12 June 2019, apparently from the book's opening pages; page not known.
 - « … reconnaître que la Conscience de l'endormissement ne s'endort pas » ("…to recognise that the awareness of falling asleep does not fall asleep") — same passage; page not known.
+
+## About the book
+
+**Where to get it:**
+- **Print:** Les Deux Océans, Paris, May 2019, series "Yoga intérieur" (which Bonnasse directs). ISBN 978-2-86681-224-9, €18. **Out of stock** at the publisher; look second-hand or in libraries (BnF and Sudoc libraries hold it). Cite **542 pp.** (BnF, Sudoc); the publisher says 544.
+- **Ebook:** ISBN 978-2-86681-302-4, €10.99 (Apple Books France). The publisher links to Kindle (ASIN B07RM1K2DW), Fnac, Numilog and Mollat.
+- **Free full text:** none legitimate; no Google Books preview.
+- **Audio:** no companion audio, and no recorded yoga nidra sessions by Bonnasse found (see Tradition / lineage).
+- **Translations:** none.
+
+**Tradition / lineage:** Independent, French-language, and non-dual. It is not Bihar-affiliated. The publisher says the 108 practices come from "yoga, vedanta, tantra et bouddhisme". The author's wider work and school point to these sources:
+- **Advaita Vedānta.** His series publishes Siddharameshwar, Nisargadatta and Ganapatrao Maharaj, and he names Ramana Maharshi.
+- **Śākta / Kashmir tantra:** the *Vijñāna Bhairava Tantra* and the *Devī Gītā*.
+- **The Himalayan tradition.** His series published Swami Rama's autobiography in French in 2021.
+- **Sri Anirvan:** his *Antara Yoga* is one of the three favourite books Bonnasse names in *Esprit Yoga* 2019.
+
+**About the author** (his own site's bio; no independent check): essayist, poet and translator from English and Sanskrit; zazen from adolescence via martial arts; studied Lettres and taught poetry at the Sorbonne; then several years as trainer and director of studies at a **sophrology school**; studied with "various masters and teachers" (none named in the bio), visiting India yearly and settling there in 2015. He co-founded Rishi Yoga Shala (Rishikesh, with Karina Bharucha, 2015; also teaching April–September in the Pyrenees). The school says its yoga nidra training is validated by the Fédération Française des Écoles de Yoga. He directs the Les Deux Océans series and advises the Trédaniel group on India titles. No formal teaching credentials beyond these are stated.
+
+**Hearing his voice:** I found **no guided yoga nidra recordings** by Bonnasse on his site (pierrebonnasse.com), on Rishi Yoga Shala's *médiathèque* page, or in a YouTube search for his name with "yoga nidra" (October 2026). The *médiathèque* offers only (a) *Śrī Yoganidrā Stotram* (2020), a devotional album of Sanskrit hymns he compiled, sung by Amit Dhiman and on the usual streaming platforms, and (b) an embedded video report ("Reportage"), "La mystique du 108", hosted on another person's YouTube channel, in which he discusses the number 108 (not watched). Neither is a sample of how he guides a session.
+
+**Length / format:**
+- 542 pp. paperback, 19 cm (124 × 188 mm per the publisher); ebook 399 e-pages, so use print pagination.
+- The BnF records "ill." (illustrations); Sudoc records only a colour-illustrated cover.
+- Bibliography at pp. 521–534 (BnF), or pp. [521]–529 (Sudoc), plus a glossary.
+- 108 practices "in the form of guided meditations", plus contextual and theoretical chapters.
+- No audio.
 
 ## Confidence
 - **Certain (seen directly):**
@@ -277,3 +278,8 @@ I also re-used my summary of his 2015 book (`reading/bonnasse2015fr.md`) for the
   - Bot protection (HTTP 403 / 429 / challenge pages): numilog.com, numerique.mollat.com, decitre.fr, placedeslibraires.fr, kobo.com, livre.fnac.com, play.google.com, gibert.com, lalibrairie.com, 7switch.com, amazon.fr.
   - Babelio and leslibraires.fr: errors.
   - livresbouddhistes.com, where Zuihô's review appeared: the domain is now parked, and the Wayback Machine index was blocked by the egress policy.
+
+## Sources and method
+
+> **Basis of this summary:** Secondary only. **The book itself and its table of contents were not seen.** Sources: the publisher's description, library catalogues (BnF, Sudoc), a passage of about 600 words by Bonnasse posted on a friend's blog, the programme of the training built on the book, the author's site, and one reader review.
+> Read for this summary: full list of URLs opened, and of sites that blocked access, under **Confidence** at the end.

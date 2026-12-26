@@ -1,22 +1,6 @@
 # Beyond Biofeedback — Elmer Green & Alyce Green (1977)
 
-> **Basis of this summary:** Full text read (free, legitimate source), for the relevant parts. The Elmer Green Foundation offers the whole book as a free, searchable PDF (the 1989 Knoll fifth printing, with a new preface). Page numbers below are the **printed** pages (PDF page = printed page + 22). I read the front matter and table of contents; pp. 54–55 (passive volition, Ch. 4); Ch. 7 pp. 118–128 and 136–145; Ch. 8 pp. 157–168; Ch. 11 pp. 194–218; Ch. 12 pp. 244–252; p. 227; Appendix I (pp. 337–338); the index. I searched the full text for *delta, sleep, asleep, nidra, yogic sleep, Swami, snore, savasana, Boyd*. The rest of Chs. 2–6, 9–10 and 13–16 was not read. **The famous delta-wave "yogic sleep" session is not in this book**; the Greens' own account is Elmer Green's 1974 article "Biofeedback and Yoga", read in full.
-> Read for this summary:
-> - https://www.elmergreenfoundation.org/downloads-list/ (Free Downloads page)
-> - https://greenfoundationwebsite.s3.us-east-2.amazonaws.com/Beyond-Biofeedback-Green-Green-Searchable.pdf (the book; parts listed above)
-> - https://elmergreenfoundation.org/wp-content/uploads/2018/12/Biofeedback-and-Yoga.pdf (E. Green 1974; read in full)
-> - https://www.elmergreenfoundation.org/ , /green-references/ , /elmer-green-biography/ , /alyce-m-green-biography/
-> - Eleven other foundation PDFs searched for "delta / yogic sleep / Swami Rama"; no further account of the session found.
-> - https://www.kirkusreviews.com/book-reviews/elmer-alyce-green/beyond-biofeedback/ (Kirkus, 1 July 1977)
-> - https://www.goodreads.com/book/show/613550 (ratings only, via a fetch summary)
-> - https://openlibrary.org/works/OL16056267W/editions.json and the Open Library search API (editions, ISBNs, incl. the Dell/Delta record OL6661387W)
-> - https://archive.org/metadata/beyondbiofeedbac00gree and https://archive.org/metadata/beyondbiofeedba00gree (metadata only)
-> - https://en.wikipedia.org/w/index.php?title=Swami_Rama&action=raw (how the book is cited; re-read in revision to check which claims carry which citation)
-> - https://pubmed.ncbi.nlm.nih.gov/24016819/ via Europe PMC (Parker, Bharati & Fernandez 2013, abstract only)
-> - https://hinduismtoday.com/magazine/december-1997/1997-12-evolutions/ (1997 jury judgment against Swami Rama; brief re-read directly as page text in revision)
-
-**Where to get it:** Free, legitimate PDF from the Elmer Green Foundation (links above). First edition: Delacorte Press / Seymour Lawrence, New York, 1977 (ISBN 0-440-00583-3; Open Library also lists a Delacorte ISBN 0-385-28066-1, details unchecked). Paperback: Dell/Delta, 1978 (ISBN 0-440-50549-6). Reprint: Knoll Publishing, Fort Wayne, IN (fifth printing 1989, ISBN 0-940267-14-4). I found no source on whether it is currently in print; used copies are the realistic route. The Internet Archive holds the Knoll printing for controlled lending and a Delacorte "2. printing" (print-disabled access only, per metadata). No companion audio.
-**Tradition / lineage:** Menninger Foundation biofeedback research (the Greens' Voluntary Controls Program, Topeka), autogenic training, Theosophy-tinged Western esotericism. Swami Rama (Himalayan tradition) appears as research subject and teacher of the Greens' yoga study group. **Length / format:** xxii + 369 pp.; 16 chapters, 2 appendices, bibliography, index. One short relaxation script (Appendix I); no yoga nidra script.
+> **Based on:** Full text read (free, legitimate source), for the relevant parts. Details: [Sources and method](#sources-and-method).
 
 ## In one paragraph
 The biofeedback pioneers' popular book: part lab report, part memoir, part metaphysics. They argue that visualisation can steer "involuntary" body processes, that theta "reverie" opens the unconscious, and that mind acts on matter. Swami Rama is the star subject (hand temperature split, 16 s of atrial flutter, alpha and theta on request, a turned knitting needle). For a yoga nidra writer it matters because (1) it is the book usually cited for Swami Rama's "conscious delta sleep", but the episode is not in it; (2) it documents Swami Rama teaching a numbered point-to-point body practice in Topeka in 1970, with EEG measurements; (3) its theta "reverie" research is a Western lab twin of yoga nidra's hypnagogic stage.
@@ -85,9 +69,17 @@ Style: directive formula phrases. No sankalpa as such, though Elmer's habit of i
 - `06` §6.1: "Swami Rama / Menninger [Green 1974] (1970): single subject, single session; scattered delta during apparent sleep with partial recall." The `06` table row on delta while aware should cite Green 1974 as its only source.
 - `02`: add "[@green1977] tier 2: Topeka 1970 point practice, theta research, Appendix I; cite Green 1974 for the yogic-sleep session." (`02` currently has only the generic [@swamirama] entry.)
 
-## Short quotes (optional, max 2, each under 25 words, with page if known)
+## Short quotes
 - "It is not easy to remain conscious and go all the way through the numbers in a quiet, inner-focused way." (Green & Green, p. 159)
 - "One must learn to stand back and be a witness." (Green & Green, p. 142)
+
+## About the book
+
+**Where to get it:** Free, legitimate PDF from the Elmer Green Foundation (links above). First edition: Delacorte Press / Seymour Lawrence, New York, 1977 (ISBN 0-440-00583-3; Open Library also lists a Delacorte ISBN 0-385-28066-1, details unchecked). Paperback: Dell/Delta, 1978 (ISBN 0-440-50549-6). Reprint: Knoll Publishing, Fort Wayne, IN (fifth printing 1989, ISBN 0-940267-14-4). I found no source on whether it is currently in print; used copies are the realistic route. The Internet Archive holds the Knoll printing for controlled lending and a Delacorte "2. printing" (print-disabled access only, per metadata). No companion audio.
+
+**Tradition / lineage:** Menninger Foundation biofeedback research (the Greens' Voluntary Controls Program, Topeka), autogenic training, Theosophy-tinged Western esotericism. Swami Rama (Himalayan tradition) appears as research subject and teacher of the Greens' yoga study group.
+
+**Length / format:** xxii + 369 pp.; 16 chapters, 2 appendices, bibliography, index. One short relaxation script (Appendix I); no yoga nidra script.
 
 ## Confidence
 - **Certain (read in the text):** table of contents and length; Swami Rama section and dates (pp. 208, 218, 244); passive volition (pp. 54–55); traveling through the body (pp. 159–161); Appendix I; Boyd as "our son" (p. 159). Page citations were rechecked against the printed folios after a PDF-index error was found in the earlier draft.
@@ -95,6 +87,23 @@ Style: directive formula phrases. No sankalpa as such, though Elmer's habit of i
 - **Episode details** come from Green 1974, read in full; its reprint volume's year is unchecked 🔎.
 - **Secondary only:** the 1997 verdict (Hinduism Today news brief, quoting the Associated Press; court record not opened); Goodreads; edition data (Open Library and Internet Archive metadata, including the archive.org collection lists that show which item is in controlled lending); the Kirkus wording; comparisons with Satyananda, rama1988 and schultz1932 (from other corpus summaries).
 - **To verify:** the number of points in Fig. 4 (image not viewed); whether the 1977 Delacorte pagination matches the 1989 Knoll printing; Boyd's *Swami*; "p. 13" for Alyce's earlier marriage (the full-text hit was on that printed page, which I saw only as a search snippet).
+
+## Sources and method
+
+> **Basis of this summary:** Full text read (free, legitimate source), for the relevant parts. The Elmer Green Foundation offers the whole book as a free, searchable PDF (the 1989 Knoll fifth printing, with a new preface). Page numbers below are the **printed** pages (PDF page = printed page + 22). I read the front matter and table of contents; pp. 54–55 (passive volition, Ch. 4); Ch. 7 pp. 118–128 and 136–145; Ch. 8 pp. 157–168; Ch. 11 pp. 194–218; Ch. 12 pp. 244–252; p. 227; Appendix I (pp. 337–338); the index. I searched the full text for *delta, sleep, asleep, nidra, yogic sleep, Swami, snore, savasana, Boyd*. The rest of Chs. 2–6, 9–10 and 13–16 was not read. **The famous delta-wave "yogic sleep" session is not in this book**; the Greens' own account is Elmer Green's 1974 article "Biofeedback and Yoga", read in full.
+> Read for this summary:
+> - https://www.elmergreenfoundation.org/downloads-list/ (Free Downloads page)
+> - https://greenfoundationwebsite.s3.us-east-2.amazonaws.com/Beyond-Biofeedback-Green-Green-Searchable.pdf (the book; parts listed above)
+> - https://elmergreenfoundation.org/wp-content/uploads/2018/12/Biofeedback-and-Yoga.pdf (E. Green 1974; read in full)
+> - https://www.elmergreenfoundation.org/ , /green-references/ , /elmer-green-biography/ , /alyce-m-green-biography/
+> - Eleven other foundation PDFs searched for "delta / yogic sleep / Swami Rama"; no further account of the session found.
+> - https://www.kirkusreviews.com/book-reviews/elmer-alyce-green/beyond-biofeedback/ (Kirkus, 1 July 1977)
+> - https://www.goodreads.com/book/show/613550 (ratings only, via a fetch summary)
+> - https://openlibrary.org/works/OL16056267W/editions.json and the Open Library search API (editions, ISBNs, incl. the Dell/Delta record OL6661387W)
+> - https://archive.org/metadata/beyondbiofeedbac00gree and https://archive.org/metadata/beyondbiofeedba00gree (metadata only)
+> - https://en.wikipedia.org/w/index.php?title=Swami_Rama&action=raw (how the book is cited; re-read in revision to check which claims carry which citation)
+> - https://pubmed.ncbi.nlm.nih.gov/24016819/ via Europe PMC (Parker, Bharati & Fernandez 2013, abstract only)
+> - https://hinduismtoday.com/magazine/december-1997/1997-12-evolutions/ (1997 jury judgment against Swami Rama; brief re-read directly as page text in revision)
 
 ## Reviewer notes
 - Length: about 2,600 words (wc, including the source list), above the suggested 1,500–1,800. The yogic-sleep detail moved to `.work/green1977-yogic-sleep-notes.md` and the foundation-PDF list was collapsed, but the reviewers' other requests (comparisons, compendium wording, example phrasing, misconduct context, edition data) added text; further cuts would drop requested material.

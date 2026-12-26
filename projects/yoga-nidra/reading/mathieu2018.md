@@ -1,23 +1,6 @@
 # Dormir pour s'éveiller : le yoga nidra traditionnel — Mathieu (2018)
 
-> **Basis of this summary:** Secondary only: the publisher's and a bookseller's back-cover text and notes, BnF catalogue and authority records, the author's school website, product data and flyers, and the prefacer's school pages. **I did not read the book**; no preview, sample, table of contents or independent review was found.
-> Read for this summary: full list under "Sources consulted" at the end of this file.
-
-**Where to get it:** Almora, Paris. Published 20 September 2018 (Almora, Librest, Google Books). A YouTube video, "Présentation de Mathieu (YOGA)" on the channel *apresdissipation*, was earlier noted as giving April 2018, but its channel feed now returns 404 and I could not re-check that date. Paperback with CD, ISBN 978-2-35118-378-6 (ISBN-10 2-35118-378-9), €19.90, listed as available in 2026. No ebook (Google Books: "Aucun e-book disponible"). No free legitimate copy found.
-- **Editions:** the only edition I found is Almora 2018. I found no reprint, ebook or translation in the catalogues and bookseller pages I checked.
-- **Audio in the book:** one MP3 CD, 1 h 30 min (BnF), with two sessions, "Obstacles" and "Essentiel". An MP3 CD plays in a computer drive or an MP3-compatible CD player, not in every ordinary audio CD player. I found no download version of the two CD sessions themselves.
-- **Library access:** the BnF holds a copy (catalogue record cb45614662k). For a loan copy, check the CCFr union catalogue or your local médiathèque (I did not check these).
-- **More audio:** the author sells six further sessions as audio downloads on his site at €10 each (five delivered as .mp3, "Sourire" as .wav, according to the site's product data), presented as complements to the CD. They are "Arbre", "Champagne", "Couleurs", "Goutte d'eau", "So Ham" and "Sourire", about 37–41 min each where a length is given ("Arbre" has none), most marked "new version 2019".
-
-**Tradition / lineage:** An independent French teacher who claims an Indian "traditional" yoga nidra. The teacher or lineage behind that claim is **not named** in any source I saw.
-- **Author:** publishes under his first name only. BnF records him as "Mathieu (1949– )". Neither his authority record nor any other source I saw gives a surname, so the brief's request to find his full name **could not be met**.
-- **Background:** studied ethnology in the Indian field (bookseller bio on Librest; his flyers). The bookseller bio on Librest says he has travelled in India "ponctuellement depuis 1972" and discovered traditional yoga nidra and *kurma yoga* ("yoga of the tortoise") there. His own flyers (Paris, Rennes, Lalleu) say he is particularly interested in the **Vaishnava** community and was "initiated" into traditional yoga nidra and kurma yoga. Two other flyers (Gard 2026, St-Jacut 2027) use 1972 differently: they say he has taught yoga and yoga nidra "depuis 1972".
-- **Institutions:** he founded or co-founded the **Maison du Yoga** in Paris (1983 per Almora, 1984 per his own flyers). He edited the magazine **Infos Yoga** (2001–2022 per his flyers; BnF has him as editor-in-chief in 2005). He says he has trained more than 300 yoga nidra teachers in short courses.
-- **Prefacer: Khristophe Lanier.** He has trained since 1995 with **Christian Tikhomiroff**, "disciple of Icchanat, whose transmission belongs to the Shaiva lineage of the **Natha** of Varanasi". Tikhomiroff has authorized him to teach Hatha, Natha yoga, yoga nidra and pranayama. Lanier is also a long-time student of Tibetan Buddhism (Lama Denys Rinpoché) and has written for Infos Yoga since 1998 (Yoga Horizon, Lyon).
-- **Postfacer: Ingrid Guérin,** a yoga teacher (BnF).
-- **So the "Natha" link documented here is the prefacer's, not the author's.** The project's lineage label "Natha-influenced" (`.work/selected.json`, entry `mathieu2018`, line 488; `.work/candidates.json` line 1874) is unconfirmed for Mathieu himself.
-
-**Length / format:** 134 pp. (BnF and bookseller; Google Books says 136). 20 cm, about 16 × 20 cm, 224 g. Paperback plus MP3 CD of about 90 min. BnF subject headings: *Yoga nidra; Gestion du stress; Relaxation*; Dewey 613.79. I could not see whether the book prints full scripts.
+> **Based on:** Not read: publisher and bookseller texts, catalogue records and the author's school website. Details: [Sources and method](#sources-and-method).
 
 ## In one paragraph
 A short French book-plus-CD that teaches yoga nidra as its author learned it in India and has taught it for decades. Lying on the floor, you let the body fall asleep while the mind stays conscious. Guided by Mathieu's voice, awareness travels through the body from the right thumb to the crown of the head. You then pass through the in-between states of waking, dream and sleep, and the session is lit by colours and landscapes. The publisher calls it "the reference book" on a "millennial science of India". Its promise goes beyond deep relaxation: to know yourself better and to manage your emotions. In his own flyers the author defines the practice as an inward turning that puts to sleep "everything that is not us": a sleep yoga that is, paradoxically, a technique of awakening that "opens the door to turiya". The book seems aimed at the general public and at yoga teachers. It is also, in effect, the manual of a French teacher-training line: the author's site lists hundreds of teachers certified in "his" yoga nidra.
@@ -122,9 +105,27 @@ This is a very different meaning of "traditional" from a guided supine script wi
   - **Any health or emotion-regulation claims.** Check them against `06` (§6.3 claims table; the author's note at about line 174 gives the honest summary: "better than nothing, about as good as other relaxation").
   - **Use it as a lineage or voice comparison, not as a source on stages.** For stage-by-stage detail rely on Satyananda [@satyananda1976], Bonnasse [@bonnasse2015fr] or Boyes [@boyes1973] until you have read this book.
 
-## Short quotes (optional, max 2, each under 25 words, with page if known)
+## Short quotes
 - "Allongé sur le sol, le corps s'endort mais l'esprit reste conscient." (Back-cover text, as reproduced on the Almora and Librest pages; page not applicable.)
 - "Le yoga nidra traditionnel est une pratique d'intériorisation qui consiste à endormir tout ce qui n'est pas nous." (Mathieu, École de Yoga Mathieu workshop flyer, Paris 2026–27; not from the book.)
+
+## About the book
+
+**Where to get it:** Almora, Paris. Published 20 September 2018 (Almora, Librest, Google Books). A YouTube video, "Présentation de Mathieu (YOGA)" on the channel *apresdissipation*, was earlier noted as giving April 2018, but its channel feed now returns 404 and I could not re-check that date. Paperback with CD, ISBN 978-2-35118-378-6 (ISBN-10 2-35118-378-9), €19.90, listed as available in 2026. No ebook (Google Books: "Aucun e-book disponible"). No free legitimate copy found.
+- **Editions:** the only edition I found is Almora 2018. I found no reprint, ebook or translation in the catalogues and bookseller pages I checked.
+- **Audio in the book:** one MP3 CD, 1 h 30 min (BnF), with two sessions, "Obstacles" and "Essentiel". An MP3 CD plays in a computer drive or an MP3-compatible CD player, not in every ordinary audio CD player. I found no download version of the two CD sessions themselves.
+- **Library access:** the BnF holds a copy (catalogue record cb45614662k). For a loan copy, check the CCFr union catalogue or your local médiathèque (I did not check these).
+- **More audio:** the author sells six further sessions as audio downloads on his site at €10 each (five delivered as .mp3, "Sourire" as .wav, according to the site's product data), presented as complements to the CD. They are "Arbre", "Champagne", "Couleurs", "Goutte d'eau", "So Ham" and "Sourire", about 37–41 min each where a length is given ("Arbre" has none), most marked "new version 2019".
+
+**Tradition / lineage:** An independent French teacher who claims an Indian "traditional" yoga nidra. The teacher or lineage behind that claim is **not named** in any source I saw.
+- **Author:** publishes under his first name only. BnF records him as "Mathieu (1949– )". Neither his authority record nor any other source I saw gives a surname, so the brief's request to find his full name **could not be met**.
+- **Background:** studied ethnology in the Indian field (bookseller bio on Librest; his flyers). The bookseller bio on Librest says he has travelled in India "ponctuellement depuis 1972" and discovered traditional yoga nidra and *kurma yoga* ("yoga of the tortoise") there. His own flyers (Paris, Rennes, Lalleu) say he is particularly interested in the **Vaishnava** community and was "initiated" into traditional yoga nidra and kurma yoga. Two other flyers (Gard 2026, St-Jacut 2027) use 1972 differently: they say he has taught yoga and yoga nidra "depuis 1972".
+- **Institutions:** he founded or co-founded the **Maison du Yoga** in Paris (1983 per Almora, 1984 per his own flyers). He edited the magazine **Infos Yoga** (2001–2022 per his flyers; BnF has him as editor-in-chief in 2005). He says he has trained more than 300 yoga nidra teachers in short courses.
+- **Prefacer: Khristophe Lanier.** He has trained since 1995 with **Christian Tikhomiroff**, "disciple of Icchanat, whose transmission belongs to the Shaiva lineage of the **Natha** of Varanasi". Tikhomiroff has authorized him to teach Hatha, Natha yoga, yoga nidra and pranayama. Lanier is also a long-time student of Tibetan Buddhism (Lama Denys Rinpoché) and has written for Infos Yoga since 1998 (Yoga Horizon, Lyon).
+- **Postfacer: Ingrid Guérin,** a yoga teacher (BnF).
+- **So the "Natha" link documented here is the prefacer's, not the author's.** The project's lineage label "Natha-influenced" (`.work/selected.json`, entry `mathieu2018`, line 488; `.work/candidates.json` line 1874) is unconfirmed for Mathieu himself.
+
+**Length / format:** 134 pp. (BnF and bookseller; Google Books says 136). 20 cm, about 16 × 20 cm, 224 g. Paperback plus MP3 CD of about 90 min. BnF subject headings: *Yoga nidra; Gestion du stress; Relaxation*; Dewey 613.79. I could not see whether the book prints full scripts.
 
 ## Confidence
 - **Certain (catalogue and publisher data):**
@@ -154,6 +155,11 @@ This is a very different meaning of "traditional" from a guided supine script wi
   - whether it prints the CD scripts.
 - **Basis after revision:** still secondary only. The back-cover quote, the 1972 attributions, the .wav/.mp3 formats and the publication date were re-checked against the opened pages on 2026-10-03; the April 2018 date could not be.
 - **Author's full name:** not found. BnF knows him only as "Mathieu (1949– )". Do not confuse him with Mathieu Boldron, author of *Le yogi moderne* (2025), a different BnF record.
+
+## Sources and method
+
+> **Basis of this summary:** Secondary only: the publisher's and a bookseller's back-cover text and notes, BnF catalogue and authority records, the author's school website, product data and flyers, and the prefacer's school pages. **I did not read the book**; no preview, sample, table of contents or independent review was found.
+> Read for this summary: full list under "Sources consulted" at the end of this file.
 
 ## Sources consulted
 - https://www.almora.fr/product/show/9782351183786/dormir-pour-seveiller-le-yoga-nidra-traditionnel (publisher page: description, author note, format, date, price)

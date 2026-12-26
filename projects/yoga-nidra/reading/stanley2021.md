@@ -1,27 +1,6 @@
 # Radiant Rest: Yoga Nidra for Deep Relaxation and Awakened Clarity — Tracee Stanley (2021)
 
-> **Basis of this summary:** Sample chapters / preview read. I read the publisher's own "Look Inside" sample (front matter, the full table of contents on pp. vii–viii, and the whole Introduction, pp. 1–11), two chapter-4 excerpts licensed to magazines, and Google Books "search inside" snippets (about 135 searches; short passages from roughly 170 pages between p. 1 and p. 216, including the stage list on pp. 45–48 and the openings, timings and rituals of all six practices). I did not read the practice scripts end to end and could not open the publisher's audio page. A later revision pass applied page-level corrections from a reviewer's own search-inside checks (marked "per reviewer check" where they go beyond what the first pass saw) and added three outside checks (Open Library records, the Costa et al. 2018 abstract on PubMed, a 1997 *Hinduism Today* news item). Google Books was rate-limiting during the revision, so no new snippet searches could be run.
-> Read for this summary (grouped; the full list of URLs is in "Full source list" at the end):
-> - **Publisher sample and records:** Penguin Random House "Look Inside" (https://insight.randomhouse.com/widget/v4/?isbn=9781611808551), PRH book page, Penguin Australia, Boulder Book Store, Bookshare, Open Library, National Diet Library (Japan).
-> - **Google Books search inside:** https://books.google.com/books?vid=ISBN9781611808551 (volume id BOUbEAAAQBAJ).
-> - **Licensed excerpts, author articles and interviews:** *Yoga Journal* and Wanderlust excerpts (as reproduced on traceestanley.com), *Spirituality & Health*, Live the Process Q&A, *The Sleepful*, podcast show notes, Esalen workshop page.
-> - **Reception and outside checks:** Goodreads, Audible, Barnes & Noble; PubMed record of Costa, Yetter & DeSomer 2018; *Hinduism Today*, December 1997.
-
-**Where to get it:** Shambhala Publications, Boulder (distributed by Penguin Random House). Trade paperback ISBN 978-1-61180-855-1, US$21.95; ebook ISBN 978-0-8348-4345-5. US on-sale date 9 March 2021 (Penguin Australia lists 18 May 2021 for its market). LCCN 2020033041. No legitimate free full text exists.
-- **Companion audio:** the six deep-relaxation practices are free to stream or download at the address printed in the book (www.Shambhala.com/RadiantRestPractices, Introduction p. 8). A search-engine summary says they are hosted on SoundCloud; I could not open the page to check.
-- **Audiobook:** read by the author (Shambhala/Audible). The Audible page's blurb mentions guided audio meditations, but one reviewer there says the practices are read as instructions rather than as fully guided sessions, and the page shows no chapter list. Whether the audiobook itself contains the six guided practices is **unknown**; check the Audible chapter list before buying it for that purpose.
-- **Library:** available to print-disabled readers through Bookshare (record 5928331). I did not check Libby/OverDrive; look there for ebook or audio lending.
-- **Sequel:** *The Luminous Self* (Shambhala, 2023) widens the ritual material into dreaming and daily practice; see `02` [@stanley2023].
-
-Translations: Spanish, *Dormir consciente: Nidra yoga para la relajación profunda y el despertar de la lucidez* (Gaia Ediciones, 6 April 2022, 256 pp., ISBN 978-84-8445-975-0, tr. Inmaculada Morales Lorenzo; per Open Library). Japanese, 『ヨガニドラ：深いリラックスと真の自分へ導くきらめきの休息』 (サウザンブックス社 / Thousands Books, May 2024, 221 pp., ISBN 978-4-909125-50-7, ¥2,600, tr. 中澤甘菜, read *Nakazawa Kanna*; per the National Diet Library).
-
-**Tradition / lineage:** Himalayan tradition and Sri Vidya tantra.
-- *Direct teacher named in what I saw:* Rod Stryker (ParaYoga), whom she calls one of her main teachers for more than ten years (p. 19).
-- *Lineage sources (whether she studied with them in person is not stated in what I saw):* Swami Rama (died 1996) and his teacher "Mataji" (pp. 20–21); Swami Veda Bharati (p. 18; cited via a personal communication from Dean Radin, p. 27); Pandit Rajmani Tigunait (source of the mantra-placement teaching in Practice Three).
-- *Sri Vidya:* initiated in 2001 according to the author bio on the Boulder Book Store listing; the book's own About the Author (p. 216, per reviewer check) ties 2001 to her introduction to yoga nidra. Who initiated her is not stated in what I saw.
-- *Other credits:* the yoga nidra "nest" comes from Uma Dinsmore-Tuli (p. 86). A podcast description reproduced on her own site (SoulFull Veda, December 2021) calls her a "post-lineage teacher".
-
-**Length / format:** 224 pp. (viii + 216), 6 × 8 in. (Open Library's English record gives 160 pp.; the publisher's 224 pp. matches the book's own pagination.) Illustrated (Maggie Eileen; nest set-up drawings pp. 88–90 by Chanti Tacoronte-Perez; stick-figure poses by Adam Grossi). Six full printed scripts, each with a free audio version, plus many short printed practices with no audio (the book's microsite advertises "over 25 practices"). Each practice chapter, the Introduction and several other chapters include self-inquiry prompts (per the publisher, each practice ends with them). Appendix, glossary, notes, bibliography and resources.
+> **Based on:** Sample chapters read. Details: [Sources and method](#sources-and-method).
 
 ## In one paragraph
 *Radiant Rest* is a practice handbook and a spiritual manifesto for rest. Stanley is a former Hollywood film producer who has taught yoga nidra since the early 2000s. She presents yoga nidra in three ways at once: as a technique, a state of consciousness and a goddess (Introduction, p. 3; see the quotes below). The techniques only prepare you for the state, which comes through grace. The book is written for beginners, for busy "householders" and for teachers (who are told to practise one script consistently for 40 days before teaching it). It moves from history and the subtle-body map (Part One), through the obstacles to rest (trauma, race-based stress, ancestral exhaustion, feeling undeserving) and how to set up a nest and an altar (Part Two), to six practices ordered from gross to subtle (Part Three). The practices follow the five kośas from physical to bliss (per the publisher), and several are tied to an element; Practice Six goes beyond the elements (elements printed for Practices 1–2 only in what I saw; kośas for 3–5 inferred from chapter themes). Each is surrounded by rituals for falling asleep and waking. The promise is deep rest as a birthright, and beyond that, waking up to one's own radiance.
@@ -205,9 +184,27 @@ Techniques by practice (from snippets):
   - **Ready-made sankalpas:** her printed ones are lovely, but decide your own stance. If you take the "discovered sankalpa" line, note that this book mostly *supplies* sankalpas and makes them optional (see Confidence).
   - **Six long practices:** if your readers are beginners, consider shorter core scripts. Her shortest main script is already 15–20 minutes.
 
-## Short quotes (optional, max 2, each under 25 words, with page if known)
+## Short quotes
 - "Yoga nidra can be understood as a technique, a state of consciousness, and a Goddess." (Introduction, p. 3)
 - "Though sankalpa or affirmations are often suggested, they are not always used or necessary." (ch. 2, p. 46; Google Books snippet)
+
+## About the book
+
+**Where to get it:** Shambhala Publications, Boulder (distributed by Penguin Random House). Trade paperback ISBN 978-1-61180-855-1, US$21.95; ebook ISBN 978-0-8348-4345-5. US on-sale date 9 March 2021 (Penguin Australia lists 18 May 2021 for its market). LCCN 2020033041. No legitimate free full text exists.
+- **Companion audio:** the six deep-relaxation practices are free to stream or download at the address printed in the book (www.Shambhala.com/RadiantRestPractices, Introduction p. 8). A search-engine summary says they are hosted on SoundCloud; I could not open the page to check.
+- **Audiobook:** read by the author (Shambhala/Audible). The Audible page's blurb mentions guided audio meditations, but one reviewer there says the practices are read as instructions rather than as fully guided sessions, and the page shows no chapter list. Whether the audiobook itself contains the six guided practices is **unknown**; check the Audible chapter list before buying it for that purpose.
+- **Library:** available to print-disabled readers through Bookshare (record 5928331). I did not check Libby/OverDrive; look there for ebook or audio lending.
+- **Sequel:** *The Luminous Self* (Shambhala, 2023) widens the ritual material into dreaming and daily practice; see `02` [@stanley2023].
+
+Translations: Spanish, *Dormir consciente: Nidra yoga para la relajación profunda y el despertar de la lucidez* (Gaia Ediciones, 6 April 2022, 256 pp., ISBN 978-84-8445-975-0, tr. Inmaculada Morales Lorenzo; per Open Library). Japanese, 『ヨガニドラ：深いリラックスと真の自分へ導くきらめきの休息』 (サウザンブックス社 / Thousands Books, May 2024, 221 pp., ISBN 978-4-909125-50-7, ¥2,600, tr. 中澤甘菜, read *Nakazawa Kanna*; per the National Diet Library).
+
+**Tradition / lineage:** Himalayan tradition and Sri Vidya tantra.
+- *Direct teacher named in what I saw:* Rod Stryker (ParaYoga), whom she calls one of her main teachers for more than ten years (p. 19).
+- *Lineage sources (whether she studied with them in person is not stated in what I saw):* Swami Rama (died 1996) and his teacher "Mataji" (pp. 20–21); Swami Veda Bharati (p. 18; cited via a personal communication from Dean Radin, p. 27); Pandit Rajmani Tigunait (source of the mantra-placement teaching in Practice Three).
+- *Sri Vidya:* initiated in 2001 according to the author bio on the Boulder Book Store listing; the book's own About the Author (p. 216, per reviewer check) ties 2001 to her introduction to yoga nidra. Who initiated her is not stated in what I saw.
+- *Other credits:* the yoga nidra "nest" comes from Uma Dinsmore-Tuli (p. 86). A podcast description reproduced on her own site (SoulFull Veda, December 2021) calls her a "post-lineage teacher".
+
+**Length / format:** 224 pp. (viii + 216), 6 × 8 in. (Open Library's English record gives 160 pp.; the publisher's 224 pp. matches the book's own pagination.) Illustrated (Maggie Eileen; nest set-up drawings pp. 88–90 by Chanti Tacoronte-Perez; stick-figure poses by Adam Grossi). Six full printed scripts, each with a free audio version, plus many short printed practices with no audio (the book's microsite advertises "over 25 practices"). Each practice chapter, the Introduction and several other chapters include self-inquiry prompts (per the publisher, each practice ends with them). Appendix, glossary, notes, bibliography and resources.
 
 ## Confidence
 - **Certain (seen on the page):**
@@ -241,6 +238,15 @@ Techniques by practice (from snippets):
   - `08` §6 lists only the Satyananda lineage and Amrit Desai. It should add the Himalayan Institute / Swami Rama case (1997 jury award, *Hinduism Today* Dec 1997); Stanley p. 20 and Dinsmore-Tuli & Tuli p. 47 (abuse in all four main schools, see `dinsmoretuli2020.md`) both address it.
   - File Costa, Yetter & DeSomer 2018 in `06` or the bibliography if the epigenetics point is used.
   - `08` §1: Stanley belongs in the "Partly" position.
+
+## Sources and method
+
+> **Basis of this summary:** Sample chapters / preview read. I read the publisher's own "Look Inside" sample (front matter, the full table of contents on pp. vii–viii, and the whole Introduction, pp. 1–11), two chapter-4 excerpts licensed to magazines, and Google Books "search inside" snippets (about 135 searches; short passages from roughly 170 pages between p. 1 and p. 216, including the stage list on pp. 45–48 and the openings, timings and rituals of all six practices). I did not read the practice scripts end to end and could not open the publisher's audio page. A later revision pass applied page-level corrections from a reviewer's own search-inside checks (marked "per reviewer check" where they go beyond what the first pass saw) and added three outside checks (Open Library records, the Costa et al. 2018 abstract on PubMed, a 1997 *Hinduism Today* news item). Google Books was rate-limiting during the revision, so no new snippet searches could be run.
+> Read for this summary (grouped; the full list of URLs is in "Full source list" at the end):
+> - **Publisher sample and records:** Penguin Random House "Look Inside" (https://insight.randomhouse.com/widget/v4/?isbn=9781611808551), PRH book page, Penguin Australia, Boulder Book Store, Bookshare, Open Library, National Diet Library (Japan).
+> - **Google Books search inside:** https://books.google.com/books?vid=ISBN9781611808551 (volume id BOUbEAAAQBAJ).
+> - **Licensed excerpts, author articles and interviews:** *Yoga Journal* and Wanderlust excerpts (as reproduced on traceestanley.com), *Spirituality & Health*, Live the Process Q&A, *The Sleepful*, podcast show notes, Esalen workshop page.
+> - **Reception and outside checks:** Goodreads, Audible, Barnes & Noble; PubMed record of Costa, Yetter & DeSomer 2018; *Hinduism Today*, December 1997.
 
 ## Full source list
 - Publisher "Look Inside" (Penguin Random House Insight), sample pages: https://insight.randomhouse.com/widget/v4/?isbn=9781611808551 (page list: https://insight.randomhouse.com/booksample.do?pContentType=String&pISBN=9781611808551)

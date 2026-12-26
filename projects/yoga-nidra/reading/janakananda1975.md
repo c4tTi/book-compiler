@@ -1,19 +1,6 @@
 # Yoga, Tantra and Meditation in Daily Life — Swami Janakananda Saraswati (1975)
 
-> **Basis of this summary:** Table of contents + publisher description + reviews (book itself not read). The only contents I saw are two tables of contents, both from German editions (1991 and 2016), as scanned by the German National Library (DNB). **I did not see a single line of the yoga nidra section.** This file is now a short **placement and bibliography note**. Everything about Janakananda's actual yoga nidra method is in **janakananda1997** (*Experience Yoga Nidra*) and **janakananda2021** (*A Deeper Yoga and Yoga Nidra*). Use those, not this file, for the method.
-> Read for this summary:
-> - Publisher (Bindu) book page: https://www.yogameditation.com/bindu-publishers/yoga-tantra-and-meditation-in-daily-life/ and shop page https://yogameditationshop.com/collections/books/products/yoga-tantra-and-meditation-in-daily-life
-> - DNB table-of-contents scans: 2016 ed. https://d-nb.info/1116357518/04 · 1991 ed. https://d-nb.info/944250807/04 ; catalogue records via https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&query=per%3DJanakananda&recordSchema=MARC21-xml
-> - LIBRIS, 1975 first edition: https://libris.kb.se/btmh487n0ml5l1l (plus later Swedish and English records via https://libris.kb.se/find.jsonld?q=janakananda%20tantra)
-> - Open Library edition data (e.g. https://openlibrary.org/books/OL1713670M , Weiser 1992) and the Library of Congress description https://catdir.loc.gov/catdir/enhancements/fy1011/92015860-d.html
-> - Internet Archive catalogue metadata (catalogue reference only; book not borrowed): https://archive.org/metadata/yogatantramedita0000jana
-> - Goodreads: https://www.goodreads.com/book/show/914059.Yoga_Tantra_and_Meditation_in_Daily_Life
-> - Tried, no access: Amazon look-inside, Google Books (no preview; on this revision the Google Books API returned a quota error), Internet Archive borrowing (needs a login this setup does not have).
-> - Earlier drafts also drew on the school's web articles ("Relaxed Confrontation", "Relaxation in Yoga – Yoga Nidra", "Tantra and Yoga Nidra"). Those articles are not this book. They have been removed from this summary and are covered in janakananda1997 and janakananda2021.
-
-**Where to get it:** Bindu Publishers (Scandinavian Yoga and Meditation School, Sweden): 3rd extended and revised edition, 2015, ISBN 978-91-977894-5-5, 128 pp., more than 200 photos and illustrations (publisher page); US edition 2016, ISBN 978-0-9973378-0-8; an English e-book is also sold in the school shop. Libraries: WorldCat lists the Weiser 1992 edition as OCLC 25833499. Internet Archive's catalogue lists a 1992 Weiser scan in its access-restricted lending collection; this is only a catalogue reference (borrowing needs an account, and IA's lending of in-copyright scans lost in *Hachette v. Internet Archive*). No legitimate free full text exists.
-**Edition history:** Swedish first edition (Bonnier, Stockholm, 1975, 112 pp.), translated from a Danish manuscript (LIBRIS). English: Ballantine 1976 (tr. Sheila La Farge), Rider 1978, Rider and Weiser 1992 (new translation from the Swedish, 128 pp.), then the Bindu editions. German: 1991 and 2016 (the 2016 one translated from the Swedish per DNB).
-**Tradition / lineage:** Satyananda (Bihar) lineage, Scandinavian branch (see janakananda2021 for the biography).  **Length / format:** 128-page illustrated general yoga manual. Yoga nidra is one short section in the pratyahara chapter. No audio. Unknown whether a script is printed.
+> **Based on:** Not read: table of contents, publisher description and reviews. Details: [Sources and method](#sources-and-method).
 
 ## In one paragraph
 The Scandinavian school's general beginners' manual of yoga, presented from a tantric angle as practical tools to add to an ordinary life (publisher and Weiser blurbs). It is not a yoga nidra book. Its only value for your project is **where it puts yoga nidra** in a general curriculum, plus its date. For his method, go to janakananda1997 and janakananda2021.
@@ -45,13 +32,35 @@ Table of contents seen for the German editions only. Headings are my translation
 - **Take:** only the placement model (pratyahara, then Inner Silence, after body and breath; it matches satyananda1974) and the corrected date (Swedish 1975, English 1976), naming the edition you cite. Everything else from Janakananda (short and long practices, *nyāsa*, sankalpa, "relaxed confrontation" from the school's articles) belongs to janakananda1997 and janakananda2021, not this book.
 - **Skip or treat critically:** don't use this book as a source for the method; don't repeat the claim that it is "the first Western book with a complete yoga nidra chapter" (unsupported, see above).
 
-## Short quotes (optional, max 2, each under 25 words, with page if known)
+## Short quotes
 None. The book was not read.
+
+## About the book
+
+**Where to get it:** Bindu Publishers (Scandinavian Yoga and Meditation School, Sweden): 3rd extended and revised edition, 2015, ISBN 978-91-977894-5-5, 128 pp., more than 200 photos and illustrations (publisher page); US edition 2016, ISBN 978-0-9973378-0-8; an English e-book is also sold in the school shop. Libraries: WorldCat lists the Weiser 1992 edition as OCLC 25833499. Internet Archive's catalogue lists a 1992 Weiser scan in its access-restricted lending collection; this is only a catalogue reference (borrowing needs an account, and IA's lending of in-copyright scans lost in *Hachette v. Internet Archive*). No legitimate free full text exists.
+**Edition history:** Swedish first edition (Bonnier, Stockholm, 1975, 112 pp.), translated from a Danish manuscript (LIBRIS). English: Ballantine 1976 (tr. Sheila La Farge), Rider 1978, Rider and Weiser 1992 (new translation from the Swedish, 128 pp.), then the Bindu editions. German: 1991 and 2016 (the 2016 one translated from the Swedish per DNB).
+
+**Tradition / lineage:** Satyananda (Bihar) lineage, Scandinavian branch (see janakananda2021 for the biography).
+
+**Length / format:** 128-page illustrated general yoga manual. Yoga nidra is one short section in the pratyahara chapter. No audio. Unknown whether a script is printed.
 
 ## Confidence
 - **Certain:** the German 1991 and 2016 tables of contents; the edition and catalogue details (LIBRIS, DNB, Open Library, LoC, IA metadata, publisher).
 - **Inferred:** the section's length (from heading start pages only); that the English editions place it the same way.
 - **Not known:** anything the section instructs; whether the 1975 and 1976 editions include yoga nidra; the English section titles; whether the book makes health or sleep claims.
+
+## Sources and method
+
+> **Basis of this summary:** Table of contents + publisher description + reviews (book itself not read). The only contents I saw are two tables of contents, both from German editions (1991 and 2016), as scanned by the German National Library (DNB). **I did not see a single line of the yoga nidra section.** This file is now a short **placement and bibliography note**. Everything about Janakananda's actual yoga nidra method is in **janakananda1997** (*Experience Yoga Nidra*) and **janakananda2021** (*A Deeper Yoga and Yoga Nidra*). Use those, not this file, for the method.
+> Read for this summary:
+> - Publisher (Bindu) book page: https://www.yogameditation.com/bindu-publishers/yoga-tantra-and-meditation-in-daily-life/ and shop page https://yogameditationshop.com/collections/books/products/yoga-tantra-and-meditation-in-daily-life
+> - DNB table-of-contents scans: 2016 ed. https://d-nb.info/1116357518/04 · 1991 ed. https://d-nb.info/944250807/04 ; catalogue records via https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&query=per%3DJanakananda&recordSchema=MARC21-xml
+> - LIBRIS, 1975 first edition: https://libris.kb.se/btmh487n0ml5l1l (plus later Swedish and English records via https://libris.kb.se/find.jsonld?q=janakananda%20tantra)
+> - Open Library edition data (e.g. https://openlibrary.org/books/OL1713670M , Weiser 1992) and the Library of Congress description https://catdir.loc.gov/catdir/enhancements/fy1011/92015860-d.html
+> - Internet Archive catalogue metadata (catalogue reference only; book not borrowed): https://archive.org/metadata/yogatantramedita0000jana
+> - Goodreads: https://www.goodreads.com/book/show/914059.Yoga_Tantra_and_Meditation_in_Daily_Life
+> - Tried, no access: Amazon look-inside, Google Books (no preview; on this revision the Google Books API returned a quota error), Internet Archive borrowing (needs a login this setup does not have).
+> - Earlier drafts also drew on the school's web articles ("Relaxed Confrontation", "Relaxation in Yoga – Yoga Nidra", "Tantra and Yoga Nidra"). Those articles are not this book. They have been removed from this summary and are covered in janakananda1997 and janakananda2021.
 
 ## Reviewer notes
 - **Fixed by reduction:** the "Take" bullets that came from the school's web articles have been removed, and the duplicated method, lineage and research material has been moved out to janakananda1997 and janakananda2021. This file is kept as a short placement and bibliography note, not merged away, because other project files cite `janakananda1975`. If you'd rather drop it entirely, its only unique content is the German contents and the edition history above.

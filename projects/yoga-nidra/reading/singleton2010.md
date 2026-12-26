@@ -1,19 +1,6 @@
 # Yoga Body: The Origins of Modern Posture Practice — Mark Singleton (2010)
 
-> **Basis of this summary:** Table of contents + publisher description and official chapter abstracts + one review read in full + the author's own essay about the book + public-domain primary sources (book itself not read). No interview or talk with the author was read. I did **not** read any page of *Yoga Body*: Google Books search-inside hit a CAPTCHA, the Internet Archive copy is controlled lending only (not borrowed), and Oxford Academic returned 403.
-> Read for this summary (sources that carry claims; full list under "Sources consulted" at the end):
-> - Google Books record https://books.google.com/books?vid=ISBN9780195395341 (contents with page numbers, frequent-terms list, publication date, "About the author" note giving the SOAS post) and Crossref chapter DOIs `10.1093/acprof:oso/9780195395358.003.0001`–`.0010` (titles, page ranges)
-> - Open Library edition record https://openlibrary.org/books/OL23203039M.json (LoC contents note, 262 pp., both ISBNs on one edition)
-> - OpenAlex records for the book and chapter DOIs (official OUP abstracts), e.g. https://api.openalex.org/works/doi:10.1093/acprof:oso/9780195395358.003.0008
-> - OUP product pages https://global.oup.com/academic/product/yoga-body-9780195395358 and …/yoga-body-9780195395341 (formats, ISBNs; via fetch tool)
-> - Konecki, review in *Qualitative Sociology Review* 7(3), 2011: https://czasopisma.uni.lodz.pl/qualit/article/download/11759/11386 (read in full)
-> - Singleton, "The Origins of Yoga: Ancient + Modern Philosophies of the Practice", *Yoga Journal*, 4 Feb 2011 (current page title; earlier cited as "The Ancient & Modern Roots of Yoga"): https://www.yogajournal.com/yoga-101/philosophy/yoga-s-greater-truth/
-> - Remski, "Mark Singleton Responds to Critics Who Didn't Want to Understand His Book" (Nov 2015): http://matthewremski.com/wordpress/mark-singleton-responds-to-critics-who-didnt-want-to-understand-his-book/
-> - Stebbins 1892 and Call 1891, public domain, Internet Archive full text (see end list)
-> - Wikipedia, *Mary Bagot Stack* and *Yoga Body* (raw wikitext; Stack biography, Serbian publisher)
-
-**Where to get it:** Oxford University Press, New York, February 2010 (OUP product pages give 10 Feb; Google Books 25 Feb). **Single English edition (2010); no revised edition found** (Open Library has one edition record; the OUP pages list no other). **Paperback** ISBN 978-0-19-539534-1; **hardback** ISBN 978-0-19-539535-8 (each confirmed on its own OUP product page, via fetch tool). **Ebook:** the OUP paperback page links to a retail e-book (Amazon) and mentions an audiobook (fetch-tool report, not checked further); institutional access on Oxford Academic (DOI 10.1093/acprof:oso/9780195395358.001.0001). A Serbian translation (2015) carries a new preface answering critics (Remski 2015; publisher Neopress, Belgrade, per Wikipedia's citation of the preface on Academia.edu, not opened). Internet Archive has a controlled-lending copy. No legitimate free full text.
-**Tradition / lineage:** None. Academic history of modern yoga (religious studies); Singleton was then at SOAS (Google Books author note), and was himself an āsana practitioner and teacher (*YJ* 2011).  **Length / format:** 262 numbered pages (OUP lists 272); text pp. 3–210, notes, bibliography, index. Illustrated. No practices, scripts or audio.
+> **Based on:** Not read: table of contents, publisher description, official chapter abstracts, one full review and the author's own essay about the book. Details: [Sources and method](#sources-and-method).
 
 ## In one paragraph
 *Yoga Body* asks how āsana became the core of "yoga" between the mid-19th century and the Second World War, when it had rarely been the main point of earlier Indian yoga. Singleton's answer: today's posture practice is a hybrid of Indian nationalist physical culture, European gymnastics and bodybuilding, Western esotericism and women's "harmonial" gymnastics, filtered through manuals and photography, with Krishnamacharya's Mysore teaching as the final case study. It is written for scholars but widely read by teachers. **As far as I could find, it says nothing about yoga nidra by name**: the Google Books frequent-terms list has no "nidra", "Satyananda" or "relaxation", and no chapter or section title mentions relaxation. The relevant material is indirect: chapter 7 on harmonial gymnastics (pp. 143–162) and the "New Thought yogis" sections of chapter 6. The relaxation argument proper is in Singleton's 2005 article "Salvation through Relaxation" [@singleton2005].
@@ -68,15 +55,37 @@ Among the project's sources, *Yoga Body* is the standard reference for "posture-
   - Don't extend the āsana argument to yoga nidra wholesale: *yoganidrā* is genuinely premodern [@birch2015; @mallinson2017].
   - Check any page reference in a library copy before printing it.
 
-## Short quotes (optional, max 2, each under 25 words, with page if known)
+## Short quotes
 - Posture-based yoga is "the result of a dialogical exchange between para-religious, modern body culture techniques developed in the West" and the various discourses of "modern" Hindu yoga. Singleton, *Yoga Body*, p. 5, as quoted in Konecki (2011).
 - Western spiritual gymnastics traditions were "often developed by and for women, which used posture, breath, and relaxation to access heightened states of awareness." Singleton, *Yoga Journal*, 4 Feb 2011 (essay, not the book).
+
+## About the book
+
+**Where to get it:** Oxford University Press, New York, February 2010 (OUP product pages give 10 Feb; Google Books 25 Feb). **Single English edition (2010); no revised edition found** (Open Library has one edition record; the OUP pages list no other). **Paperback** ISBN 978-0-19-539534-1; **hardback** ISBN 978-0-19-539535-8 (each confirmed on its own OUP product page, via fetch tool). **Ebook:** the OUP paperback page links to a retail e-book (Amazon) and mentions an audiobook (fetch-tool report, not checked further); institutional access on Oxford Academic (DOI 10.1093/acprof:oso/9780195395358.001.0001). A Serbian translation (2015) carries a new preface answering critics (Remski 2015; publisher Neopress, Belgrade, per Wikipedia's citation of the preface on Academia.edu, not opened). Internet Archive has a controlled-lending copy. No legitimate free full text.
+
+**Tradition / lineage:** None. Academic history of modern yoga (religious studies); Singleton was then at SOAS (Google Books author note), and was himself an āsana practitioner and teacher (*YJ* 2011).
+
+**Length / format:** 262 numbered pages (OUP lists 272); text pp. 3–210, notes, bibliography, index. Illustrated. No practices, scripts or audio.
 
 ## Confidence
 - **Certain (seen at source):** chapter titles and pages; ch. 6–7 section headings; the official book and ch. 7 abstracts (wording checked); Konecki's review; the *YJ* essay (date, current title, quoted sentence); Remski's 2015 post; the 2005 article's abstract and reference list (Satyananda entry untitled); the Stebbins and Call exercises in the public-domain originals; one edition record on Open Library.
 - **From secondary sources or the fetch tool:** ISBN-to-format pairing, e-book and audiobook availability (OUP pages via fetch tool); the p. 5 quotation (via Konecki); the p. 143 Stack reference (via Wikipedia); Stack's biography (Wikipedia; nothing there on relaxation); the Serbian translation's publisher (Wikipedia citation); the publication day (sources differ: 10 vs 25 Feb); Mallinson's response and *Roots of Yoga* findings (Wikipedia); the absence of "relaxation"/"nidra" (frequent-terms list, not the index).
 - **Unverified:** the pp. 18–19 De Michelis critique (relayed from `reading/demichelis2004.md`; not found in current Wikipedia text).
 - **Verify in the book:** what ch. 7 says about relaxation and Stack (in particular whether her method included relaxation), and on which pages; whether Stebbins's or Call's exercises appear; whether the index lists relaxation, śavāsana or Satyananda; whether the notes point to the 2005 article.
+
+## Sources and method
+
+> **Basis of this summary:** Table of contents + publisher description and official chapter abstracts + one review read in full + the author's own essay about the book + public-domain primary sources (book itself not read). No interview or talk with the author was read. I did **not** read any page of *Yoga Body*: Google Books search-inside hit a CAPTCHA, the Internet Archive copy is controlled lending only (not borrowed), and Oxford Academic returned 403.
+> Read for this summary (sources that carry claims; full list under "Sources consulted" at the end):
+> - Google Books record https://books.google.com/books?vid=ISBN9780195395341 (contents with page numbers, frequent-terms list, publication date, "About the author" note giving the SOAS post) and Crossref chapter DOIs `10.1093/acprof:oso/9780195395358.003.0001`–`.0010` (titles, page ranges)
+> - Open Library edition record https://openlibrary.org/books/OL23203039M.json (LoC contents note, 262 pp., both ISBNs on one edition)
+> - OpenAlex records for the book and chapter DOIs (official OUP abstracts), e.g. https://api.openalex.org/works/doi:10.1093/acprof:oso/9780195395358.003.0008
+> - OUP product pages https://global.oup.com/academic/product/yoga-body-9780195395358 and …/yoga-body-9780195395341 (formats, ISBNs; via fetch tool)
+> - Konecki, review in *Qualitative Sociology Review* 7(3), 2011: https://czasopisma.uni.lodz.pl/qualit/article/download/11759/11386 (read in full)
+> - Singleton, "The Origins of Yoga: Ancient + Modern Philosophies of the Practice", *Yoga Journal*, 4 Feb 2011 (current page title; earlier cited as "The Ancient & Modern Roots of Yoga"): https://www.yogajournal.com/yoga-101/philosophy/yoga-s-greater-truth/
+> - Remski, "Mark Singleton Responds to Critics Who Didn't Want to Understand His Book" (Nov 2015): http://matthewremski.com/wordpress/mark-singleton-responds-to-critics-who-didnt-want-to-understand-his-book/
+> - Stebbins 1892 and Call 1891, public domain, Internet Archive full text (see end list)
+> - Wikipedia, *Mary Bagot Stack* and *Yoga Body* (raw wikitext; Stack biography, Serbian publisher)
 
 ## Sources consulted
 Also opened, not cited above for claims: Open Library search API; https://books.google.com/books?id=4oAjDgAAQBAJ&q=relaxation (CAPTCHA); https://academic.oup.com/book/32847 (navigation only, then 403); https://archive.org/metadata/yogabodyoriginso0000sing (lending record); Coward review landing page https://digitalcommons.butler.edu/jhcs/vol23/iss1/17 (PDF 403); Crossref review list query; https://www.goodreads.com/book/show/7638761-yoga-body (3.89 from ~670 ratings); Singleton 2005 via https://api.crossref.org/works/10.1080/13537900500249780 and OpenAlex (T&F page 403); Singleton 2007 abstract via Crossref (Brill 403); https://archive.org/details/DynamicBreathingAndHarmonicGymnastics (Stebbins text); https://archive.org/details/powerthroughrepo00calliala (Call text); https://en.wikipedia.org/wiki/Yoga_Body and https://en.wikipedia.org/wiki/Mary_Bagot_Stack (raw wikitext); news search results on the HAF "Take Back Yoga" campaign (colorlines.com, getreligion.org; neither mentions Singleton). Could not open: Birch 2018 (403), Singleton's SOAS profile (403).

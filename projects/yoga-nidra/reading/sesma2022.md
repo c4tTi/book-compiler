@@ -2,32 +2,7 @@
 
 *English: "Yoga Nidra: A Guide to Deep Relaxation". Not translated. The registry id says 2022, but the first edition came out on **29 September 2021** (see "Where to get it").*
 
-> **Basis of this summary:** Table of contents + publisher description + reviews + author interviews/talks (book itself not read).
-> Concretely: the table of contents, synopsis, acknowledgements and a p. 265 erratum posted on the author's website; the publisher's and booksellers' catalogue pages; Goodreads and Agapea reader reviews; the author's own web pages, a 2016 article and an article in the AEPY magazine *Yoga* no. 106 on the same topics; three press interviews (2021–22); a 2024 book-presentation talk (YouTube auto-captions); and a Catalunya Ràdio programme (4 Dec 2021, machine-transcribed by me) in which the host read a few short passages from the book and the author talked through a session aloud. There is no Google Books preview, no publisher sample and no legitimate free copy, so **no page of the book was read**.
-> **What this means for the practice section:** the stage names and their order come from the table of contents; what happens in each stage comes from the author's spoken radio walkthrough and her other pages and talks. **How the book itself words each stage, how long each lasts (pacing), and how it handles the sankalpa on the page are unknown.**
-> Read for this summary:
-> - https://www.editorialkairos.com/catalogo/p/yoga-nidra (publisher page)
-> - https://www.editorialkairos.com/autores/ana-sesma-nuez (publisher author page)
-> - https://www.editorialkairos.com/catalogo/p/doce-viajes and https://www.editorialkairos.com/s/DoceViajes-info.pdf (companion volume; publisher press kit)
-> - https://books.google.com/books?vid=ISBN9788499889580 → https://books.google.com/books?id=YG9CEAAAQBAJ (ebook record, no preview; search-inside returns nothing) and https://books.google.com/books?vid=ISBN9788499889108 (print record)
-> - https://openlibrary.org/works/OL26586023W (and its editions list)
-> - https://www.todostuslibros.com/libros/yoga-nidra_978-84-9988-910-8 (Spanish booksellers' catalogue, fed by publisher data)
-> - https://www.agapea.com/Vicente-Merlo-Lillo/Yoga-nidra-9788499889108-i.htm (bookseller; reader reviews)
-> - https://www.goodreads.com/book/show/59486436-yoga-nidra and https://www.goodreads.com/book/show/199627011-doce-viajes (reception only)
-> - Author's site: https://anasesmanuez.com/ ; /libro-yoga-nidra-una-guia/ (table of contents, synopsis, acknowledgements, erratum) ; /libros-yoga-nidra/ ; /libro-doce-viajes-yoga-nidra/ ; /entre-dos-mundos/ ; /que-es-yoga-nidra/ ; /relajacion/ ; /tension-vs-estres/ ; /estudios-cientificos-yoga-nidra/ ; /sankalpa-el-poder-de-la-intencion/ ; /samskara/ ; /beneficios-practica-yoga-nidra/ ; /contraindicaciones-practica-yoga-nidra/ ; /que-necesitas-practicar-yoga-nidra/ ; /bibliografia-yoga-nidra/ ; /audios-practica-yoga-nidra/ ; /videos-yoga-nidra/ ; /en-prensa/ ; /sobre-mi/ ; /meditacion/ ; /y-mas/
-> - https://anasesmanuez.com/wp-content/uploads/2022/11/Revista-YOGA106-.pdf (AEPY magazine no. 106, her article "Yoga-Nidra, entre dos mundos", printed p. 14 (= PDF p. 13; folio "14 YOGA" checked); same text as the Doce viajes introduction)
-> - https://www.larevistaintegral.net/yoga-nidra/ (interview by Mireia Recasens, 31 Dec 2021)
-> - https://www.sportlife.es/yoga-fit/mundo-yoga/entrevista-ana-sesma-autora-libro-yoga-nidra_250003_102.html (same interview, 24 Jan 2022)
-> - https://www.diaridetarragona.com/reus/Ana-Sesma-La-finalidad-ultima-del-yoga-es-descubrir-quien-soy-yo-20220106-0053.html (interview by Glòria Aznar, 6 Jan 2022; read via a fetch summary, so treat details as secondary)
-> - https://www.elvallenc.cat/opinio/opinio-montse-milian-el-somni-conscient/ (local column, 28 Nov 2021; via a fetch summary)
-> - https://www.yogaenred.com/2016/01/13/yoga-nidra-un-viaje-de-la-piel-al-alma/ (2016 article by Sesma & Jordi Isern Salvat, before the book)
-> - https://www.youtube.com/watch?v=xBrQQH16wUY (presentation of both books with Agustín Pániker, País Conscient, Barcelona, 28 Feb 2024; Spanish auto-captions read in full)
-> - https://www.ccma.cat/catradio/alacarta/lofici-de-viure/el-ioga-de-la-relaxacio-profunda/audio/1116848/ (Catalunya Ràdio, *L'ofici de viure*, 4 Dec 2021; audio transcribed by machine, see Confidence)
-> - Radio programme pages read for titles and dates only: https://www.rtve.es/play/audios/radiogramas/mas-yoga-ana-sesma-nuez-radiogramas/6218059/ ; https://www.rtve.es/play/audios/mes-que-esport/ana-sesma-yoga-nidra/6163741/ ; https://www.rtve.es/play/audios/espacios-liminales/espacios-liminales-entre-dos-mundos/16045199/
-> - https://dialnet.unirioja.es/ (searched for a scholarly review; none found)
-> - Tried but blocked or unavailable: cuerpomente.com interview (HTTP 403); YouTube captions for the 2021 Kairós launch talk (https://www.youtube.com/watch?v=UvozuD_V3Yc) and for her free practice videos (bot check); the RNE audio file (403); candrasuryayoganidra.wordpress.com (deleted by its authors).
-> - Re-checked during revision (Oct 2026): https://anasesmanuez.com/samskara/ (grief wording); /que-es-yoga-nidra/ (Sri Narayani); /libro-yoga-nidra-una-guia/ (TOC layout); /beneficios-practica-yoga-nidra/ ; /contraindicaciones-practica-yoga-nidra/ ; /estudios-cientificos-yoga-nidra/ ; the *La Revista Integral* interview; the Agapea page (review dates and rating count); the AEPY PDF pp. 12–14 (printed folio); my Catalunya Ràdio transcript (breath stage).
-> - Checked during the reviewer revision (Oct 2026), for a legitimate sample: the Kairós product page above (no sample or "leer fragmento" link; print and ebook purchase only); https://www.goodreads.com/work/quotes/93701340 (no reader-posted quotes); a web search for a sample or first pages (none found).
+> **Based on:** Not read: table of contents, publisher description, reviews and author interviews/talks. Details: [Sources and method](#sources-and-method).
 
 ## In one paragraph
 A Spanish reference manual on yoga nidra by a Catalonia-based teacher trained in a Satyananda-derived school. During the 2020 lockdown she reworked almost six years of notes on her own practice and her workshop participants into this book. It explains, element by element, the classic stage sequence: initial relaxation, sankalpa, rotation of consciousness, breath and counting, pairs of opposites, *chidākāśa*, *saṃskāras*, visualization and the exit. Around that it adds:
@@ -223,7 +198,7 @@ The author posted this table of contents on her own site. Chapter titles are tra
 - **Use the *Doce viajes* themes with care.** "Loyalties" (ancestors and family system), "Self-mothering" (inner child) and dissolution sessions can stir grief and trauma. If you borrow them, add opt-outs and grounding.
 - **Skip the Hindu-concepts annexes and the Wilber and Tolle chapter** as sources. Go to primary or scholarly texts.
 
-## Short quotes (optional, max 2, each under 25 words, with page if known)
+## Short quotes
 - "Relajarse conscientemente es ir más allá del cuerpo, de los sentidos, de la mente que parece dominarlo todo…" ["To relax consciously is to go beyond the body, the senses, the mind that seems to rule everything…"] — Sesma Nuez, synopsis of the book on her own website, https://anasesmanuez.com/libro-yoga-nidra-una-guia/ (the sentence continues after the ellipsis). This is website text, not a verified quotation from the book: whether it is printed in the book, and where, is not known.
 - "No creáis nada, nada de lo que os cuento, explorad y sacad vuestro propio criterio de vuestra propia experiencia." ["Believe nothing, nothing I tell you; explore and form your own judgement from your own experience."] — Sesma Nuez, interview with Mireia Recasens, *La Revista Integral*, 31 Dec 2021.
 
@@ -255,6 +230,35 @@ The author posted this table of contents on her own site. Chapter titles are tra
   - **Third edition:** whether the 2026 edition updates the research.
 - **Registry corrections:** the year should be **2021** (first edition, 29 Sept 2021), not 2022. The full title is *Yoga-nidra: una guía para la relajación profunda*. The prologue is by Vicente Merlo. The lineage is "Satyananda-derived via IYTA Spain", from the author's own statement.
 - **Sources read:** listed at the top of this summary, under "Read for this summary".
+
+## Sources and method
+
+> **Basis of this summary:** Table of contents + publisher description + reviews + author interviews/talks (book itself not read).
+> Concretely: the table of contents, synopsis, acknowledgements and a p. 265 erratum posted on the author's website; the publisher's and booksellers' catalogue pages; Goodreads and Agapea reader reviews; the author's own web pages, a 2016 article and an article in the AEPY magazine *Yoga* no. 106 on the same topics; three press interviews (2021–22); a 2024 book-presentation talk (YouTube auto-captions); and a Catalunya Ràdio programme (4 Dec 2021, machine-transcribed by me) in which the host read a few short passages from the book and the author talked through a session aloud. There is no Google Books preview, no publisher sample and no legitimate free copy, so **no page of the book was read**.
+> **What this means for the practice section:** the stage names and their order come from the table of contents; what happens in each stage comes from the author's spoken radio walkthrough and her other pages and talks. **How the book itself words each stage, how long each lasts (pacing), and how it handles the sankalpa on the page are unknown.**
+> Read for this summary:
+> - https://www.editorialkairos.com/catalogo/p/yoga-nidra (publisher page)
+> - https://www.editorialkairos.com/autores/ana-sesma-nuez (publisher author page)
+> - https://www.editorialkairos.com/catalogo/p/doce-viajes and https://www.editorialkairos.com/s/DoceViajes-info.pdf (companion volume; publisher press kit)
+> - https://books.google.com/books?vid=ISBN9788499889580 → https://books.google.com/books?id=YG9CEAAAQBAJ (ebook record, no preview; search-inside returns nothing) and https://books.google.com/books?vid=ISBN9788499889108 (print record)
+> - https://openlibrary.org/works/OL26586023W (and its editions list)
+> - https://www.todostuslibros.com/libros/yoga-nidra_978-84-9988-910-8 (Spanish booksellers' catalogue, fed by publisher data)
+> - https://www.agapea.com/Vicente-Merlo-Lillo/Yoga-nidra-9788499889108-i.htm (bookseller; reader reviews)
+> - https://www.goodreads.com/book/show/59486436-yoga-nidra and https://www.goodreads.com/book/show/199627011-doce-viajes (reception only)
+> - Author's site: https://anasesmanuez.com/ ; /libro-yoga-nidra-una-guia/ (table of contents, synopsis, acknowledgements, erratum) ; /libros-yoga-nidra/ ; /libro-doce-viajes-yoga-nidra/ ; /entre-dos-mundos/ ; /que-es-yoga-nidra/ ; /relajacion/ ; /tension-vs-estres/ ; /estudios-cientificos-yoga-nidra/ ; /sankalpa-el-poder-de-la-intencion/ ; /samskara/ ; /beneficios-practica-yoga-nidra/ ; /contraindicaciones-practica-yoga-nidra/ ; /que-necesitas-practicar-yoga-nidra/ ; /bibliografia-yoga-nidra/ ; /audios-practica-yoga-nidra/ ; /videos-yoga-nidra/ ; /en-prensa/ ; /sobre-mi/ ; /meditacion/ ; /y-mas/
+> - https://anasesmanuez.com/wp-content/uploads/2022/11/Revista-YOGA106-.pdf (AEPY magazine no. 106, her article "Yoga-Nidra, entre dos mundos", printed p. 14 (= PDF p. 13; folio "14 YOGA" checked); same text as the Doce viajes introduction)
+> - https://www.larevistaintegral.net/yoga-nidra/ (interview by Mireia Recasens, 31 Dec 2021)
+> - https://www.sportlife.es/yoga-fit/mundo-yoga/entrevista-ana-sesma-autora-libro-yoga-nidra_250003_102.html (same interview, 24 Jan 2022)
+> - https://www.diaridetarragona.com/reus/Ana-Sesma-La-finalidad-ultima-del-yoga-es-descubrir-quien-soy-yo-20220106-0053.html (interview by Glòria Aznar, 6 Jan 2022; read via a fetch summary, so treat details as secondary)
+> - https://www.elvallenc.cat/opinio/opinio-montse-milian-el-somni-conscient/ (local column, 28 Nov 2021; via a fetch summary)
+> - https://www.yogaenred.com/2016/01/13/yoga-nidra-un-viaje-de-la-piel-al-alma/ (2016 article by Sesma & Jordi Isern Salvat, before the book)
+> - https://www.youtube.com/watch?v=xBrQQH16wUY (presentation of both books with Agustín Pániker, País Conscient, Barcelona, 28 Feb 2024; Spanish auto-captions read in full)
+> - https://www.ccma.cat/catradio/alacarta/lofici-de-viure/el-ioga-de-la-relaxacio-profunda/audio/1116848/ (Catalunya Ràdio, *L'ofici de viure*, 4 Dec 2021; audio transcribed by machine, see Confidence)
+> - Radio programme pages read for titles and dates only: https://www.rtve.es/play/audios/radiogramas/mas-yoga-ana-sesma-nuez-radiogramas/6218059/ ; https://www.rtve.es/play/audios/mes-que-esport/ana-sesma-yoga-nidra/6163741/ ; https://www.rtve.es/play/audios/espacios-liminales/espacios-liminales-entre-dos-mundos/16045199/
+> - https://dialnet.unirioja.es/ (searched for a scholarly review; none found)
+> - Tried but blocked or unavailable: cuerpomente.com interview (HTTP 403); YouTube captions for the 2021 Kairós launch talk (https://www.youtube.com/watch?v=UvozuD_V3Yc) and for her free practice videos (bot check); the RNE audio file (403); candrasuryayoganidra.wordpress.com (deleted by its authors).
+> - Re-checked during revision (Oct 2026): https://anasesmanuez.com/samskara/ (grief wording); /que-es-yoga-nidra/ (Sri Narayani); /libro-yoga-nidra-una-guia/ (TOC layout); /beneficios-practica-yoga-nidra/ ; /contraindicaciones-practica-yoga-nidra/ ; /estudios-cientificos-yoga-nidra/ ; the *La Revista Integral* interview; the Agapea page (review dates and rating count); the AEPY PDF pp. 12–14 (printed folio); my Catalunya Ràdio transcript (breath stage).
+> - Checked during the reviewer revision (Oct 2026), for a legitimate sample: the Kairós product page above (no sample or "leer fragmento" link; print and ebook purchase only); https://www.goodreads.com/work/quotes/93701340 (no reader-posted quotes); a web search for a sample or first pages (none found).
 
 ## Reviewer notes
 - **Book text still unread.** A reviewer noted that the practice description rests on the table of contents and a radio walkthrough rather than on the book. This revision states that openly in "Basis of this summary" and puts the full source list there. I looked again for a legitimate way to read part of the book (Oct 2026). The Kairós page has no sample, Google Books has no preview, and Goodreads has no reader-posted quotes. So the book's own wording, pacing and sankalpa handling are still **unknown**. That can only be fixed by reading a purchased or library copy (the DRM-free EPUB costs €8.64), mainly chapter 4 and the sample practice in the annex.
