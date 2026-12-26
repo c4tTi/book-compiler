@@ -72,6 +72,12 @@ Write fields as bullets under `## Fields` (e.g. `- microbiology: starter
 ecology, lactic acid bacteria`). `check` matches each source's `--field`
 tags against these lines and warns about fields with fewer than 3 sources.
 
+The facet table and the Fields list are the project's **tag vocabulary**.
+Tag every source with those exact words. `add` and `update` say so at once
+when a tag isn't in the scope: then either use the scope's tag or add the new
+one to the scope. Left alone, free-text tags multiply (one real project
+reached 281 field labels for 16 fields) and `stats` stops meaning anything.
+
 These three axes are how you'll check coverage. A compilation with 100 sources
 that all come from blogs and popular books has breadth in count only.
 
@@ -122,7 +128,10 @@ what it shows is missing.
 example when you are yourself a subagent): give each one a
 field or a lens (not only a facet, since facet-split agents all find the
 same popular sources). Each should return candidate sources as JSONL lines
-in the registry format, plus key findings with their citations.
+in the registry format, plus key findings with their citations. Paste the
+scope's facet and field tags into each subagent's brief and tell it to use
+only those, one tag per idea, no free text. After merging their batches, run
+`C retag <project> field` (and `facets`) to see what slipped through.
 
 Keep scratch files (candidate batches, helper scripts) in `<project>/.work/`,
 which is git-ignored. A shared temp directory can be overwritten by other
@@ -149,6 +158,12 @@ C add <project> --from-jsonl batch.jsonl          # one JSON object per line, sa
   - `C rename` changes an ID and rewrites its citations.
   - `C delete` removes sources.
   - `C log` appends to the search log; `--from-tsv` takes many rows at once.
+  - `C retag <project> field` lists the field tags in use and marks those not
+    in the scope; `--map "old=new"` (repeatable, or `--from-tsv`) renames or
+    merges them across the registry, `--map "old="` drops one, `--dry-run`
+    shows the effect first. The same works for `facets` and `lens`.
+  - `C sources <project> --missing lens` (or `field`, `lang`, `year`, `url`)
+    and `--uncited` find the records that still need attention.
 
 **Status** is what makes the compilation trustworthy, so set it honestly:
 - `seen`: you read the source's own content in this session: the page
@@ -201,9 +216,10 @@ subagents. Stop when:
 Say plainly where coverage is still thin.
 
 **User's own files:** put them in `<project>/library/raw/`, then run `C
-ingest` and `C search <term>`. Supported: PDF (needs `pip install pypdf`, and
-if that fails, `pip install cffi pypdf`), EPUB, HTML, TXT, MD, SRT/VTT. Hits
-carry the file name and page or chapter, so they can be cited precisely.
+ingest` and `C search <term>` (`--regex` for patterns). Supported: PDF (needs
+`pip install pypdf`, and if that fails, `pip install cffi pypdf`), EPUB, HTML,
+TXT, MD, SRT/VTT. Hits carry the file name and page or chapter, so they can
+be cited precisely. `ingest` skips files it has already extracted.
 
 ## Step 4: Compile
 
@@ -228,8 +244,12 @@ schools involved, the main open questions), plus:
 - **Best sources by type:** top picks for books, papers/reviews, primary or
   historical texts, video, audio/podcasts, courses, tools/apps/data, and
   communities, one line each on why.
-- **Coverage:** a short table of lenses and fields with how well each is
-  represented, and the known gaps.
+- **Coverage:** put the two lines `<!-- coverage:start -->` and
+  `<!-- coverage:end -->` under a `## Coverage` heading. `C bib` fills the
+  space between them with the current counts (status, lenses, fields,
+  languages) and `check` warns when they are out of date, so never type those
+  numbers by hand. Below the block, write your own assessment in prose: what
+  is strong, what is thin, and the known gaps.
 
 **Copyright:** summarize and link; short attributed quotes are fine. Don't
 copy whole chapters, articles, transcripts or paywalled text into the project.
@@ -240,17 +260,29 @@ with a short script rather than by hand.
 
 Then:
 ```bash
-C bib <project>      # writes compendium/99-bibliography.md
+C bib <project>      # writes compendium/99-bibliography.md and refreshes the coverage blocks
 C check <project>    # PROBLEMs must be fixed; WARNings must be fixed or explained in 00-scope.md
 ```
+The bibliography lists the sources cited in the text first, then "further
+sources" (registered but not cited). `check` also reports links between
+project files that point nowhere, including `#heading` anchors.
+
+**Per-source reading notes (optional).** When the user wants the sources
+themselves summarized ("summarize these books for me", "what does each one
+say?"), write one file per source in `<project>/reading/`. Read
+`references/reading-notes.md` first: it has the template, the rule that the
+book comes first and the paperwork last, and how to state honestly what each
+note is based on.
 
 ## Step 5: Workbench and handoff
 
 Create `workbench/` files for the user's purpose (see
 `references/workbenches.md`).
 
-Write `<project>/README.md`: what's there, how it was compiled (date,
-scope, strategies, catalogues used), coverage and gaps, and how to extend it.
+Fill in `<project>/README.md` (`init` creates the skeleton, with a coverage
+block under Status that `C bib` keeps current): where to start, what's
+there, how it was compiled (date, scope, strategies, catalogues used), the
+gaps, and how to extend it. Put the most important gap first, in plain words.
 
 If you're in a git repository, commit the project, following the repo's
 branch and commit rules.
@@ -279,4 +311,7 @@ For requests like "add more on X", "I added some PDFs" or "update this":
    the overview if it is missing.
 4. If older sources lack lens or field tags, add them with `C update`.
    Run `C verify` on any unverified sources.
-5. Run `C bib` and `C check`, and update the README's status and gaps.
+5. Run `C bib` (it also refreshes the coverage blocks) and `C check`, and
+   update the README's gaps. Write the text as it should read today: no
+   "added on <date>" notes in headings or running text. What changed and
+   when belongs in the commit message or a separate change log.

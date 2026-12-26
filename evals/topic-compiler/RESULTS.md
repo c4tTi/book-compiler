@@ -48,5 +48,26 @@ from catalogues, not read.
   - Cyrillic/Greek transliteration for IDs; language names normalised
   - project-local `.work/` scratch directory
   - a story-bible workbench for fiction
+- **v4 → v5:** fixes for what a full review of the largest real project
+  (yoga nidra, 1,030 sources, 65 reading notes) turned up:
+  - free-text tags had multiplied (281 field labels for 16 fields): `add` and
+    `update` now note tags that are not in the scope, `retag` lists and merges
+    them in bulk, and tags are no longer split on commas inside brackets
+  - hand-typed source counts had gone stale: `bib` now fills a generated
+    coverage block in the README and overview, and `check` warns when it is
+    out of date
+  - `bib` lists cited sources first and the rest as "further sources"
+  - `check` finds broken links between project files and duplicate titles in
+    any script; scratch files in `.work/` no longer count as citations
+  - `stats` is short by default; `sources` can filter by field, by a missing
+    key and by "not cited"
+  - `--facets -x` (remove a tag) was rejected by the argument parser; fixed
+  - reading notes documented as an optional layer (`references/reading-notes.md`):
+    the book first, the provenance last, one honest "based on" line
+  - 41 offline tests in `tests/test_compiler.py`
+
+  v5 has **not** been re-run against the six test prompts. It was checked by
+  the offline tests and by `check` passing with 0 problems on the five example
+  projects and the yoga nidra project.
 
 The finished test projects are in `examples/`.

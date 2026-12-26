@@ -42,6 +42,9 @@ Claude will:
 5. Set up a **workbench** for your purpose: a book outline and keep/cut log, a
    course syllabus and supply list, a decision matrix with a runnable cost
    model, or a learning path.
+6. On request, write **reading notes**: one summary per book or source, each
+   saying in its first line whether the book was read in full, from a sample,
+   or not at all.
 
 ## Layout
 
@@ -50,18 +53,24 @@ Claude will:
   SKILL.md                          Workflow Claude follows
   references/source-hunting.md      Where to look per source type, reliability rubric
   references/workbenches.md         Templates per purpose (book, course, decision...)
+  references/reading-notes.md       Template and rules for per-book summaries
   scripts/compiler.py               Project setup, source registry, bibliography, checks, file ingest
 
 projects/<topic>/                 One folder per compiled topic
-  00-scope.md                       Scope, facets, search log
+  README.md                         Where to start, status, gaps
+  00-scope.md                       Scope, facets, fields (the tag vocabulary), search log
   sources.jsonl                     Every source found, rated
   compendium/                       The compiled resource (+ 99-bibliography.md)
+  reading/                          One summary per book (optional)
   workbench/                        Your working files for your purpose
   library/raw/                      Your own PDFs/EPUBs/notes (git-ignored)
+
+tests/test_compiler.py            Offline tests for the helper script
+CLAUDE.md                         Standing rules for Claude in this repository
 ```
 
 Projects so far:
-- [`projects/yoga-nidra`](projects/yoga-nidra/README.md): source base for a yoga nidra book
+- [`projects/yoga-nidra`](projects/yoga-nidra/README.md): source base for a yoga nidra book. A compendium in 11 chapters, 65 book summaries ([index](projects/yoga-nidra/reading/00-index.md)) and a registry of over 1,000 sources
 
 Examples from the test runs (each compiled by the skill from one sentence):
 - [`examples/sourdough-baking`](examples/sourdough-baking/README.md): beginner's book, 156 sources, 4 languages
@@ -81,6 +90,17 @@ python3 .claude/skills/topic-compiler/scripts/compiler.py ingest projects/<topic
 python3 .claude/skills/topic-compiler/scripts/compiler.py search projects/<topic> "some term"
 ```
 Then ask Claude to fold them into the compilation.
+
+## Keeping a project tidy
+
+```bash
+C=.claude/skills/topic-compiler/scripts/compiler.py
+python3 $C check projects/<topic>          # duplicates, dangling citations, broken links, thin coverage
+python3 $C stats projects/<topic>          # what is covered, by type, lens, field, language
+python3 $C retag projects/<topic> field    # list the field tags in use; --map "old=new" merges them
+python3 $C bib projects/<topic>            # rebuild the bibliography and the generated source counts
+python3 -m unittest discover -s tests      # the helper script's own tests
+```
 
 ## Installing the skill elsewhere
 
