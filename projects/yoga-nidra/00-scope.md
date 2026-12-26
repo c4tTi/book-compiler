@@ -33,53 +33,68 @@ The first column is the facet tag used in `sources.jsonl`.
 | debates | Contested questions an author must decide | 08 | done; extended |
 | media | Landmark recordings, apps, video, podcasts, NSDR | 10 | done (snapshot) |
 | training | Teacher trainings, courses, clinical programs (VA), pedagogy | 10 | done (snapshot) |
-| community | Communities, networks, forums | 10 | done (snapshot); Reddit unreadable |
-| reception | Yoga nidra outside the English yoga-book world: German, French, Hindi; state bodies; markets; trial registries | 11 | new 2026-09-28 |
+| community | Communities, networks, forums | 10 | adequate; Reddit and Discord unreadable from here |
+| reception | Yoga nidra outside the English yoga-book world: German, French, Hindi; state bodies; markets; trial registries | 11 | done |
 | vocabulary | Sanskrit & technical terms | 90 | done |
+| reading | The trail behind the 65 per-book summaries in `reading/`: editions, catalogue records, samples, reviews, author pages, recordings | `reading/` | done; mostly not cited in the compendium |
 
 ## Fields
 
-Disciplines and domains that have something to say about yoga nidra. Tag
-values in `sources.jsonl` in brackets.
+Disciplines and domains that have something to say about yoga nidra. The tag in
+brackets is the value used in `sources.jsonl`. These 18 tags are the whole
+vocabulary: when adding sources, use one of them (or add a line here first).
 
-- **Yoga tradition and teaching** [yoga-tradition]: lineage books, recordings, schools.
+- **Yoga tradition and teaching** [yoga-tradition]: lineage books, scripts,
+  recordings, schools, teachers' own sites.
 - **Religious studies, Indology, philology** [religious-studies]: the word
   *yoganidrā* in epics, Purāṇas and medieval yoga texts; the sleep goddess;
-  translations of primary texts; meditation-related experience.
-- **History of modern yoga** [history-of-modern-yoga]: Satyananda, Western
-  relaxation therapies, Boyes, transnational spread.
-- **Neuroscience** [neuroscience]: PET, EEG, fMRI studies.
+  translations of primary texts; Buddhist dream yoga; academic yoga studies.
+- **History of modern yoga** [history-of-modern-yoga]: Satyananda, Boyes,
+  transnational spread, biographies of the people involved.
+- **History of medicine and psychotherapy** [history-of-medicine]: Jacobson,
+  Schultz, Coué, biofeedback, the Western relaxation therapies before yoga nidra.
+- **Neuroscience and psychophysiology** [neuroscience]: PET, EEG, fMRI and
+  autonomic studies.
 - **Sleep medicine** [sleep-medicine]: sleep onset, insomnia trials, NSDR claims.
-- **Clinical psychology and trauma** [clinical-psychology]: iRest/PTSD,
-  anxiety/depression, adverse effects, relaxation therapies.
-- **Nursing and integrative medicine** [nursing], [integrative-medicine]:
-  health-care worker trials, integrative reviews, NIH/VA guidance, pain,
-  cardiovascular and women's health.
+- **Clinical psychology and psychiatry** [clinical-psychology]: iRest/PTSD,
+  anxiety and depression, trauma, adverse effects of meditation.
+- **Nursing** [nursing]: health-care worker trials.
+- **Medicine and integrative health** [integrative-medicine]: integrative
+  reviews, NIH/VA guidance, pain, cardiovascular and women's health, yoga
+  therapy, research claims.
 - **Hypnosis and relaxation research** [hypnosis-research]: autogenic training,
-  autosuggestion, sophrology, yoga nidra vs. hypnosis.
-- **Consciousness studies** [consciousness-studies]: hypnagogia, phenomenology.
-- **Anthropology and sociology** [anthropology], [sociology]: ethnographies
-  of modern yoga, rest as social critique, consumer yoga.
-- **Pedagogy** [pedagogy]: teacher training, school and university programs,
-  professional bodies.
-- **Law and institutional accountability** [law]: the Royal Commission.
-- **Gender studies** [gender-studies]: women's-health nidras.
-- **Wellness industry** [wellness-industry]: apps, market reports, NSDR branding.
+  autosuggestion, sophrology, guided imagery, yoga nidra vs. hypnosis.
+- **Consciousness studies** [consciousness-studies]: hypnagogia, dreaming,
+  phenomenology, philosophy of mind.
+- **Anthropology** [anthropology]: ethnographies of modern yoga.
+- **Sociology** [sociology]: rest as social critique, consumer yoga, sociology
+  of religion.
+- **Pedagogy** [pedagogy]: teacher training, teaching language, accessibility,
+  school and university programs, professional bodies.
+- **Law, ethics and institutional accountability** [law]: the Royal
+  Commission, ethics codes, abuse in yoga communities.
+- **Gender studies** [gender-studies]: women's-health nidras, pregnancy.
+- **Wellness industry and media** [wellness-industry]: apps, market reports,
+  NSDR branding, popular health media.
+- **Publishing and bibliography** [publishing]: catalogue records, editions,
+  publishers' and booksellers' pages, book reviews and reader reception.
 
 ## Lenses
 
 | Lens | What it means | Where to look for this topic | Covered |
 |---|---|---|---|
 | scholarly | academic research, reviews, university presses | Europe PMC / Crossref (IJYT, Int J Yoga, sleep and psychology journals); Birch, Singleton, De Michelis, Newcombe; British Academy and OUP Indology | strong: meta-analyses, history of modern yoga, Indology |
-| practitioner | people who do it: experts, teachers, professionals, makers | lineage books, trainings, recordings, teacher sites | strong (60 sources; below 50% of the registry) |
+| practitioner | people who do it: experts, teachers, professionals, makers | lineage books, trainings, recordings, teacher sites | strong; the largest lens, as expected for a taught practice |
 | historical | primary sources, archives, historical scholarship, classic texts | archive.org (Pargiter, Pancham Sinh, Nikhilananda), Gallica (Boyes), Hindi catalogue records, Jacobson/Schultz/Coué | good; Satyananda's 1964 talk unverified |
 | cultural | regional, non-English, indigenous or tradition-specific perspectives | German publishers (Ananda, Via Nova, GU), Yoga Vidya, French (Almora, sophrology), Hindi press (Akhand Jyoti), Italian and Icelandic research | good for de/fr/hi; Scandinavian and Spanish thin |
-| critical | skeptics, critics, debunkers, ethical and safety critiques | Royal Commission, The Luminescent, meditation-harm research (Britton, Farias), Mind the Hype, NSDR critiques | adequate (12) |
-| official | government, regulators, standards bodies, professional associations | NCCIH, VA, Royal Commission, AYUSH, Yoga Australia, IAYT, German insurers | adequate (11) |
-| industry | companies, market reports, trade press, product documentation | app stores, Huberman Lab, market reports, Sleep Foundation | adequate (9); market reports paywalled |
-| community | forums, lived experience, user reviews, grassroots groups | YNN, Reddit (unreadable), Yoga Vidya wiki, Stack Exchange, co-design studies | thin (8); Reddit/Discord unreadable from here |
+| critical | skeptics, critics, debunkers, ethical and safety critiques | Royal Commission, The Luminescent, meditation-harm research (Britton, Farias), Mind the Hype, NSDR critiques | adequate |
+| official | government, regulators, standards bodies, professional associations | NCCIH, VA, Royal Commission, AYUSH, Yoga Australia, IAYT, German insurers | adequate |
+| industry | companies, market reports, trade press, product documentation | app stores, Huberman Lab, market reports, Sleep Foundation | adequate; market reports paywalled |
+| community | forums, lived experience, user reviews, grassroots groups | YNN, Reddit (unreadable), Yoga Vidya wiki, Stack Exchange, co-design studies | adequate; Reddit and Discord unreadable from here |
 | popular | journalism, popular books, podcasts, documentaries, influencers | podcasts, YouTube, NSDR media, German/Hindi web media | strong |
-| data | datasets, statistics, tools, calculators, software | ClinicalTrials.gov, CTRI, OSF registrations, IAYT bibliography | adequate (7) |
+| data | datasets, statistics, tools, calculators, software | ClinicalTrials.gov, CTRI, OSF registrations, IAYT bibliography | good: trial registries plus the catalogue records behind the reading summaries |
+
+Current counts per lens and field are generated in the project `README.md`.
 
 ### Known gaps (not diversity warnings, but worth saying)
 
@@ -91,6 +106,8 @@ values in `sources.jsonl` in brackets.
   read from the compiling environment.
 - Several non-English books are only *confirmed* (publisher or bookseller
   listing), not read.
+- **Satyananda's *Yoga Nidra*** has been read only in part (the user's copy:
+  to about p. 72). See the README.
 
 ## Search log
 
