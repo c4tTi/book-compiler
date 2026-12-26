@@ -57,8 +57,7 @@ note.
   the start and the end. His own examples are future tense ("I will
   develop courage and strength", 1978 compilation [@yoga1978a]); the
   present-tense form ("I am...") belongs to later teachers. It is planted like a "seed" in the
-  receptive mind. Keep the same one until it is fulfilled [Satyananda
-  1976].
+  receptive mind. Keep the same one until it is fulfilled [@satyananda1976].
 - **Miller/iRest:** separates the **heartfelt desire** (deep longing: "I
   want to feel whole") from the **intention** (for this session: "I will
   stay present") [@miller2015a]. 🔎 The PTSD book and its audio
@@ -106,8 +105,7 @@ iRest is built directly on this sequence [@miller2005].
 
 ## 3.9 Hypnagogia ✅
 - The transitional state between waking and sleep. It brings spontaneous
-  imagery, sounds, sensations of falling, and loosened logic [Mavromatis
-  1987].
+  imagery, sounds, sensations of falling, and loosened logic [@mavromatis1987].
 - It is the "terrain" of the practice. Name what practitioners may meet
   there so they aren't alarmed.
 - **Sleep medicine's version:** falling asleep is not a switch but a
@@ -116,6 +114,23 @@ iRest is built directly on this sequence [@miller2005].
   ✅ This gives you a scientific vocabulary for "the threshold" that does
   not depend on brainwave pop-science: yoga nidra practice seems to hold
   people in the early part of this sequence.
+
+## 3.10 The Inner Resource (iRest) ✅
+- A felt sense of safety, well-being or ease that you establish **before**
+  going deep, and can return to any time [@miller2015a].
+- One of the most important modern innovations for trauma-sensitive
+  teaching.
+
+## 3.11 Sleep vs. yoga nidra ⚠️
+- Many practitioners fall asleep. Positions range from "it still works" to
+  "it defeats the purpose".
+- Satyananda: stay awake. Dinsmore-Tuli: sleep is fine if the body needs it.
+  Miller: awareness is present even in sleep. Desai: train wakefulness
+  (resolve three times to stay awake, raised hand, propped upper body), but
+  early sleep is natural and an exhausted body should be allowed to sleep
+  [@desai2017] (PDF pp. 328–329).
+- The popular claim that "**1 hour of yoga nidra = 4 hours of sleep**" is
+  unsupported ⚠️ (see `06`, `08`).
 
 ## 3.12 Yoga nidra and hypnosis ⚠️
 - **Shared ground:** lying still, a guiding voice, suggestion-like
@@ -137,23 +152,6 @@ iRest is built directly on this sequence [@miller2005].
 - **For your book:** decide whether "not hypnosis" is a claim you can
   defend. "A cousin of hypnosis, with the emphasis on staying aware" is
   closer to what the sources support.
-
-## 3.10 The Inner Resource (iRest) ✅
-- A felt sense of safety, well-being or ease that you establish **before**
-  going deep, and can return to any time [@miller2015a].
-- One of the most important modern innovations for trauma-sensitive
-  teaching.
-
-## 3.11 Sleep vs. yoga nidra ⚠️
-- Many practitioners fall asleep. Positions range from "it still works" to
-  "it defeats the purpose".
-- Satyananda: stay awake. Dinsmore-Tuli: sleep is fine if the body needs it.
-  Miller: awareness is present even in sleep. Desai: train wakefulness
-  (resolve three times to stay awake, raised hand, propped upper body), but
-  early sleep is natural and an exhausted body should be allowed to sleep
-  [@desai2017] (PDF pp. 328–329).
-- The popular claim that "**1 hour of yoga nidra = 4 hours of sleep**" is
-  unsupported ⚠️ (see `06`, `08`).
 
 ---
 

@@ -3,8 +3,7 @@
 The English-language yoga books in `02` are one slice of yoga nidra. This
 chapter looks at the others: how the practice is written about in German,
 French and Hindi; how states, health insurers and health systems handle it;
-and how it is sold. It was added on 2026-09-28 when the compilation was
-widened to "all kinds of different areas".
+and how it is sold.
 
 Confidence key: ✅ opened and read in this session · ⚠️ contested or
 self-reported · 🔎 catalogue or listing only, not read.

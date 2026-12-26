@@ -62,46 +62,63 @@ wellness industry sells it.
 
 ## Coverage
 
-158 sources: 81 read (seen), 68 confirmed, 9 unverified. Languages:
-English 137, German 9, Hindi 6, French 5, Spanish 1. No diversity warnings
-from `compiler.py check`.
+<!-- coverage:start -->
+*Generated from `sources.jsonl` by `compiler.py bib`. Don't edit between the markers.*
 
-| Lens | Sources | Assessment |
-|---|---|---|
-| practitioner | 60 | Strong; no longer the majority |
-| scholarly | 59 | Strong: meta-analyses, neuroscience, history, Indology |
-| popular | 34 | Strong |
-| cultural | 33 | Good for German, French, Hindi; thin elsewhere |
-| historical | 26 | Good: primary texts, 1920s–70s relaxation literature |
-| critical | 12 | Adequate: Royal Commission, meditation harms, NSDR critique |
-| official | 11 | Adequate: NCCIH, VA, AYUSH, Yoga Australia, IAYT, AOK |
-| industry | 9 | Adequate; market reports mostly paywalled |
-| community | 8 | Thin: Reddit and Discord unreadable from the compiling environment |
-| data | 7 | Adequate: registries, OSF registrations |
+**1,030 sources:** 359 read, 622 confirmed, 49 unverified; 210 cited in the text. 21 source types. Languages: en 753, fr 100, de 96, es 45, hi 11, sv 7, ca 3, it 3, +9 more.
 
-| Field | Sources | Assessment |
-|---|---|---|
-| Yoga tradition | 52 | Strong |
-| Clinical psychology / trauma | 29 | Strong |
-| Integrative medicine | 21 | Good |
-| Pedagogy | 21 | Good (trainings; students; professional bodies) |
-| Religious studies / Indology | 18 | Good |
-| History of modern yoga | 13 | Good |
-| Neuroscience | 13 | Good |
-| Sleep medicine | 10 | Adequate |
-| Hypnosis & relaxation research | 6 | Adequate |
-| Wellness industry | 6 | Adequate |
-| Nursing | 4 | Thin but present |
-| Anthropology, consciousness studies | 3 each | Thin: no ethnography of yoga nidra classes found |
-| Sociology, law, gender studies | 2 each | Thin |
+A source can carry several lenses and fields.
 
-**Known gaps:** fieldwork on how yoga nidra is actually taught and
-experienced; the Royal Commission's findings report itself (site down);
-Satyananda's *Yoga Nidra* itself (only its Introduction and one page
-seen; his talks are read in the Bihar School archive instead); many
-German and French books read only from previews or publisher pages (see
-`reading/00-index.md`); Scandinavian, Spanish and Italian literatures;
-community forums.
+| Lens | Sources |
+|---|---|
+| practitioner | 422 |
+| scholarly | 160 |
+| popular | 128 |
+| official | 120 |
+| data | 117 |
+| historical | 95 |
+| industry | 76 |
+| community | 66 |
+| critical | 49 |
+| cultural | 48 |
+
+| Field | Sources |
+|---|---|
+| Yoga tradition and teaching | 422 |
+| Publishing and bibliography | 203 |
+| Clinical psychology and psychiatry | 79 |
+| Medicine and integrative health | 76 |
+| Religious studies, Indology, philology | 71 |
+| Pedagogy | 70 |
+| History of modern yoga | 61 |
+| Neuroscience and psychophysiology | 35 |
+| Wellness industry and media | 35 |
+| Hypnosis and relaxation research | 29 |
+| Sleep medicine | 26 |
+| Consciousness studies | 16 |
+| History of medicine and psychotherapy | 13 |
+| Sociology | 11 |
+| Gender studies | 8 |
+| Law, ethics and institutional accountability | 5 |
+| Nursing | 4 |
+| Anthropology | 4 |
+<!-- coverage:end -->
+
+**How to read these numbers.** The practitioner lens is the largest, as you
+would expect for a taught practice, but research, history and Indology are
+well covered too. The *data* lens and the *publishing* field are large for a
+plain reason: every catalogue record and publisher page consulted for the 65
+reading summaries is registered. Thin areas are anthropology (no fieldwork on
+yoga nidra classes was found), nursing, law and gender studies.
+
+**Known gaps:** Satyananda's *Yoga Nidra* itself, the most important one:
+it has been read only from a short sample, and the user's own copy could be
+opened only to about p. 72 and is not yet worked in (his talks are read in
+the Bihar School archive instead); fieldwork on how yoga nidra is actually
+taught and experienced; the Royal Commission's findings report itself (site
+down); many German and French books read only from previews or publisher
+pages (see `reading/00-index.md`); Scandinavian, Spanish and Italian
+literatures; community forums.
 
 ## Chapters
 
@@ -112,8 +129,8 @@ and safety · `08` debates · `10` audio, video, courses, apps, communities ·
 
 ## Author's note
 
-For a practice book, the extension changes three things: you can now write
-the history with scholars rather than lineage lore (`01`), state the
-evidence in one honest sentence backed by 2025–26 meta-analyses (`06` §6.0),
-and base the safety note on NIH and the meditation-harms literature (`07`).
-The rest of the new material is optional depth.
+For a practice book, three things matter most: you can write the history
+with scholars rather than lineage lore (`01`), state the evidence in one
+honest sentence backed by 2025–26 meta-analyses (`06` §6.0), and base the
+safety note on NIH and the meditation-harms literature (`07`). The rest of
+the material from beyond the yoga books is optional depth.

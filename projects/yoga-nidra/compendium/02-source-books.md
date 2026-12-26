@@ -8,7 +8,7 @@ does**, and **how useful it is for your own book**.
 publisher against your copy before you put them in a bibliography.
 
 **Reading notes:** most books below have a detailed study summary in
-`reading/` (64 in all). Start with `reading/00-index.md`,
+`reading/` (65 in all). Start with `reading/00-index.md`,
 which groups them by school and says what each summary is based on
 (full text, preview, or secondary sources only).
 
@@ -396,7 +396,7 @@ Cite by text and verse. Translations vary, so use one consistently.
 
 ---
 
-## F. Beyond the yoga shelf (added 2026-09-28)
+## F. Beyond the yoga shelf
 
 Books from other fields that change how you can write about yoga nidra.
 Usefulness key as above.
@@ -423,7 +423,7 @@ summaries are listed in §H below.
 
 ---
 
-## G. Indian academic and popular books (added 2026-10-04)
+## G. Indian academic and popular books
 
 | Book | What it is | ★ |
 |---|---|---|
@@ -432,7 +432,7 @@ summaries are listed in §H below.
 | Gurumaa, *Yoga Nidra: Ancient Yogic Technique of Total Transformation* (2020) [@gurumaa2021] | Popular Hindi/English guru book: the Satyananda format re-ancientised under an Advaita frame; cites an ashram-funded ICMR pilot as proof | ★ |
 | Nagendra & Nagarathna, *New Perspectives in Stress Management* (1988) [@nagendra1986] | SVYASA course text naming its Quick and Deep Relaxation Techniques; not a yoga nidra book, but the background to "DRT/QRT" comparators in Indian trials | ★ |
 
-## H. Books in other languages with reading summaries (added 2026-10-04)
+## H. Books in other languages with reading summaries
 
 | Book | What it is | ★ |
 |---|---|---|
@@ -463,10 +463,9 @@ If you only have time for five books: **Satyananda 1976** (the template),
 encyclopedia), **Stanley 2021** (a contemporary spiritual voice), and **Birch
 & Hargreaves 2015** (the honest history).
 
-New in the 2026-09-28 extension: **Boyes 1973** and **Singleton 2005** are
-the two additions most likely to change your history chapter. The other
-new books are optional.
+From beyond the yoga shelf (§F), **Boyes 1973** and **Singleton 2005** are
+the two most likely to change your history chapter; the rest of §F is
+optional.
 
-New on 2026-10-04: entries for the books summarized in `reading/` but
-missing here (§A–D, G, H). For a teacher's book, **Wildcroft & Nolan
-2026** is the closest comparison title.
+For a teacher's book, **Wildcroft & Nolan 2026** is the closest comparison
+title.

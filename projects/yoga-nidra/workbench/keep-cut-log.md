@@ -50,6 +50,16 @@ starting point from the compendium's author's notes. Override freely.
 | 42 | "Where to practice next" appendix (apps, free libraries) | 10 §10.3, 10.8 | BRIEF (dated) | | |
 | 43 | Landscape of teacher trainings | 10 §10.5 | CUT (or describe types only) | | |
 | 44 | iRest at Walter Reed: secularization story | 10 §10.5, 01 | BRIEF | | |
+| 45 | Is it hypnosis? Suggestion, autogenic training, Coué | 03 §3.12, 08 §10 | BRIEF (one honest box) | | |
+| 46 | Falling asleep as a gradual sequence (sleep-onset science) | 03 §3.9 | BRIEF | | |
+| 47 | What the 2025–26 meta-analyses show, in one sentence | 06 §6.0 | KEEP | | |
+| 48 | What to promise the reader (and what not) | 08 §11, 06 §6.3 | KEEP | | |
+| 49 | Where "1 hour = 4 hours of sleep" comes from | 06 §6.3 | BRIEF (in the myths box) | | |
+| 50 | Teacher power and safeguarding | 07 §7.7, 08 §6 | depends on audience | | |
+| 51 | Amrit school: intention placed late, after the deepest point | 04 §4.3, 4.7 | decide | | |
+| 52 | Western cousins: Jacobson, Schultz, Coué, sophrology | 01, 05, 02 §F | BRIEF | | |
+| 53 | Yoga nidra in German, French and Hindi; insurers and state bodies | 11 §11.1–11.5 | CUT (or one paragraph) | | |
+| 54 | Rest as social critique (Hersey, Brody, the rest movement) | 08 §9, 02 | decide | | |
 
 ## Your own material (not in the literature)
 

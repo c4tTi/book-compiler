@@ -1,7 +1,8 @@
 # Voice & Positions
 
 Answer these before drafting chapters. Your answers are the book's spine.
-See `compendium/08-debates.md` for background on each.
+See `compendium/08-debates.md` for background on each: the numbers below
+match its sections.
 
 ## Audience
 - Who is the reader? (beginners / practitioners / teachers / clinicians)
@@ -27,6 +28,10 @@ See `compendium/08-debates.md` for background on each.
    My position:
 9. **How to name and credit the roots (vs. NSDR framing)?**
    My position:
+10. **Is it hypnosis?** (`08` §10, `03` §3.12)
+    My position:
+11. **What do I promise the reader?** (`08` §11, `06` §6.0)
+    My position:
 
 ## What makes my book different
 - What do I know from my own practice/teaching that the books don't say?

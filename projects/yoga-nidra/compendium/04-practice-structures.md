@@ -104,18 +104,21 @@ not a sequence" overstates the freedom:
 
 ## 4.7 The common skeleton
 
-| Phase | Satyananda | iRest | Total YN | Purpose |
-|---|---|---|---|---|
-| Arrive | Preparation | (Integration of setting) | Settling, choice | Safety, comfort, turn inward |
-| Orient | Sankalpa | Heartfelt desire, Intention | Optional sankalpa | Direction, meaning |
-| Anchor | – | Inner Resource | Safe place / choice | Emotional safety |
-| Body | Rotation | Body sensing | Body practices | Pratyāhāra, relaxation |
-| Breath | Breath counting | Breath/energy | Breath practices | Deepen, energy layer |
-| Feel | Opposites | Emotions, beliefs | Sensations | Equanimity, release |
-| Image | Visualization | Joy | Images, stories | Hypnagogic, mind |
-| Being | (Chidākāśa) | Being awareness | Resting in nidra | Witness, turīya |
-| Seal | Sankalpa | Integration | – | Consolidate |
-| Return | Ending | Integration | Return with permission | Safe externalization |
+| Phase | Satyananda | iRest | Amrit | Total YN | Purpose |
+|---|---|---|---|---|---|
+| Arrive | Preparation | (Integration of setting) | Surrender, sighing breaths | Settling, choice | Safety, comfort, turn inward |
+| Orient | Sankalpa | Heartfelt desire, Intention | – (intention comes late) | Optional sankalpa | Direction, meaning |
+| Anchor | – | Inner Resource | – | Safe place / choice | Emotional safety |
+| Body | Rotation | Body sensing | Tension and relaxation | Body practices | Pratyāhāra, relaxation |
+| Breath | Breath counting | Breath/energy | Bumblebee breath, three-part breath | Breath practices | Deepen, energy layer |
+| Feel | Opposites | Emotions, beliefs | Heavy and light | Sensations | Equanimity, release |
+| Image | Visualization | Joy | Optional "energy body" | Images, stories | Hypnagogic, mind |
+| Being | (Chidākāśa) | Being awareness | Resting in awareness at the third eye | Resting in nidra | Witness, turīya |
+| Seal | Sankalpa | Integration | Intention three times, affirmations | – | Consolidate |
+| Return | Ending | Integration | Externalize, roll to the right side | Return with permission | Safe externalization |
+
+The Amrit column follows the one script printed in the book (§4.3); the
+school's other scripts may differ.
 
 **Design lesson:** the order runs from **gross to subtle** (body → breath →
 emotion → mind → awareness), then back out. Almost everything else is

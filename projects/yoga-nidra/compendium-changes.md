@@ -109,3 +109,17 @@ Source: the user's own copy of Kamini Desai, *Yoga Nidra: The Art of Transformat
 Registry (via compiler.py): `desai2017` status confirmed → seen (shown as "read"; the CLI has no `read` status), with notes on the basis and page convention. `holzel2011` and `tang2010` notes corrected to PDF pages, plus a note that the book misapplies Tang 2010 to the prefrontal cortex. `bib` regenerated; `check`: 0 problems, 2 pre-existing warnings.
 
 - **08 §6 (citation fix):** the Amrit Desai 1994 history was cited to the Royal Commission report [@rc2016], which only covers Satyananda's lineage. Now cited to Goldberg's chapter on Amrit Desai and Kripalu [@goldberg2013].
+
+## 26 December 2026: tidy-up (no new claims except where marked)
+
+Editorial changes from a review of the whole project. Nothing here changes what the compendium says, except items 78 and 80.
+
+76. `03`: section 3.12 (hypnosis) moved to its place after 3.11, so the numbers run in order. No section was renumbered, so every `§3.x` reference elsewhere still points to the same text.
+77. `03` §3.4 and §3.9, `05` (Intention), `08` §8: five author-year references written as plain text (`[Satyananda 1976]`, `[Mavromatis 1987]`, `[Stanley 2021]`) are now real citations (`[@satyananda1976]`, `[@mavromatis1987]`, `[@stanley2021]`), so they are counted and checked.
+78. **Changed claim** — `08` §8 "Optional": the plain-text reference "[Dinsmore-Tuli 2022]" is now `[@dinsmoretuli2020]` (*Yoga Nidra Made Easy*), with the book's wording that a resolve is "not necessary" (p. 75, from a preview, 🔎). This follows the reviewer note in `reading/dinsmoretuli2022.md`: *Nidrā Shakti* itself has not been checked on this point.
+79. `06` §6.3: the "1 hour = 4 hours of sleep" row held a whole paragraph inside one table cell. The row is now one line; the history of the claim follows the table, word for word.
+80. **Added** — `04` §4.7 common skeleton: a column for the Amrit school, taken from the script described in §4.3 (the only one printed in Desai's book).
+81. `01`, `02`, `11`, `00-overview`: notes such as "added 2026-09-28" and "new in the extension" removed from headings and running text. `02` now says 65 reading summaries (was 64).
+82. `00-overview` and the project `README.md`: the hand-typed source counts (still showing 158 sources) are replaced by a block that `compiler.py bib` fills in from the registry.
+
+Registry: the facet, field and lens tags were normalised to the lists in `00-scope.md` (281 field labels became 18); no source was added, removed or re-rated. Reading summaries: reordered so that each begins with the book; no text was removed.

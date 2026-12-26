@@ -276,7 +276,7 @@ compress 1.2 into a single page unless your book is about lineage.
 **Decide consciously:** whether to mention the abuse histories (see
 `08-debates.md` §6).
 
-**New in the 2026-09-28 extension (sources beyond yoga books):** the free
+**Sources from beyond the yoga books:** the free
 Pargiter translation for the goddess passage, the Nidrā-Kālarātri
 scholarship, the 1964 "I discovered it" talk (now read in the Bihar
 School's own archive), and the history-of-modern-yoga

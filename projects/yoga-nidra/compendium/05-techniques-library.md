@@ -39,8 +39,7 @@ The sample phrases are written for this compendium. Reuse them freely.
   prefer the present tense ("I am at ease in my body"). Repeat three
   times with feeling [@satyananda1976].
 - **iRest version:** heartfelt desire + intention [@miller2015a].
-- **Discovered version:** ask the heart and wait for what arises [Stanley
-  2021].
+- **Discovered version:** ask the heart and wait for what arises [@stanley2021].
 - **Pitfall:** students invent a new sankalpa each session. Satyananda
   advises keeping the same one until it is fulfilled.
 

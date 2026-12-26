@@ -93,11 +93,11 @@ your book.
   collection.
 
 ## 8. Sankalpa: necessary, optional or harmful?
-- **Necessary:** the seed that gives the practice direction [Satyananda
-  1976].
+- **Necessary:** the seed that gives the practice direction [@satyananda1976].
 - **Reframed:** heartfelt desire / discovered truth [@miller2015a; @stanley2021].
-- **Optional:** some find it self-improvement pressure [Dinsmore-Tuli
-  2022].
+- **Optional:** some find it self-improvement pressure; *Yoga Nidra Made
+  Easy* calls a resolve "not necessary" [@dinsmoretuli2020] 🔎 (p. 75, from
+  a preview).
 - **At stake:** whether your book is goal-oriented or rest-oriented.
 
 ## 9. Cultural appropriation and NSDR
